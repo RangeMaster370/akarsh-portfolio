@@ -1,0 +1,1784 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/nport" xmlns:com="http://www.sec.gov/edgar/common" xmlns:ncom="http://www.sec.gov/edgar/nportcommon" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sec.gov/edgar/nport eis_NPORT_Filer.xsd">
+  <headerData>
+    <submissionType>NPORT-P</submissionType>
+    <isConfidential>false</isConfidential>
+    <filerInfo>
+
+      <filer>
+        <issuerCredentials>
+          <cik>0000872323</cik>
+          <ccc>XXXXXXXX</ccc>
+        </issuerCredentials>
+      </filer>
+
+
+      <seriesClassInfo>
+        <seriesId>S000002762</seriesId>
+        <classId>C000007562</classId>
+        <classId>C000174803</classId>
+        <classId>C000174804</classId>
+        <classId>C000225888</classId>
+      </seriesClassInfo>
+
+
+    </filerInfo>
+  </headerData>
+  <formData>
+    <genInfo>
+      <regName>HARRIS ASSOCIATES INVESTMENT TRUST</regName>
+      <regFileNumber>811-06279</regFileNumber>
+      <regCik>0000872323</regCik>
+      <regLei>54930037R1JTV3ZYFY28</regLei>
+      <regStreet1>HARRIS ASSOCIATES LP</regStreet1>
+      <regStreet2>111 S. WACKER DRIVE, SUITE 4600</regStreet2>
+      <regCity>CHICAGO</regCity>
+      <regStateConditional regCountry="US" regState="US-IL"/>
+      <regZipOrPostalCode>60606</regZipOrPostalCode>
+      <regPhone>312-646-3600</regPhone>
+      <seriesName>Oakmark International Fund</seriesName>
+      <seriesId>S000002762</seriesId>
+      <seriesLei>00KLB2PFTM3060S2N216</seriesLei>
+      <repPdEnd>2026-09-30</repPdEnd>
+      <repPdDate>2026-06-30</repPdDate>
+      <isFinalFiling>N</isFinalFiling>
+    </genInfo>
+    <fundInfo>
+      <totAssets>12447012349.01</totAssets>
+      <totLiabs>22636272.37</totLiabs>
+      <netAssets>12424376076.64</netAssets>
+      <assetsAttrMiscSec>0.00000000</assetsAttrMiscSec>
+      <assetsInvested>0.00000000</assetsInvested>
+      <amtPayOneYrBanksBorr>0.00000000</amtPayOneYrBanksBorr>
+      <amtPayOneYrCtrldComp>0.00000000</amtPayOneYrCtrldComp>
+      <amtPayOneYrOthAffil>0.00000000</amtPayOneYrOthAffil>
+      <amtPayOneYrOther>0.00000000</amtPayOneYrOther>
+      <amtPayAftOneYrBanksBorr>0.00000000</amtPayAftOneYrBanksBorr>
+      <amtPayAftOneYrCtrldComp>0.00000000</amtPayAftOneYrCtrldComp>
+      <amtPayAftOneYrOthAffil>0.00000000</amtPayAftOneYrOthAffil>
+      <amtPayAftOneYrOther>0.00000000</amtPayAftOneYrOther>
+      <delayDeliv>0.00000000</delayDeliv>
+      <standByCommit>0.00000000</standByCommit>
+      <liquidPref>0.00000000</liquidPref>
+      <cshNotRptdInCorD>7261533.81000000</cshNotRptdInCorD>
+      <isNonCashCollateral>N</isNonCashCollateral>
+      <returnInfo>
+        <monthlyTotReturns>
+          <monthlyTotReturn classId="C000007562" rtn1="5.59000000" rtn2="2.49000000" rtn3="-0.30000000"/>
+          <monthlyTotReturn classId="C000174803" rtn1="5.64000000" rtn2="2.50000000" rtn3="-0.30000000"/>
+          <monthlyTotReturn classId="C000174804" rtn1="5.64000000" rtn2="2.47000000" rtn3="-0.27000000"/>
+          <monthlyTotReturn classId="C000225888" rtn1="5.64000000" rtn2="2.50000000" rtn3="-0.30000000"/>
+        </monthlyTotReturns>
+        <monthlyReturnCats>
+          <equityContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </equityContracts>
+          <foreignExchgContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+          </foreignExchgContracts>
+        </monthlyReturnCats>
+        <othMon1 netRealizedGain="50103571.85000000" netUnrealizedAppr="614219403.30000000"/>
+        <othMon2 netRealizedGain="-14818148.73000000" netUnrealizedAppr="218400764.09000000"/>
+        <othMon3 netRealizedGain="24248307.96000000" netUnrealizedAppr="-82452987.43000000"/>
+      </returnInfo>
+      <mon1Flow redemption="503277014.70000000" reinvestment="0.00000000" sales="136447813.16000000"/>
+      <mon2Flow redemption="480639289.33000000" reinvestment="0.00000000" sales="55760011.66000000"/>
+      <mon3Flow redemption="556267795.92000000" reinvestment="0.00000000" sales="120627099.26000000"/>
+
+
+    </fundInfo>
+    <invstOrSecs>
+      <invstOrSec>
+        <name>Diageo PLC</name>
+        <lei>213800ZVIELEA55JMJ32</lei>
+        <title>Diageo PLC</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="GB0002374006"/>
+        </identifiers>
+        <balance>6005700.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="GBP" exchangeRt="0.75389200"/>
+        <valUSD>121286314.88000000</valUSD>
+        <pctVal>0.976196423320</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>American Honda Finance Corp</name>
+        <lei>B6Q2VFHD1797Q7NZ3E43</lei>
+        <title>American Honda Finance Corp</title>
+        <cusip>02665KG68</cusip>
+        <identifiers>
+          <isin value="US02665KG681"/>
+        </identifiers>
+        <balance>7500000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>7495112.25000000</valUSD>
+        <pctVal>0.060325864282</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>STIV</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2026-07-06</maturityDt>
+          <couponKind>None</couponKind>
+          <annualizedRt>0.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>American Honda Finance Corp</name>
+        <lei>B6Q2VFHD1797Q7NZ3E43</lei>
+        <title>American Honda Finance Corp</title>
+        <cusip>02665KG84</cusip>
+        <identifiers>
+          <isin value="US02665KG848"/>
+        </identifiers>
+        <balance>6150000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>6144642.74000000</valUSD>
+        <pctVal>0.049456348569</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>STIV</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2026-07-08</maturityDt>
+          <couponKind>None</couponKind>
+          <annualizedRt>0.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>American Honda Finance Corp</name>
+        <lei>B6Q2VFHD1797Q7NZ3E43</lei>
+        <title>American Honda Finance Corp</title>
+        <cusip>02665KG92</cusip>
+        <identifiers>
+          <isin value="US02665KG921"/>
+        </identifiers>
+        <balance>20000000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>19980402.00000000</valUSD>
+        <pctVal>0.160816139794</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>STIV</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2026-07-09</maturityDt>
+          <couponKind>None</couponKind>
+          <annualizedRt>0.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Prudential PLC</name>
+        <lei>5493001Z3ZE83NGK8Y12</lei>
+        <title>Prudential PLC</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="GB0007099541"/>
+        </identifiers>
+        <balance>14445512.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="GBP" exchangeRt="0.75389200"/>
+        <valUSD>192187323.06000000</valUSD>
+        <pctVal>1.546856935708</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Coupang Inc</name>
+        <lei>549300XR4L1D80AK4W76</lei>
+        <title>Coupang Inc</title>
+        <cusip>22266T109</cusip>
+        <identifiers>
+          <isin value="US22266T1097"/>
+        </identifiers>
+        <balance>11181700.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>194226129.00000000</valUSD>
+        <pctVal>1.563266660650</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Fomento Economico Mexicano SAB de CV</name>
+        <lei>549300A8MDWDJNMLV153</lei>
+        <title>Fomento Economico Mexicano SAB de CV</title>
+        <cusip>344419106</cusip>
+        <identifiers>
+          <isin value="US3444191064"/>
+        </identifiers>
+        <balance>1238658.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>158424358.20000000</valUSD>
+        <pctVal>1.275109166229</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>MX</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Airbus SE</name>
+        <lei>MINO79WLOO247M1IL051</lei>
+        <title>Airbus SE</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="NL0000235190"/>
+        </identifiers>
+        <balance>1149371.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>255483776.04000000</valUSD>
+        <pctVal>2.056310711009</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>NL</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>adidas AG</name>
+        <lei>549300JSX0Z4CW0V5023</lei>
+        <title>adidas AG</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DE000A1EWWW0"/>
+        </identifiers>
+        <balance>1875981.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>384543127.32000000</valUSD>
+        <pctVal>3.095069925024</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Haleon PLC</name>
+        <lei>549300PSB3WWEODCUP19</lei>
+        <title>Haleon PLC</title>
+        <cusip>405552100</cusip>
+        <identifiers>
+          <isin value="US4055521003"/>
+        </identifiers>
+        <balance>13300500.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>124093665.00000000</valUSD>
+        <pctVal>0.998791925119</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>LVMH Moet Hennessy Louis Vuitton SE</name>
+        <lei>IOG4E947OATN0KJYSD45</lei>
+        <title>LVMH Moet Hennessy Louis Vuitton SE</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="FR0000121014"/>
+        </identifiers>
+        <balance>558394.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>308865930.07000000</valUSD>
+        <pctVal>2.485967328779</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>FR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Intesa Sanpaolo SpA</name>
+        <lei>2W8N8UU78PMDQKZENC08</lei>
+        <title>Intesa Sanpaolo SpA</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="IT0000072618"/>
+        </identifiers>
+        <balance>24580534.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>168233436.20000000</valUSD>
+        <pctVal>1.354059432540</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>IT</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Capgemini SE</name>
+        <lei>96950077L0TN7BAROX36</lei>
+        <title>Capgemini SE</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="FR0000125338"/>
+        </identifiers>
+        <balance>919507.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>92413291.77000000</valUSD>
+        <pctVal>0.743806298199</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>FR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Fresenius SE &amp; Co KGaA</name>
+        <lei>XDFJ0CYCOO1FXRFTQS51</lei>
+        <title>Fresenius SE &amp; Co KGaA</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DE0005785604"/>
+        </identifiers>
+        <balance>2634153.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>120301024.12000000</valUSD>
+        <pctVal>0.968266119585</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Publicis Groupe SA</name>
+        <lei>2138004KW8BV57III342</lei>
+        <title>Publicis Groupe SA</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="FR0000130577"/>
+        </identifiers>
+        <balance>2038399.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>201371779.77000000</valUSD>
+        <pctVal>1.620779816449</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>FR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Continental AG</name>
+        <lei>529900A7YD9C0LLXM621</lei>
+        <title>Continental AG</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DE0005439004"/>
+        </identifiers>
+        <balance>2436645.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>200901400.71000000</valUSD>
+        <pctVal>1.616993879376</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Pernod Ricard SA</name>
+        <lei>52990097YFPX9J0H5D87</lei>
+        <title>Pernod Ricard SA</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="FR0000120693"/>
+        </identifiers>
+        <balance>2641014.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>192705361.24000000</valUSD>
+        <pctVal>1.551026466450</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>FR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>SAP SE</name>
+        <lei>529900D6BF99LW9R2E68</lei>
+        <title>SAP SE</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DE0007164600"/>
+        </identifiers>
+        <balance>2112888.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>323500871.23000000</valUSD>
+        <pctVal>2.603759490492</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Bayer AG</name>
+        <lei>549300J4U55H3WP1XT59</lei>
+        <title>Bayer AG</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DE000BAY0017"/>
+        </identifiers>
+        <balance>4701442.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>260052087.95000000</valUSD>
+        <pctVal>2.093079655234</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Allianz SE</name>
+        <lei>529900K9B0N5BT694847</lei>
+        <title>Allianz SE</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DE0008404005"/>
+        </identifiers>
+        <balance>384299.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>181831308.72000000</valUSD>
+        <pctVal>1.463504546211</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Kering SA</name>
+        <lei>549300VGEJKB7SVUZR78</lei>
+        <title>Kering SA</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="FR0000121485"/>
+        </identifiers>
+        <balance>591500.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>167137170.26000000</valUSD>
+        <pctVal>1.345235923550</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>FR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>thyssenkrupp AG</name>
+        <lei>549300UDG16DOYUPR330</lei>
+        <title>thyssenkrupp AG</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DE0007500001"/>
+        </identifiers>
+        <balance>11074653.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>131663801.94000000</valUSD>
+        <pctVal>1.059721640167</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Bayerische Motoren Werke AG</name>
+        <lei>YEH5ZCD6E441RHVHD759</lei>
+        <title>Bayerische Motoren Werke AG</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DE0005190003"/>
+        </identifiers>
+        <balance>3435479.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>224767141.04000000</valUSD>
+        <pctVal>1.809081918106</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Accor SA</name>
+        <lei>969500QZC2Q0TK11NV07</lei>
+        <title>Accor SA</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="FR0000120404"/>
+        </identifiers>
+        <balance>5736904.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>333255483.46000000</valUSD>
+        <pctVal>2.682271378492</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>FR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Asahi Group Holdings Ltd</name>
+        <lei>353800KAJ02XNHLCJW79</lei>
+        <title>Asahi Group Holdings Ltd</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="JP3116000005"/>
+        </identifiers>
+        <balance>21004300.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="JPY" exchangeRt="162.59500000"/>
+        <valUSD>199973285.77000000</valUSD>
+        <pctVal>1.609523766315</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>JP</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Fujitsu Ltd</name>
+        <lei>3538000246DHJLRTUZ24</lei>
+        <title>Fujitsu Ltd</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="JP3818000006"/>
+        </identifiers>
+        <balance>8586800.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="JPY" exchangeRt="162.59500000"/>
+        <valUSD>171477226.24000000</valUSD>
+        <pctVal>1.380167705663</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>JP</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Bank Mandiri Persero Tbk PT</name>
+        <lei>549300RSKQN4Z5ZSGH94</lei>
+        <title>Bank Mandiri Persero Tbk PT</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="ID1000095003"/>
+        </identifiers>
+        <balance>254752000.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="IDR" exchangeRt="17880.00000000"/>
+        <valUSD>54854317.67000000</valUSD>
+        <pctVal>0.441505612286</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>ID</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>SMC Corp</name>
+        <lei>353800O40V08DOZ70X62</lei>
+        <title>SMC Corp</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="JP3162600005"/>
+        </identifiers>
+        <balance>416900.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="JPY" exchangeRt="162.59500000"/>
+        <valUSD>182764734.46000000</valUSD>
+        <pctVal>1.471017404275</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>JP</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Samsung Electronics Co Ltd</name>
+        <lei>9884007ER46L6N7EI764</lei>
+        <title>Samsung Electronics Co Ltd</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="KR7005931001"/>
+        </identifiers>
+        <balance>1537253.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="KRW" exchangeRt="1549.30000000"/>
+        <valUSD>210351536.82000000</valUSD>
+        <pctVal>1.693055132285</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EP</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>KR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Unicharm Corp</name>
+        <lei>353800UQ4BZIJTAQEG85</lei>
+        <title>Unicharm Corp</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="JP3951600000"/>
+        </identifiers>
+        <balance>22125700.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="JPY" exchangeRt="162.59500000"/>
+        <valUSD>128403767.15000000</valUSD>
+        <pctVal>1.033482618023</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>JP</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>BNP Paribas SA</name>
+        <lei>R0MUWSFPU8MPRO8K5P83</lei>
+        <title>BNP Paribas SA</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="FR0000131104"/>
+        </identifiers>
+        <balance>3765135.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>439410657.14000000</valUSD>
+        <pctVal>3.536681877862</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>FR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Ryanair Holdings PLC</name>
+        <lei>635400BR2ROC1FVEBQ56</lei>
+        <title>Ryanair Holdings PLC</title>
+        <cusip>783513203</cusip>
+        <identifiers>
+          <isin value="US7835132033"/>
+        </identifiers>
+        <balance>218306.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>14135313.50000000</valUSD>
+        <pctVal>0.113770811611</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>IE</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Fixed Income Clearing Corp.</name>
+        <lei>549300H47WTHXPU08X20</lei>
+        <title>FIXED INC CLEARING CORP.REPO</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <other otherDesc="Internal Identifier" value="85748R009"/>
+        </identifiers>
+        <balance>290866232.60000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>290866232.60000000</valUSD>
+        <pctVal>2.341093273463</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>RA</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <repurchaseAgrmt>
+          <transCat>Repurchase</transCat>
+          <clearedCentCparty centralCounterparty="Fixed Income Clearing Corp." isCleared="Y"/>
+          <isTriParty>N</isTriParty>
+          <repurchaseRt>3.62000000</repurchaseRt>
+          <maturityDt>2026-07-01</maturityDt>
+          <repurchaseCollaterals>
+            <repurchaseCollateral>
+              <principalAmt>297730300.00000000</principalAmt>
+              <principalCd>USD</principalCd>
+              <collateralVal>296683557.24000000</collateralVal>
+              <collateralCd>USD</collateralCd>
+              <invstCat>UST</invstCat>
+            </repurchaseCollateral>
+          </repurchaseCollaterals>
+        </repurchaseAgrmt>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Sunbelt Rentals Holdings Inc</name>
+        <lei>529900W4BQDNMAOSRA49</lei>
+        <title>Sunbelt Rentals Holdings Inc</title>
+        <cusip>866966104</cusip>
+        <identifiers>
+          <isin value="US8669661048"/>
+        </identifiers>
+        <balance>4574765.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>342238169.65000000</valUSD>
+        <pctVal>2.754570270079</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Cie Financiere Richemont SA</name>
+        <lei>549300YIPGJ6UX2QPS51</lei>
+        <title>Cie Financiere Richemont SA</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="CH0210483332"/>
+        </identifiers>
+        <balance>915518.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="CHF" exchangeRt="0.80800000"/>
+        <valUSD>211373617.45000000</valUSD>
+        <pctVal>1.701281546422</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>CH</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>IMCD NV</name>
+        <lei>724500NSJPNFJPDAUP02</lei>
+        <title>IMCD NV</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="NL0010801007"/>
+        </identifiers>
+        <balance>1912127.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>172598892.59000000</valUSD>
+        <pctVal>1.389195654778</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>NL</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Axis Bank Ltd</name>
+        <lei>549300HVNWMJPOFVNI41</lei>
+        <title>Axis Bank Ltd</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="INE238A01034"/>
+        </identifiers>
+        <balance>12323200.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="INR" exchangeRt="94.65875000"/>
+        <valUSD>175190674.29000000</valUSD>
+        <pctVal>1.410056112349</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>IN</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Hexagon AB</name>
+        <lei>549300WJFW6ILNI4TA80</lei>
+        <title>Hexagon AB</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="SE0015961909"/>
+        </identifiers>
+        <balance>34197973.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="SEK" exchangeRt="9.69635000"/>
+        <valUSD>282574535.44000000</valUSD>
+        <pctVal>2.274355941070</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>SE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Daimler Truck Holding AG</name>
+        <lei>529900PW78JIYOUBSR24</lei>
+        <title>Daimler Truck Holding AG</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DE000DTR0CK8"/>
+        </identifiers>
+        <balance>4880043.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>235304525.27000000</valUSD>
+        <pctVal>1.893894098331</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Unilever PLC</name>
+        <lei>549300MKFYEKVRWML317</lei>
+        <title>Unilever PLC</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="GB00BVZK7T90"/>
+        </identifiers>
+        <balance>4200600.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="GBP" exchangeRt="0.75389200"/>
+        <valUSD>252267121.82000000</valUSD>
+        <pctVal>2.030420845794</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Compass Group PLC</name>
+        <lei>2138008M6MH9OZ6U2T68</lei>
+        <title>Compass Group PLC</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="GB00BD6K4575"/>
+        </identifiers>
+        <balance>11222600.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>362489980.00000000</valUSD>
+        <pctVal>2.917570892606</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Bunzl PLC</name>
+        <lei>213800Q1Q9DV4L78UM09</lei>
+        <title>Bunzl PLC</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="GB00B0744B38"/>
+        </identifiers>
+        <balance>7680329.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="GBP" exchangeRt="0.75389200"/>
+        <valUSD>267933142.55000000</valUSD>
+        <pctVal>2.156511851357</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>London Stock Exchange Group PLC</name>
+        <lei>213800QAUUUP6I445N30</lei>
+        <title>London Stock Exchange Group PLC</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="GB00B0SWJX34"/>
+        </identifiers>
+        <balance>1522500.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="GBP" exchangeRt="0.75389200"/>
+        <valUSD>164833225.45000000</valUSD>
+        <pctVal>1.326692177001</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Symrise AG</name>
+        <lei>529900D82I6R9601CF26</lei>
+        <title>Symrise AG</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DE000SYM9999"/>
+        </identifiers>
+        <balance>3364749.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>337629421.92000000</valUSD>
+        <pctVal>2.717475870315</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>DSV A/S</name>
+        <lei>529900X41C0BSLK67H70</lei>
+        <title>DSV A/S</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DK0060079531"/>
+        </identifiers>
+        <balance>1251394.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="DKK" exchangeRt="6.54165000"/>
+        <valUSD>296318101.09000000</valUSD>
+        <pctVal>2.384973694148</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DK</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Danone SA</name>
+        <lei>969500KMUQ2B6CBAF162</lei>
+        <title>Danone SA</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="FR0000120644"/>
+        </identifiers>
+        <balance>2810900.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>230409800.31000000</valUSD>
+        <pctVal>1.854497955379</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>FR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Bureau Veritas SA</name>
+        <lei>969500TPU5T3HA5D1F11</lei>
+        <title>Bureau Veritas SA</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="FR0006174348"/>
+        </identifiers>
+        <balance>1557700.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>47663789.98000000</valUSD>
+        <pctVal>0.383631255895</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>FR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>KB Financial Group Inc</name>
+        <lei>529900TKE4MXG3Q6GW86</lei>
+        <title>KB Financial Group Inc</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="KR7105560007"/>
+        </identifiers>
+        <balance>1868736.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="KRW" exchangeRt="1549.30000000"/>
+        <valUSD>191782756.08000000</valUSD>
+        <pctVal>1.543600699922</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>KR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Glencore PLC</name>
+        <lei>2138002658CPO9NBH955</lei>
+        <title>Glencore PLC</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="JE00B4T3BW64"/>
+        </identifiers>
+        <balance>26965820.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="GBP" exchangeRt="0.75389200"/>
+        <valUSD>183780147.77000000</valUSD>
+        <pctVal>1.479190155194</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>JE</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Brenntag SE</name>
+        <lei>NNROIXVWJ7CPSR27SV97</lei>
+        <title>Brenntag SE</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DE000A1DAHH0"/>
+        </identifiers>
+        <balance>3691897.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>224332444.54000000</valUSD>
+        <pctVal>1.805583179036</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Edenred SE</name>
+        <lei>9695006LOD5B2D7Y0N70</lei>
+        <title>Edenred SE</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="FR0010908533"/>
+        </identifiers>
+        <balance>4715361.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>121224847.09000000</valUSD>
+        <pctVal>0.975701687893</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>FR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Siemens Healthineers AG</name>
+        <lei>529900QBVWXMWANH7H45</lei>
+        <title>Siemens Healthineers AG</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="DE000SHL1006"/>
+        </identifiers>
+        <balance>4424466.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>172894487.98000000</valUSD>
+        <pctVal>1.391574811592</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>DE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ASR Nederland NV</name>
+        <lei>7245000G0HS48PZWUD53</lei>
+        <title>ASR Nederland NV</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="NL0011872643"/>
+        </identifiers>
+        <balance>2504600.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>188990346.17000000</valUSD>
+        <pctVal>1.521125447299</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>NL</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Akzo Nobel NV</name>
+        <lei>724500XYIJUGXAA5QD70</lei>
+        <title>Akzo Nobel NV</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="NL0013267909"/>
+        </identifiers>
+        <balance>2860966.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>193978866.98000000</valUSD>
+        <pctVal>1.561276524337</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>NL</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Prosus NV</name>
+        <lei>635400Z5LQ5F9OLVT688</lei>
+        <title>Prosus NV</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="NL0013654783"/>
+        </identifiers>
+        <balance>6367697.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>276404979.71000000</valUSD>
+        <pctVal>2.224699075470</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>NL</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Alibaba Group Holding Ltd</name>
+        <lei>5493001NTNQJDH60PM02</lei>
+        <title>Alibaba Group Holding Ltd</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="KYG017191142"/>
+        </identifiers>
+        <balance>14991200.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="HKD" exchangeRt="7.84285000"/>
+        <valUSD>177477947.43000000</valUSD>
+        <pctVal>1.428465673730</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>KY</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Dassault Systemes SE</name>
+        <lei>96950065LBWY0APQIM86</lei>
+        <title>Dassault Systemes SE</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="FR0014003TT8"/>
+        </identifiers>
+        <balance>10835300.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>220557051.16000000</valUSD>
+        <pctVal>1.775196193349</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>FR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Reckitt Benckiser Group PLC</name>
+        <lei>5493003JFSMOJG48V108</lei>
+        <title>Reckitt Benckiser Group PLC</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="GB00BSZBP530"/>
+        </identifiers>
+        <balance>4585149.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="GBP" exchangeRt="0.75389200"/>
+        <valUSD>298685577.50000000</valUSD>
+        <pctVal>2.404028787100</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Ryanair Holdings PLC</name>
+        <lei>635400BR2ROC1FVEBQ56</lei>
+        <title>Ryanair Holdings PLC</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="IE00BYTBXV33"/>
+        </identifiers>
+        <balance>1901400.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519700"/>
+        <valUSD>59418953.68000000</valUSD>
+        <pctVal>0.478244970318</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>IE</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>AstraZeneca PLC</name>
+        <lei>PY6ZZQWO2IZFZC3IOL08</lei>
+        <title>AstraZeneca PLC</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="GB0009895292"/>
+        </identifiers>
+        <balance>917000.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>173881540.00000000</valUSD>
+        <pctVal>1.399519291169</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ASML Holding NV</name>
+        <lei>724500Y6DUVHQD6OXN27</lei>
+        <title>ASML Holding NV</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="USN070592100"/>
+        </identifiers>
+        <balance>59150.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>117675376.00000000</valUSD>
+        <pctVal>0.947133081565</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>NL</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CNH Industrial NV</name>
+        <lei>549300WGC2HZ5J67V817</lei>
+        <title>CNH Industrial NV</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="NL0010545661"/>
+        </identifiers>
+        <balance>24560714.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>275816818.22000000</valUSD>
+        <pctVal>2.219965143670</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>NL</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+    </invstOrSecs>
+    <explntrNotes>
+      <explntrNote note="Monthly returns presented in Item B.5(a) have been calculated without deducting any applicable sales loads or redemption fees." noteItem="B.5.a"/>
+    </explntrNotes>
+    <signature>
+      <ncom:dateSigned>2026-07-30</ncom:dateSigned>
+      <ncom:nameOfApplicant>HARRIS ASSOCIATES INVESTMENT TRUST</ncom:nameOfApplicant>
+      <ncom:signature>Zachary Weber</ncom:signature>
+      <ncom:signerName>Zachary Weber</ncom:signerName>
+      <ncom:title>Chief Financial Officer</ncom:title>
+    </signature>
+  </formData>
+  <documents>XXXX</documents>
+</edgarSubmission>

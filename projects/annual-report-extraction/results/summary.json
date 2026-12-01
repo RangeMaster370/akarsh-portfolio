@@ -1,0 +1,651 @@
+{
+  "filings": 6,
+  "fields": 27,
+  "development": {
+    "reference_values": 190,
+    "answered": 190,
+    "correct": 190,
+    "wrong": 0,
+    "accuracy": 1.0,
+    "precision_when_answered": 1.0,
+    "coverage": 1.0
+  },
+  "held_out": {
+    "reference_values": 171,
+    "answered": 133,
+    "correct": 133,
+    "wrong": 0,
+    "accuracy": 0.778,
+    "precision_when_answered": 1.0,
+    "coverage": 0.778
+  },
+  "held_out_round1": {
+    "reference_values": 61,
+    "answered": 58,
+    "correct": 58,
+    "wrong": 0,
+    "accuracy": 0.951,
+    "precision_when_answered": 1.0,
+    "coverage": 0.951
+  },
+  "held_out_round2": {
+    "reference_values": 110,
+    "answered": 75,
+    "correct": 75,
+    "wrong": 0,
+    "accuracy": 0.682,
+    "precision_when_answered": 1.0,
+    "coverage": 0.682
+  },
+  "per_company": {
+    "Apple": {
+      "split": "development",
+      "reference_values": 73,
+      "answered": 73,
+      "correct": 73,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "precision_when_answered": 1.0,
+      "coverage": 1.0
+    },
+    "Coca-Cola": {
+      "split": "development",
+      "reference_values": 68,
+      "answered": 68,
+      "correct": 68,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "precision_when_answered": 1.0,
+      "coverage": 1.0
+    },
+    "JPMorgan Chase": {
+      "split": "development",
+      "reference_values": 49,
+      "answered": 49,
+      "correct": 49,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "precision_when_answered": 1.0,
+      "coverage": 1.0
+    },
+    "Microsoft": {
+      "split": "held-out",
+      "reference_values": 67,
+      "answered": 55,
+      "correct": 55,
+      "wrong": 0,
+      "accuracy": 0.821,
+      "precision_when_answered": 1.0,
+      "coverage": 0.821
+    },
+    "Goldman Sachs": {
+      "split": "held-out",
+      "reference_values": 54,
+      "answered": 39,
+      "correct": 39,
+      "wrong": 0,
+      "accuracy": 0.722,
+      "precision_when_answered": 1.0,
+      "coverage": 0.722
+    },
+    "Visa": {
+      "split": "held-out",
+      "reference_values": 50,
+      "answered": 39,
+      "correct": 39,
+      "wrong": 0,
+      "accuracy": 0.78,
+      "precision_when_answered": 1.0,
+      "coverage": 0.78
+    }
+  },
+  "per_field": {
+    "revenue": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "operating_income": {
+      "development": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "net_income": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "eps_diluted": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "total_assets": {
+      "development": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "total_liabilities": {
+      "development": {
+        "reference_values": 4,
+        "answered": 4,
+        "correct": 4,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "equity": {
+      "development": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 4,
+        "answered": 4,
+        "correct": 4,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "cash": {
+      "development": {
+        "reference_values": 4,
+        "answered": 4,
+        "correct": 4,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "operating_cash_flow": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 9,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 0.667,
+        "precision_when_answered": 1.0,
+        "coverage": 0.667
+      }
+    },
+    "cost_of_revenue": {
+      "development": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 3,
+        "answered": 3,
+        "correct": 3,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "gross_profit": {
+      "development": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 3,
+        "answered": 3,
+        "correct": 3,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "research_and_development": {
+      "development": {
+        "reference_values": 3,
+        "answered": 3,
+        "correct": 3,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 3,
+        "answered": 3,
+        "correct": 3,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "sga": {
+      "development": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 0,
+        "answered": 0,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "precision_when_answered": null,
+        "coverage": null
+      }
+    },
+    "pretax_income": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 9,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 0.667,
+        "precision_when_answered": 1.0,
+        "coverage": 0.667
+      }
+    },
+    "income_tax": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 9,
+        "answered": 3,
+        "correct": 3,
+        "wrong": 0,
+        "accuracy": 0.333,
+        "precision_when_answered": 1.0,
+        "coverage": 0.333
+      }
+    },
+    "eps_basic": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "diluted_shares": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 6,
+        "answered": 3,
+        "correct": 3,
+        "wrong": 0,
+        "accuracy": 0.5,
+        "precision_when_answered": 1.0,
+        "coverage": 0.5
+      }
+    },
+    "current_assets": {
+      "development": {
+        "reference_values": 4,
+        "answered": 4,
+        "correct": 4,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 4,
+        "answered": 4,
+        "correct": 4,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "current_liabilities": {
+      "development": {
+        "reference_values": 4,
+        "answered": 4,
+        "correct": 4,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 4,
+        "answered": 4,
+        "correct": 4,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "retained_earnings": {
+      "development": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 6,
+        "answered": 4,
+        "correct": 4,
+        "wrong": 0,
+        "accuracy": 0.667,
+        "precision_when_answered": 1.0,
+        "coverage": 0.667
+      }
+    },
+    "liabilities_and_equity": {
+      "development": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "depreciation_amortization": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "capex": {
+      "development": {
+        "reference_values": 6,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 9,
+        "answered": 3,
+        "correct": 3,
+        "wrong": 0,
+        "accuracy": 0.333,
+        "precision_when_answered": 1.0,
+        "coverage": 0.333
+      }
+    },
+    "investing_cash_flow": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 9,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 0.667,
+        "precision_when_answered": 1.0,
+        "coverage": 0.667
+      }
+    },
+    "financing_cash_flow": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 9,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 0.667,
+        "precision_when_answered": 1.0,
+        "coverage": 0.667
+      }
+    },
+    "dividends_paid": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 9,
+        "answered": 3,
+        "correct": 3,
+        "wrong": 0,
+        "accuracy": 0.333,
+        "precision_when_answered": 1.0,
+        "coverage": 0.333
+      }
+    },
+    "share_repurchases": {
+      "development": {
+        "reference_values": 9,
+        "answered": 9,
+        "correct": 9,
+        "wrong": 0,
+        "accuracy": 1.0,
+        "precision_when_answered": 1.0,
+        "coverage": 1.0
+      },
+      "held-out": {
+        "reference_values": 9,
+        "answered": 6,
+        "correct": 6,
+        "wrong": 0,
+        "accuracy": 0.667,
+        "precision_when_answered": 1.0,
+        "coverage": 0.667
+      }
+    }
+  },
+  "wrong_values": 0,
+  "held_out_misses_with_value_visible_in_statement": 38,
+  "consistency_checks": {
+    "evaluated": 39,
+    "passed": 39
+  },
+  "note": "Reference values are the filer's own XBRL facts for the same accession (SEC companyfacts). The extractor reads only visible tables; inline XBRL tags are removed before parsing."
+}

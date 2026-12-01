@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" text-anchor="middle" font-size="20" fill="#222">Answer checks (dev questions)</text>
+<line x1="90" y1="390" x2="860" y2="390" stroke="#888"/>
+<text x="22" y="225.0" font-size="14" fill="#555" transform="rotate(-90 22 225.0)" text-anchor="middle">share of questions</text>
+<rect x="141.3" y="200.6" width="154.0" height="189.4" fill="#1f6f8b"/>
+<text x="218.3" y="192.6" text-anchor="middle" font-size="15" fill="#222">57%</text>
+<text x="218.3" y="414.0" text-anchor="middle" font-size="14" fill="#333">Correct citation</text>
+<rect x="398.0" y="193.3" width="154.0" height="196.7" fill="#1f6f8b"/>
+<text x="475.0" y="185.3" text-anchor="middle" font-size="15" fill="#222">60%</text>
+<text x="475.0" y="414.0" text-anchor="middle" font-size="14" fill="#333">Expected fact</text>
+<rect x="654.7" y="60.0" width="154.0" height="330.0" fill="#1f6f8b"/>
+<text x="731.7" y="52.0" text-anchor="middle" font-size="15" fill="#222">100%</text>
+<text x="731.7" y="414.0" text-anchor="middle" font-size="14" fill="#333">Correct refusal</text>
+</svg>

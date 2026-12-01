@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" text-anchor="middle" font-size="20" fill="#222">Correct article in top 3 (dev questions)</text>
+<line x1="90" y1="390" x2="860" y2="390" stroke="#888"/>
+<text x="22" y="225.0" font-size="14" fill="#555" transform="rotate(-90 22 225.0)" text-anchor="middle">share of questions</text>
+<rect x="141.3" y="97.4" width="154.0" height="292.6" fill="#1f6f8b"/>
+<text x="218.3" y="89.4" text-anchor="middle" font-size="15" fill="#222">83%</text>
+<text x="218.3" y="414.0" text-anchor="middle" font-size="14" fill="#333">BM25</text>
+<rect x="398.0" y="60.0" width="154.0" height="330.0" fill="#1f6f8b"/>
+<text x="475.0" y="52.0" text-anchor="middle" font-size="15" fill="#222">94%</text>
+<text x="475.0" y="414.0" text-anchor="middle" font-size="14" fill="#333">Vector</text>
+<rect x="654.7" y="60.0" width="154.0" height="330.0" fill="#1f6f8b"/>
+<text x="731.7" y="52.0" text-anchor="middle" font-size="15" fill="#222">94%</text>
+<text x="731.7" y="414.0" text-anchor="middle" font-size="14" fill="#333">Hybrid (RRF)</text>
+</svg>

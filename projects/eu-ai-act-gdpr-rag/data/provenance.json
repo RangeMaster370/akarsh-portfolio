@@ -1,0 +1,23 @@
+{
+ "provenance": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+   "file": "raw_gdpr.html",
+   "bytes": 809040,
+   "sha256": "30203fb8b753011fe5da5194801bba17baa0fc2fe578927f9f86ba0f146ff019",
+   "note": "existing file reused (saved earlier)"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+   "file": "raw_ai_act.html",
+   "bytes": 1262391,
+   "sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+   "note": "existing file reused (saved earlier)"
+  }
+ ],
+ "articles": {
+  "GDPR": 99,
+  "AI Act": 113
+ },
+ "chunks": 491
+}

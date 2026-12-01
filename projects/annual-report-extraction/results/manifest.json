@@ -1,0 +1,21 @@
+{
+  "generated_utc": "2026-11-03T23:58:44+00:00",
+  "python": "3.13.16",
+  "inputs": {
+    "aapl-20260926.htm": "671be78e626940c4fd9627e14701489e46dcbca19ec7c5f106b7ab215edd3ec1",
+    "ko-20251231.htm": "0671605cd832780b7b1060ee3abecbddfa9ca39e5e950a24d417bdf9bb6c099e",
+    "jpm-20251231.htm": "1ab1c0551cf4e950f0bea86e93f696af17b6ede58cb91d1c33e5e9be02d7e4ab",
+    "msft-20260630.htm": "1794e4290cb6bb1c92eeb0d40d2f8cba113cb5afe717adbab2e043eaaaa08d56",
+    "gs-20251231.htm": "5c7eecc1238d614af79c80797bb04e9adc6b990a0da2677b0d37455f6d8536c2",
+    "v-20250930.htm": "60b38115a6fae3613bc23ed4ac0d0ccb7d4f1adcf1d025154162de114896533a"
+  },
+  "results": {
+    "REPORT.md": "10bbc06300ee407e12d3b8e0821ff804348f796d78ee881d09d7d33400beaf95",
+    "accuracy_by_field.svg": "2a014205b5a02ba2296ce556d5c19e270348cdbdb848ba3daa128a4749c982b6",
+    "consistency.csv": "dcbd4eef3c9606bca3d71a6df58094e1120b8ab8c8547d865e19abd8325f8b4b",
+    "extractions.csv": "82667abdf14b5213b1e4d5e713647b07bb7614d87f26816e2f875a01f22d5348",
+    "misses.csv": "831ac899f63e1c9227e3edbbbeb5ddbb97d573f9969befc863c2619b5dc2e44b",
+    "scores.csv": "b5cd351b3f35330b4b7618d0bad9d6953a24578bcfac94f6bccf77d342146752",
+    "summary.json": "6a31b4e711aaa81bbcfee132d1c1b5fe937086797ee57d2b10ad5ec627d0e649"
+  }
+}

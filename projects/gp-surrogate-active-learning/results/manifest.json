@@ -1,0 +1,11 @@
+{
+  "generated_utc": "2026-10-11T16:57:44+00:00",
+  "python": "3.13.16",
+  "results": {
+    "REPORT.md": "f0cf5ba469fbb4ddd52db539378e978e7f10337d6e26aebbf0818a978a274fbc",
+    "learning_curves.csv": "9b1bc480b89fb8001063e204649ef2250b8fc1920395fe2a93b3a31305d265e3",
+    "level_set.svg": "8eb368e20f425f57b0bddbf9b59324bd56ae232e090840b7067d07bdb8eb2b2c",
+    "rmse_vs_runs.svg": "8ef506c22ed6788f4cc52ec284004749f6dc64c22e3c60b602718758f7a702af",
+    "summary.json": "1b970c5fd9513190f29b6ea394dc1afff045ba0ccd02a0b8a55c501456374259"
+  }
+}

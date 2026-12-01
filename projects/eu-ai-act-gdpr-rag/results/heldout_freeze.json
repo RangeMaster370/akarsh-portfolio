@@ -1,0 +1,7 @@
+{
+ "prompt_hash": "591c5ac01cff49bf",
+ "questions_hash": "211466e5912750da",
+ "chat_model": "qwen2.5:3b",
+ "embed_model": "nomic-embed-text",
+ "frozen_at": "2026-12-01 13:42"
+}

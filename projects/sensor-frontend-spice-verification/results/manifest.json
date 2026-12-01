@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-10-06T06:38:53+00:00",
+  "python": "3.13.16",
+  "ngspice": "ngspice-42 : Circuit level simulation program",
+  "results": {
+    "REPORT.md": "1edc30d9d88ae0839961f4a9bf4909cb0987a1ee07c002431276cc50457f9839",
+    "ac_response.csv": "dc819f282142e39cdb0ede947c42d8c2651944f2a97ac0b77dc27d4d241865e1",
+    "ac_response.svg": "d9356dfda00ecb52266772c87cf923e4c79b60d25881cd539e8247c1985ab93e",
+    "dc_transfer.csv": "95d926f7cb5d396cc2657cdbeec5f381f448a526e098290f80cad5ad90cefc39",
+    "monte_carlo.csv": "33ff736e8201fd663a55b3d5fb4f8973a245dca8763ca49eb6383e42feee69e9",
+    "monte_carlo.svg": "112563a3d96d4457e35c7fc934de2b018f81b5fc6877cc1d926855ed087bbac5",
+    "step_response.csv": "4ff88c80376935cd7eca2a0eaab5957c257df170deca62230a6be6eb6535ee2b",
+    "step_response.svg": "69583a8206b4882600873e9d99b64a94eaeb84940b7e29c5fb22e3526ca3cf67",
+    "summary.json": "42ef5e42122fcbbdb3a2f0b97ce173635300b96dc5f09603a2177bb6e698aa23",
+    "supply.svg": "2fd9d4c9c7970e465a20f374c5a831075e3f67044aee080775903bf3a1136cdd",
+    "supply_sweep.csv": "c02562fd3b0a49ef4eb884b54568c3fb72031d9438b18cd500b9183597c11ae5",
+    "transfer.svg": "cf383ab8c3aadac605423d6f3909d6ace30e4d1caf5f54440e456df59ae3e56e"
+  }
+}

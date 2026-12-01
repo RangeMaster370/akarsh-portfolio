@@ -1,0 +1,75 @@
+{
+  "series": 20,
+  "origins": 6,
+  "horizon_weeks": 13,
+  "models": {
+    "snaive": {
+      "mase": 1.147839195543381,
+      "mase_ci95": [
+        1.0929259960542337,
+        1.201507853417956
+      ],
+      "smape": 0.18203571872961932,
+      "cov80": null,
+      "width80": null
+    },
+    "ets": {
+      "mase": 1.0213442557734826,
+      "mase_ci95": [
+        0.9534917808775956,
+        1.1049067140015647
+      ],
+      "smape": 0.162535732114902,
+      "cov80": 0.692948717948718,
+      "width80": 0.3913295475524668
+    },
+    "arima": {
+      "mase": 0.5219671168489135,
+      "mase_ci95": [
+        0.4978514994820584,
+        0.5444223494114855
+      ],
+      "smape": 0.08644291717345895,
+      "cov80": 0.7711538461538462,
+      "width80": 0.2217245347698169
+    },
+    "lgbm": {
+      "mase": 0.6229889164473699,
+      "mase_ci95": [
+        0.5943029960112615,
+        0.6513707417433143
+      ],
+      "smape": 0.10348638603600306,
+      "cov80": 0.6974358974358974,
+      "width80": 0.26985077759692955
+    }
+  },
+  "ets_minus_lgbm_mase": {
+    "mean": 0.3983553393261125,
+    "ci95": [
+      0.3309907576833293,
+      0.4765847134482554
+    ]
+  },
+  "fallbacks_to_seasonal_naive": {
+    "ets": 0,
+    "arima": 0
+  },
+  "lgbm_beats_ets_in_series": 20,
+  "effects": {
+    "promo_mean_abs_error": 0.028214639165939543,
+    "elasticity_mean_abs_error": 0.14597654713256228,
+    "promo_ci_covers_truth": 0.95,
+    "elasticity_ci_covers_truth": 1.0
+  },
+  "anomalies": {
+    "true": 60,
+    "flagged_correct": 59,
+    "false_alarms": 2,
+    "missed": 1,
+    "precision": 0.9672131147540983,
+    "recall": 0.9833333333333333
+  },
+  "runtime_s": 140.0,
+  "note": "Synthetic data from a known generator; no real client data; no neural forecasters, foundation models or cloud deployment."
+}

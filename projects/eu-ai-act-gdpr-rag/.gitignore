@@ -1,0 +1,6 @@
+data/raw_*.html
+data/emb_*.json
+data/articles_*.json
+data/chunks.jsonl
+results/run_log.txt
+__pycache__/

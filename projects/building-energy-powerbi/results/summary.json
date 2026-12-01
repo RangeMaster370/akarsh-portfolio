@@ -1,0 +1,109 @@
+{
+  "data": {
+    "source": "Building Data Genome Project 2 (Miller et al. 2020), github.com/buds-lab/building-data-genome-project-2, licence CC BY-SA 4.0",
+    "files": {
+      "electricity.csv": "039d909d8981e2d69eaeb366144e6ab7e84fa5e7e216aee42bddd95384a66418",
+      "metadata.csv": "992d0b29f24f96ad4332bc4dbb534b7bdd7dd2689aad093f94e93068ecddca02",
+      "weather.csv": "a8189f1c6acdf3b9933a9e6354b8e7c1278cd56a7075929623a17565d44f04bd"
+    }
+  },
+  "parameters": {
+    "FLAT_HOURS": 24,
+    "SPIKE_FACTOR": 5,
+    "BASE_C": 18,
+    "DATE_FROM": "2016-01-01",
+    "DATE_TO": "2017-12-31",
+    "MIN_COVERAGE": 0.9,
+    "ALWAYS_ON_RATIO": 0.9
+  },
+  "quality": {
+    "hourly_readings": 27684432,
+    "meters": 1578,
+    "rejected_hours": 4262818,
+    "rejected_share": 0.1539788860396341,
+    "rejected_by_rule": {
+      "flatline": 2950341,
+      "missing": 1312095,
+      "spike": 382
+    },
+    "valid_hours": 23421614
+  },
+  "model_tables": {
+    "dim_date": 731,
+    "dim_site": 19,
+    "dim_building": 1578,
+    "fact_electricity_daily": 1153518,
+    "fact_weather_daily": 13869
+  },
+  "checks": {
+    "passed": 9,
+    "total": 9
+  },
+  "dax_reference_values": 84,
+  "like_for_like_yoy_2017_vs_2016": {
+    "buildings": 902,
+    "kwh_2016": 1336284054.5769992,
+    "kwh_2017": 1291278151.1957998,
+    "change": -0.03367989255506456
+  },
+  "eui_2017_by_use": [
+    {
+      "primary_use": "Public services",
+      "buildings": 117,
+      "median_kwh_m2": 136.9886916615373,
+      "q1": 98.16921549155899,
+      "q3": 186.65549195166105
+    },
+    {
+      "primary_use": "Entertainment/public assembly",
+      "buildings": 131,
+      "median_kwh_m2": 135.98936766254207,
+      "q1": 78.07430714553975,
+      "q3": 218.06745016905435
+    },
+    {
+      "primary_use": "Education",
+      "buildings": 458,
+      "median_kwh_m2": 127.62750548276884,
+      "q1": 79.14094734369858,
+      "q3": 224.79253397582823
+    },
+    {
+      "primary_use": "Office",
+      "buildings": 243,
+      "median_kwh_m2": 124.25150851715355,
+      "q1": 75.08930360552344,
+      "q3": 194.66522990279952
+    },
+    {
+      "primary_use": "Lodging/residential",
+      "buildings": 133,
+      "median_kwh_m2": 85.87599569429496,
+      "q1": 68.75146921634182,
+      "q3": 127.71239111398513
+    },
+    {
+      "primary_use": "Parking",
+      "buildings": 22,
+      "median_kwh_m2": 14.321066389816018,
+      "q1": 8.471195852830736,
+      "q3": 31.77075362212894
+    }
+  ],
+  "always_on_offices_2017": {
+    "use": "Office",
+    "year": 2017,
+    "buildings": 243,
+    "flagged": 54,
+    "share": 0.2222222222222222,
+    "median_ratio": 0.824370584718717,
+    "top_examples": [
+      "Hog_office_Buford",
+      "Cockatoo_office_Lorraine",
+      "Panther_office_Valarie",
+      "Rat_office_Annis",
+      "Fox_office_Bernard"
+    ]
+  },
+  "runtime_s": 52.1
+}

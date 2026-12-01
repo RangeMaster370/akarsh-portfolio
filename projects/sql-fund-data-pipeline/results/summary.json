@@ -1,0 +1,129 @@
+{
+  "clean": {
+    "price_rows": 1500,
+    "trade_rows": 900,
+    "injected": {},
+    "rejected": {},
+    "checks": {
+      "negative_positions": 0,
+      "duplicate_trade_ids_in_staging": 0,
+      "prices_missing_for_calendar": 0,
+      "orphan_trades": 0,
+      "trades_not_all_accounted": 0,
+      "prices_not_all_accounted": 0,
+      "duplicate_price_keys_in_staging": 0,
+      "staged_trades_without_price": 0,
+      "drawdown_positive": 0
+    },
+    "publishable": true,
+    "build_s": 0.053
+  },
+  "faulty": {
+    "price_rows": 1505,
+    "trade_rows": 909,
+    "injected": {
+      "trades:duplicate_id": 1,
+      "trades:non_positive_quantity": 1,
+      "trades:unknown_security": 1,
+      "trades:missing_value": 1,
+      "trades:price_outside_band": 1,
+      "trades:not_a_business_day": 1,
+      "trades:invalid_side": 1,
+      "trades:not_numeric": 1,
+      "trades:non_positive_price": 1,
+      "prices:not_numeric": 1,
+      "prices:non_positive_price": 1,
+      "prices:duplicate_row": 1,
+      "prices:conflicting_close": 2,
+      "prices:unknown_security": 1
+    },
+    "rejected": {
+      "prices:conflicting_close": 2,
+      "prices:duplicate_row": 1,
+      "prices:non_positive_price": 1,
+      "prices:not_numeric": 1,
+      "prices:unknown_security": 1,
+      "trades:duplicate_id": 1,
+      "trades:invalid_side": 1,
+      "trades:missing_value": 1,
+      "trades:non_positive_price": 1,
+      "trades:non_positive_quantity": 1,
+      "trades:not_a_business_day": 1,
+      "trades:not_numeric": 1,
+      "trades:price_outside_band": 1,
+      "trades:unknown_security": 1
+    },
+    "checks": {
+      "negative_positions": 0,
+      "duplicate_trade_ids_in_staging": 0,
+      "prices_missing_for_calendar": 1,
+      "orphan_trades": 0,
+      "trades_not_all_accounted": 0,
+      "prices_not_all_accounted": 0,
+      "duplicate_price_keys_in_staging": 0,
+      "staged_trades_without_price": 0,
+      "drawdown_positive": 0
+    },
+    "publishable": false,
+    "build_s": 0.051
+  },
+  "faults_injected": {
+    "trades:duplicate_id": 1,
+    "trades:non_positive_quantity": 1,
+    "trades:unknown_security": 1,
+    "trades:missing_value": 1,
+    "trades:price_outside_band": 1,
+    "trades:not_a_business_day": 1,
+    "trades:invalid_side": 1,
+    "trades:not_numeric": 1,
+    "trades:non_positive_price": 1,
+    "prices:not_numeric": 1,
+    "prices:non_positive_price": 1,
+    "prices:duplicate_row": 1,
+    "prices:conflicting_close": 2,
+    "prices:unknown_security": 1
+  },
+  "faults_detected": {
+    "trades:duplicate_id": 1,
+    "trades:non_positive_quantity": 1,
+    "trades:unknown_security": 1,
+    "trades:missing_value": 1,
+    "trades:price_outside_band": 1,
+    "trades:not_a_business_day": 1,
+    "trades:invalid_side": 1,
+    "trades:not_numeric": 1,
+    "trades:non_positive_price": 1,
+    "prices:not_numeric": 1,
+    "prices:non_positive_price": 1,
+    "prices:duplicate_row": 1,
+    "prices:conflicting_close": 2,
+    "prices:unknown_security": 1
+  },
+  "all_injected_faults_detected": true,
+  "unexpected_rejects": {},
+  "clean_build_publishable": true,
+  "faulty_build_publishable": false,
+  "faulty_failed_checks": {
+    "prices_missing_for_calendar": 1
+  },
+  "sql_vs_numpy_max_abs_diff_value": 0.0,
+  "sql_vs_numpy_max_abs_diff_return": 0.0,
+  "performance": {
+    "F1": {
+      "days": 250,
+      "total_return": -0.04673448521469126,
+      "max_drawdown": -0.06878019356656662
+    },
+    "F2": {
+      "days": 250,
+      "total_return": -0.016187626540836275,
+      "max_drawdown": -0.08538418775135836
+    },
+    "F3": {
+      "days": 250,
+      "total_return": 0.004546652931352035,
+      "max_drawdown": -0.06320173957689668
+    }
+  },
+  "note": "Synthetic data generated with a fixed seed; no real fund or client data."
+}

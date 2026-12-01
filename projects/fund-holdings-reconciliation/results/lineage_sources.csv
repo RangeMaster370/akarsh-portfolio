@@ -1,0 +1,11 @@
+source_id,kind,url,sha256
+0001410368-26-086655,sec_nport,https://www.sec.gov/Archives/edgar/data/872323/000141036826086655/primary_doc.xml,2808eb3c36079edf26372d10df7cf51a0a8ecb22a88d43591601668b30bd834f
+0001410368-26-086654,sec_nport,https://www.sec.gov/Archives/edgar/data/872323/000141036826086654/primary_doc.xml,f6e29be8d485e17d8a5084e3f7ecf89ecca177112c260b8cfd957f267060cff3
+0001410368-26-086650,sec_nport,https://www.sec.gov/Archives/edgar/data/872323/000141036826086650/primary_doc.xml,33f87b4f07658499c4e9343f55e41554bef3b2be9d240a22651144c0a589cc66
+0001410368-26-086647,sec_nport,https://www.sec.gov/Archives/edgar/data/872323/000141036826086647/primary_doc.xml,fd889e28d9ca55d0b700aaaf8ef8c84f67bce10005fceb62d73c0bf9b63862f0
+0001410368-26-055174,sec_nport,https://www.sec.gov/Archives/edgar/data/872323/000141036826055174/primary_doc.xml,f82b04f1487ea81b794fcb3bb5b1a13a513f625851c2714e8f4d4ab7a37d30b9
+0001410368-26-055172,sec_nport,https://www.sec.gov/Archives/edgar/data/872323/000141036826055172/primary_doc.xml,b24a4d9bd5c1c4741d200387e5698a527f0c2d5cc1a2d8f952b5c696f7596739
+0001410368-26-055171,sec_nport,https://www.sec.gov/Archives/edgar/data/872323/000141036826055171/primary_doc.xml,e7a61f55603eb3b8cb396706e280880bde72492aa178b6124c0ec28f0229014d
+0001410368-26-055166,sec_nport,https://www.sec.gov/Archives/edgar/data/872323/000141036826055166/primary_doc.xml,98dcc228d51307cf3c36ab764a58a14208da2c62742b36d551387f8ef9fe33fd
+gleif,gleif_lei_records,https://api.gleif.org/api/v1/lei-records?filter[lei]=<the LEIs in the filings>,1b236e65d50052eef010f7d3cafc569835643ace7d77457353f03bd88aacf4e4
+ecb,ecb_exr,https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+EUR+JPY+IDR+KRW+CHF+INR+SEK+DKK+HKD+CAD+CLP+MXN+PHP+SGD+AUD+THB+NOK.EUR.SP00.A?startPeriod=2026-03-20&endPeriod=2026-07-10&format=csvdata,70d9a4b147cfe776770684f1d6f8840508134767fb96c6c84ff065daccaf5c41

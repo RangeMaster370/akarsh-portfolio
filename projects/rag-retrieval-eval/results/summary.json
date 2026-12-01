@@ -1,0 +1,153 @@
+{
+  "documents": 40,
+  "questions": 840,
+  "question_types": {
+    "direct": 280,
+    "paraphrase": 280,
+    "heldout": 280
+  },
+  "metrics": {
+    "tfidf_chunk1": {
+      "mrr": 0.6528968253968255,
+      "recall@1": 0.5142857142857142,
+      "recall@3": 0.7607142857142857,
+      "recall@5": 0.9107142857142857,
+      "recall3_by_type": {
+        "direct": 0.8964285714285715,
+        "paraphrase": 0.6964285714285714,
+        "heldout": 0.6892857142857143
+      }
+    },
+    "bm25_chunk1": {
+      "mrr": 0.6839285714285714,
+      "recall@1": 0.5571428571428572,
+      "recall@3": 0.7761904761904762,
+      "recall@5": 0.9178571428571428,
+      "recall3_by_type": {
+        "direct": 0.9071428571428571,
+        "paraphrase": 0.7107142857142857,
+        "heldout": 0.7107142857142857
+      }
+    },
+    "bm25_expand_chunk1": {
+      "mrr": 0.8222817460317461,
+      "recall@1": 0.7488095238095238,
+      "recall@3": 0.8726190476190476,
+      "recall@5": 0.9583333333333334,
+      "recall3_by_type": {
+        "direct": 0.9071428571428571,
+        "paraphrase": 1.0,
+        "heldout": 0.7107142857142857
+      }
+    },
+    "tfidf_chunk3": {
+      "mrr": 0.8189880952380952,
+      "recall@1": 0.6738095238095239,
+      "recall@3": 0.9904761904761905,
+      "recall@5": 1.0,
+      "recall3_by_type": {
+        "direct": 1.0,
+        "paraphrase": 0.9892857142857143,
+        "heldout": 0.9821428571428571
+      }
+    },
+    "bm25_chunk3": {
+      "mrr": 0.8376984126984126,
+      "recall@1": 0.7047619047619048,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall3_by_type": {
+        "direct": 1.0,
+        "paraphrase": 1.0,
+        "heldout": 1.0
+      }
+    },
+    "bm25_expand_chunk3": {
+      "mrr": 0.9021825396825396,
+      "recall@1": 0.8214285714285714,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall3_by_type": {
+        "direct": 1.0,
+        "paraphrase": 1.0,
+        "heldout": 1.0
+      }
+    }
+  },
+  "error_analysis": {
+    "tfidf_chunk1": {
+      "failures": 201,
+      "by_category": {
+        "right_fund_wrong_sentence": 200,
+        "wrong_fund": 1
+      },
+      "examples": [
+        {
+          "category": "right_fund_wrong_sentence",
+          "question": "What is the largest permitted weight of one company in Alderwood Small Cap Fund?",
+          "gold": "DOC000 sentence 2",
+          "top1": "DOC000 sentences 0-0: Alderwood Small Cap Fund rebalances its holdings every year."
+        },
+        {
+          "category": "wrong_fund",
+          "question": "What do shareholders of Alder Small Cap Fund pay the manager each year?",
+          "gold": "DOC010 sentence 6",
+          "top1": "DOC000 sentences 0-0: Alderwood Small Cap Fund rebalances its holdings every year."
+        }
+      ]
+    },
+    "bm25_chunk1": {
+      "failures": 188,
+      "by_category": {
+        "right_fund_wrong_sentence": 188
+      },
+      "examples": [
+        {
+          "category": "right_fund_wrong_sentence",
+          "question": "What is the largest permitted weight of one company in Alderwood Small Cap Fund?",
+          "gold": "DOC000 sentence 2",
+          "top1": "DOC000 sentences 0-0: Alderwood Small Cap Fund rebalances its holdings every year."
+        }
+      ]
+    },
+    "bm25_expand_chunk1": {
+      "failures": 107,
+      "by_category": {
+        "right_fund_wrong_sentence": 107
+      },
+      "examples": [
+        {
+          "category": "right_fund_wrong_sentence",
+          "question": "What is the smallest first deposit accepted by Alderwood Small Cap Fund?",
+          "gold": "DOC000 sentence 3",
+          "top1": "DOC000 sentences 2-2: No single issuer may exceed 15 percent of the net assets of Alderwood Small Cap Fund."
+        }
+      ]
+    },
+    "tfidf_chunk3": {
+      "failures": 8,
+      "by_category": {
+        "right_fund_wrong_sentence": 8
+      },
+      "examples": [
+        {
+          "category": "right_fund_wrong_sentence",
+          "question": "When can investors buy or sell shares of Riverside Emerging Markets Fund?",
+          "gold": "DOC006 sentence 6",
+          "top1": "DOC006 sentences 3-5: No single issuer may exceed 15 percent of the net assets of Riverside Emerging Markets Fund. Riverside Emerging Markets Fund rebalances its "
+        }
+      ]
+    },
+    "bm25_chunk3": {
+      "failures": 0,
+      "by_category": {},
+      "examples": []
+    },
+    "bm25_expand_chunk3": {
+      "failures": 0,
+      "by_category": {},
+      "examples": []
+    }
+  },
+  "note": "Retrieval only: no language model, no generation. Corpus and questions are synthetic, written from templates."
+}

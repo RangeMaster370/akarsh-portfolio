@@ -1,0 +1,3 @@
+matplotlib
+# external: avr-gcc and avr-libc (tested with avr-gcc 7.3.0), make, gcc, libelf,
+# and simavr built from source (set SIMAVR to the checkout; see docs/METHOD.md)

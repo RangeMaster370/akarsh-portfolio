@@ -1,0 +1,6 @@
+smell,injected,detected,rate,flag_rate_unmodified
+vague_term,231,174,0.7532,0.0455
+escape_clause,239,239,1.0,0.0124
+not_singular,215,186,0.8651,0.1116
+no_modal,188,188,1.0,0.0455
+not_measurable,26,15,0.5769,0.0165

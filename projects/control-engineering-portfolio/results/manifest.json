@@ -1,0 +1,28 @@
+{
+  "generated_at_utc": "2026-10-05T16:25:39.914462+00:00",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "source_sha256": "0f5df5a3e0551b52ef56a4c09ac7ca14e111aa5899934db0a44f8a0da93e2490",
+  "command": "python src/control_portfolio.py",
+  "artifact_sha256": {
+    "fault_actuator_loss.csv": "155f202a1658450c1765a3cb4df68ccfb2ca257535831e2f33189e300bfa74e5",
+    "fault_actuator_loss.svg": "1eb52531b5e129e98d9a94833d58764f41b96d28da683d4afb5c34299aaefb6f",
+    "fault_load_step.csv": "adb42a40eeae67259bcc8a6e3686dea4923f1055400b48716884775db43fa1e1",
+    "fault_load_step.svg": "c6241c4388b0baabc951c15aab22cd0d809914cb16b4ecf168a6985c07cf170d",
+    "fault_nominal.csv": "4b42914b020f3fbb308cedc1b38f077fd57115f4212148fc17066af45038191d",
+    "fault_nominal.svg": "4a5746a7a1f7bb1055b39fec08843558218c7c252d1b567714aa15bad071f152",
+    "fault_sensor_bias.csv": "81be50504adba2eec83d29f868779ce19ac21e5582e5a606888cfaac777cd3f5",
+    "fault_sensor_bias.svg": "2de38b1cf7d52256c50cc7c4d46b1bb143f26dc9db52615bb8a12165cbca7c14",
+    "gp_slice.svg": "b3591c6eeef6e512d33fad42678a7093e3685b00b264fc8b6e927a0f11918710",
+    "gp_test.csv": "12c2c29f7abe28d456370935d561ac3073baaa022659bd57d6c36e1e4b8a48f5",
+    "gp_train.csv": "6829b796e322d89f51b8fe1ba82b606ab486d262bd71177e7b3e55b18fd40a93",
+    "motor_flux_slice.svg": "ce06385f20a71eb71d8d4755af7b67f91cffa863d14163b54792374cda3a71e8",
+    "motor_test.csv": "4b29d512643c30375fd1f9192aaa50525d0892c247565344984cb45caca621ba",
+    "motor_torque_slice.svg": "f657b64ea073d3b34b268c676875aa7cf7a0465eb19bf90de88d9693f2f818cc",
+    "motor_train.csv": "cfe058f431690d36a4fa214eb4e7549b8030f9b5ee623d83373e8fa7491aa09d",
+    "pid_baseline.csv": "4b42914b020f3fbb308cedc1b38f077fd57115f4212148fc17066af45038191d",
+    "pid_baseline.svg": "dbfc412aec8ed5e13352a4bbf1f0efb6096d3cd452e3669dffb5b0855d769f7a",
+    "pid_sweep.csv": "009a3d02ce95e773c43e77cd6aff56710c5f2c0b4e395376e16d4fbdf1048be7",
+    "summary.json": "0742521b62a4d36a1a228c6ba8acac29ec228a577d0e3e3dbb45df4334125754"
+  }
+}

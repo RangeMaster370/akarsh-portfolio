@@ -1,0 +1,13 @@
+{
+  "generated_utc": "2026-10-31T19:30:57+00:00",
+  "python": "3.13.16",
+  "results": {
+    "REPORT.md": "3cb3b0013d42f4d0e782795ed26a2b9fd430f6ecf2ca878709711a30d0b16b64",
+    "classifier_f1.svg": "5b6c94b0006f8381e542dfd035699d7cacf2f9c283bf0057a442fa1090fd2103",
+    "smell_detection.csv": "f0cc3ff51f83a3e269a60f58e9d95dcac81dff4685906a7a1fdc82293600f2a4",
+    "smell_detection.svg": "88f8ea4f4faf1fb2a387477a143b084d49cd8f16bce0bcf324c8d14a7040981a",
+    "summary.json": "8d01326e8f4aee0c2e671381ac4ae35001f4928fc064421eeb05aa3055e7d0c3",
+    "trace_metrics.csv": "80ad1c4f05ec149cb3bcc77299456f81d36a12f908c0171c5a5b711e8f2eeb46",
+    "trace_recall_heldout.svg": "c6b2f4037170ad7b3961d99c38b3588ed8889b659739e12aecddb77068a0366c"
+  }
+}

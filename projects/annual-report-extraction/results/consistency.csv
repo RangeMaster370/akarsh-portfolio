@@ -1,0 +1,40 @@
+company,identity,year,gap,ok
+Apple,gross_profit_equals_revenue_minus_cost,2024,0.0,True
+Apple,assets_equal_liabilities_and_equity,2025,0.0,True
+Apple,gross_profit_equals_revenue_minus_cost,2025,0.0,True
+Apple,current_assets_within_total,2025,0.0,True
+Apple,liabilities_within_total,2025,0.0,True
+Apple,assets_equal_liabilities_and_equity,2026,0.0,True
+Apple,gross_profit_equals_revenue_minus_cost,2026,0.0,True
+Apple,current_assets_within_total,2026,0.0,True
+Apple,liabilities_within_total,2026,0.0,True
+Coca-Cola,gross_profit_equals_revenue_minus_cost,2023,0.0,True
+Coca-Cola,assets_equal_liabilities_and_equity,2024,0.0,True
+Coca-Cola,gross_profit_equals_revenue_minus_cost,2024,0.0,True
+Coca-Cola,current_assets_within_total,2024,0.0,True
+Coca-Cola,assets_equal_liabilities_and_equity,2025,0.0,True
+Coca-Cola,gross_profit_equals_revenue_minus_cost,2025,0.0,True
+Coca-Cola,current_assets_within_total,2025,0.0,True
+JPMorgan Chase,assets_equal_liabilities_and_equity,2024,0.0,True
+JPMorgan Chase,liabilities_within_total,2024,0.0,True
+JPMorgan Chase,assets_equal_liabilities_and_equity,2025,0.0,True
+JPMorgan Chase,liabilities_within_total,2025,0.0,True
+Microsoft,gross_profit_equals_revenue_minus_cost,2024,0.0,True
+Microsoft,assets_equal_liabilities_and_equity,2025,0.0,True
+Microsoft,gross_profit_equals_revenue_minus_cost,2025,0.0,True
+Microsoft,current_assets_within_total,2025,0.0,True
+Microsoft,liabilities_within_total,2025,0.0,True
+Microsoft,assets_equal_liabilities_and_equity,2026,0.0,True
+Microsoft,gross_profit_equals_revenue_minus_cost,2026,0.0,True
+Microsoft,current_assets_within_total,2026,0.0,True
+Microsoft,liabilities_within_total,2026,0.0,True
+Goldman Sachs,assets_equal_liabilities_and_equity,2024,0.0,True
+Goldman Sachs,liabilities_within_total,2024,0.0,True
+Goldman Sachs,assets_equal_liabilities_and_equity,2025,0.0,True
+Goldman Sachs,liabilities_within_total,2025,0.0,True
+Visa,assets_equal_liabilities_and_equity,2024,0.0,True
+Visa,current_assets_within_total,2024,0.0,True
+Visa,liabilities_within_total,2024,0.0,True
+Visa,assets_equal_liabilities_and_equity,2025,0.0,True
+Visa,current_assets_within_total,2025,0.0,True
+Visa,liabilities_within_total,2025,0.0,True

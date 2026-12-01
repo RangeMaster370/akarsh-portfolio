@@ -1,0 +1,11 @@
+{
+  "generated_utc": "2026-11-03T23:26:10+00:00",
+  "python": "3.10.12",
+  "results": {
+    "REPORT.md": "afd1984938809a5ddee583f02bea1d0f0a6f9163d162da33bb3acfd91a811de6",
+    "fund_index.svg": "383142318f35ea68122f670626d152bc737db6bb7bfd21ec42d1a100a938a54a",
+    "fund_performance.csv": "b0a7186dff83648932cbec9253ed3d0504e122f21f8ed398e42fc19a4a3e1323",
+    "quality_report.csv": "0654927c8e64f2bf3ce911fe5fadee75a35086845e8138c829a9256e09ca249c",
+    "summary.json": "4f3fa7ca5a51d9d98ccfe17992acf043f38c3bb855b417ca5a921f6316ec3933"
+  }
+}

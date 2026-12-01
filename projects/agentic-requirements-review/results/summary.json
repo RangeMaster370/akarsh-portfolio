@@ -1,0 +1,270 @@
+{
+  "data": {
+    "source": "PROMISE_exp (Lima et al. 2019; tera-PROMISE NFR by Cleland-Huang), CC BY-SA 3.0",
+    "requirements": 969,
+    "train": 727,
+    "test": 242,
+    "trace_projects": [
+      8,
+      3,
+      46
+    ],
+    "synthetic_tests": 190,
+    "requirements_without_test": 58
+  },
+  "llm": "none: offline mode (rules + trained classifier). Hosted-LLM checker is implemented and unit-tested with a fake model only.",
+  "vector_store": "pgvector (HNSW, cosine)",
+  "classifier": {
+    "test_requirements": 242,
+    "accuracy_12_class": 0.7727272727272727,
+    "macro_f1_12_class": 0.6036733053720506,
+    "accuracy_functional_vs_nonfunctional": 0.8884297520661157,
+    "share_confidence_below_0_5": 0.5495867768595041,
+    "accuracy_when_confidence_ge_0_5": 0.944954128440367,
+    "accuracy_when_confidence_lt_0_5": 0.631578947368421,
+    "f1_by_class": {
+      "A": 0.4,
+      "F": 0.8841201716738197,
+      "FT": 0.5,
+      "L": 0.6666666666666666,
+      "LF": 0.8695652173913043,
+      "MN": 0.0,
+      "O": 0.6363636363636364,
+      "PE": 0.6923076923076923,
+      "PO": 0.5,
+      "SC": 0.7142857142857143,
+      "SE": 0.7761194029850746,
+      "US": 0.6046511627906976
+    }
+  },
+  "smells": {
+    "detection_on_injected_defects": {
+      "vague_term": {
+        "injected": 231,
+        "detected": 174,
+        "rate": 0.7532467532467533
+      },
+      "escape_clause": {
+        "injected": 239,
+        "detected": 239,
+        "rate": 1.0
+      },
+      "not_singular": {
+        "injected": 215,
+        "detected": 186,
+        "rate": 0.8651162790697674
+      },
+      "no_modal": {
+        "injected": 188,
+        "detected": 188,
+        "rate": 1.0
+      },
+      "not_measurable": {
+        "injected": 26,
+        "detected": 15,
+        "rate": 0.5769230769230769,
+        "note": "depends on the classifier agent recognising the category"
+      }
+    },
+    "flag_rate_on_unmodified_requirements": {
+      "vague_term": 0.045454545454545456,
+      "escape_clause": 0.012396694214876033,
+      "not_singular": 0.1115702479338843,
+      "no_modal": 0.045454545454545456,
+      "not_measurable": 0.01652892561983471
+    },
+    "examples_of_injected_defects": {
+      "vague_term": "The system shall provide a contractual agreement with an internet service provider for T3 access with 99.9999% availability efficiently.",
+      "escape_clause": "The system shall provide a contractual agreement with an internet service provider for T3 access with 99.9999% availability if necessary.",
+      "not_singular": "The system shall provide a contractual agreement with an internet service provider for T3 access with 99.9999% availability and shall also display the most frequently searched items by the user in the profile.",
+      "no_modal": "The system can provide a contractual agreement with an internet service provider for T3 access with 99.9999% availability.",
+      "not_measurable": "The system shall provide a contractual agreement with an internet service provider for T3 access with % availability."
+    }
+  },
+  "trace": {
+    "tune_project_8": {
+      "bm25": {
+        "tests": 73,
+        "recall@1": 0.9726027397260274,
+        "recall@3": 1.0,
+        "mrr": 0.9817351598173517
+      },
+      "dense_pgvector": {
+        "tests": 73,
+        "recall@1": 0.958904109589041,
+        "recall@3": 0.9726027397260274,
+        "mrr": 0.9684931506849316
+      },
+      "hybrid_rrf": {
+        "tests": 73,
+        "recall@1": 0.9726027397260274,
+        "recall@3": 0.9726027397260274,
+        "mrr": 0.9794520547945206
+      },
+      "hybrid_rrf_rerank": {
+        "tests": 73,
+        "recall@1": 0.9726027397260274,
+        "recall@3": 1.0,
+        "mrr": 0.9817351598173517
+      }
+    },
+    "heldout_projects_3_46": {
+      "bm25": {
+        "tests": 117,
+        "recall@1": 0.9401709401709402,
+        "recall@3": 0.9572649572649573,
+        "mrr": 0.9544159544159545
+      },
+      "dense_pgvector": {
+        "tests": 117,
+        "recall@1": 0.8290598290598291,
+        "recall@3": 0.9401709401709402,
+        "mrr": 0.8867996201329537
+      },
+      "hybrid_rrf": {
+        "tests": 117,
+        "recall@1": 0.9487179487179487,
+        "recall@3": 0.9572649572649573,
+        "mrr": 0.9565018315018314
+      },
+      "hybrid_rrf_rerank": {
+        "tests": 117,
+        "recall@1": 0.9487179487179487,
+        "recall@3": 0.9572649572649573,
+        "mrr": 0.9568376068376069
+      }
+    }
+  },
+  "store_agreement": {
+    "store": "pgvector (HNSW, cosine)",
+    "queries": 190,
+    "top5_overlap_mean": 1.0,
+    "top1_agreement": 1.0
+  },
+  "guardrails": {
+    "valid_findings": 52,
+    "valid_kept": 52,
+    "corrupted_findings": 40,
+    "corrupted_rejected": 40,
+    "corrupted_by_kind": {
+      "empty_evidence": 6,
+      "bad_label": 6,
+      "fake_id": 8,
+      "bad_confidence": 6,
+      "fake_evidence": 14
+    }
+  },
+  "graph": {
+    "requirements": 156,
+    "tests": 117,
+    "report": {
+      "requirements": 156,
+      "findings_by_smell": {
+        "vague_term": 2,
+        "not_singular": 4,
+        "not_measurable": 3,
+        "escape_clause": 5
+      },
+      "coverage_gaps": 44,
+      "rejected_by_guardrails": 0,
+      "escalated_to_human": 3
+    },
+    "log": [
+      "classify: 156 requirements",
+      "trace: 117 tests linked",
+      "quality: 14 raw findings",
+      "review: kept 14, rejected 0, escalated 3"
+    ],
+    "gap_detection": {
+      "true_gaps": 39,
+      "flagged": 44,
+      "correct": 38,
+      "precision": 0.8636363636363636,
+      "recall": 0.9743589743589743
+    },
+    "runtime_seconds": 0.367,
+    "ms_per_requirement": 2.35,
+    "sample_findings": [
+      {
+        "rid": "P03-R001",
+        "smell": "vague_term",
+        "evidence": "easy",
+        "source": "rules",
+        "confidence": 1.0
+      },
+      {
+        "rid": "P03-R005",
+        "smell": "vague_term",
+        "evidence": "intuitive",
+        "source": "rules",
+        "confidence": 1.0
+      },
+      {
+        "rid": "P03-R010",
+        "smell": "not_singular",
+        "evidence": "shall",
+        "source": "rules",
+        "confidence": 1.0
+      },
+      {
+        "rid": "P03-R011",
+        "smell": "not_measurable",
+        "evidence": "The system shall be available for use be",
+        "source": "rules+classifier",
+        "confidence": 0.899
+      },
+      {
+        "rid": "P03-R013",
+        "smell": "not_measurable",
+        "evidence": "system shall be able to handle all of th",
+        "source": "rules+classifier",
+        "confidence": 0.87
+      },
+      {
+        "rid": "P03-R048",
+        "smell": "not_singular",
+        "evidence": "must",
+        "source": "rules",
+        "confidence": 1.0
+      }
+    ]
+  },
+  "human_in_the_loop": {
+    "input": "8 real performance/availability requirements with their numbers removed",
+    "paused_for_review": true,
+    "items_shown_to_reviewer": 2,
+    "reviewer_rejected": 1,
+    "rejected_items_removed": true,
+    "final_findings": 3,
+    "resumed_from_checkpoint": true
+  },
+  "mcp": {
+    "tools": [
+      "check_requirement",
+      "classify_requirement",
+      "trace_test"
+    ],
+    "check_requirement_demo": {
+      "result": [
+        {
+          "rid": "DEMO-1",
+          "smell": "vague_term",
+          "evidence": "quickly",
+          "source": "rules",
+          "confidence": 1.0
+        },
+        {
+          "rid": "DEMO-1",
+          "smell": "escape_clause",
+          "evidence": "where possible",
+          "source": "rules",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "classify_requirement_demo": {
+      "label": "PE",
+      "confidence": 0.605
+    }
+  }
+}

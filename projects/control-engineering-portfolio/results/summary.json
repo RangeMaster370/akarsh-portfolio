@@ -1,0 +1,73 @@
+{
+  "provenance": "New AI-assisted reconstruction; synthetic model and results, not original project evidence.",
+  "pid_baseline": {
+    "overshoot_percent": 0.0,
+    "settling_time_2pct_s": 6.17,
+    "integral_absolute_error": 0.915905494374615,
+    "final_mean_tracking_error": 0.0002010777988867564,
+    "final_mean_sensor_error": 0.0002010777988867564,
+    "saturation_fraction": 0.005291005291005291
+  },
+  "fault_scenarios": {
+    "nominal": {
+      "overshoot_percent": 0.0,
+      "settling_time_2pct_s": 6.17,
+      "integral_absolute_error": 0.915905494374615,
+      "final_mean_tracking_error": 0.0002010777988867564,
+      "final_mean_sensor_error": 0.0002010777988867564,
+      "saturation_fraction": 0.005291005291005291
+    },
+    "load_step": {
+      "overshoot_percent": 0.0,
+      "settling_time_2pct_s": 11.32,
+      "integral_absolute_error": 1.0799208302971923,
+      "final_mean_tracking_error": 0.0022782190959531544,
+      "final_mean_sensor_error": 0.0022782190959531544,
+      "saturation_fraction": 0.005291005291005291
+    },
+    "sensor_bias": {
+      "overshoot_percent": 0.0,
+      "settling_time_2pct_s": null,
+      "integral_absolute_error": 1.734194931674434,
+      "final_mean_tracking_error": 0.09932146168367806,
+      "final_mean_sensor_error": -0.0006785383163219746,
+      "saturation_fraction": 0.005291005291005291
+    },
+    "actuator_loss": {
+      "overshoot_percent": 0.0,
+      "settling_time_2pct_s": null,
+      "integral_absolute_error": 1.3938188806478666,
+      "final_mean_tracking_error": 0.02500063170918946,
+      "final_mean_sensor_error": 0.02500063170918946,
+      "saturation_fraction": 0.1934156378600823
+    }
+  },
+  "gp": {
+    "seed": 20261005,
+    "train_points": 100,
+    "test_points": 150,
+    "test_rmse": 0.001375670799702689,
+    "test_max_absolute_error": 0.010899215759037073
+  },
+  "motor_surrogate": {
+    "provenance": "New synthetic analytic motor map; not original thesis data or FEM output.",
+    "seed": 20261006,
+    "train_points": 160,
+    "test_points": 180,
+    "torque_test_rmse": 0.00044790286154170985,
+    "flux_d_test_rmse": 0.00030858382708715617,
+    "flux_q_test_rmse": 6.863940206974073e-05,
+    "torque_mean_baseline_rmse": 0.7708165684905554
+  },
+  "model": {
+    "type": "normalized second-order position plant",
+    "omega": 4,
+    "damping": 0.7,
+    "dt_s": 0.01,
+    "duration_s": 18,
+    "reference_step_s": 1,
+    "event_time_s": 9,
+    "command_limit": 1.5,
+    "derivative_filter_tau_s": 0.05
+  }
+}

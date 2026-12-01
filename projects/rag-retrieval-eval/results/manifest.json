@@ -1,0 +1,10 @@
+{
+  "generated_utc": "2026-10-11T17:22:02+00:00",
+  "python": "3.13.16",
+  "results": {
+    "REPORT.md": "79927f5b0e00b20ba58d5f3972ff3a4e209e8e307ddd24edc94e07f6d0dba38d",
+    "recall_by_method.svg": "2f51c1babb2ba10a224beddbd7b3face85e69c84c357e668c1773674f3e21b76",
+    "retrieval_metrics.csv": "7a706c3e93e2ed49687427fd4b82320676384e4a9ebdb6ae07700b569d836d1c",
+    "summary.json": "1f86b925e0aab2007ebb0f569ffd7ef91972a8ec9f3e9c692cc18704ac10f0c7"
+  }
+}

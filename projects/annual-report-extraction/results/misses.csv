@@ -1,0 +1,39 @@
+company,split,field,year,truth,concept,status,note,label_in_filing
+Microsoft,held-out,dividends_paid,2024,21771000000.0,us-gaap:PaymentsOfDividendsCommonStock,abstain,label not found,Common stock cash dividends paid
+Microsoft,held-out,dividends_paid,2025,24082000000.0,us-gaap:PaymentsOfDividendsCommonStock,abstain,label not found,Common stock cash dividends paid
+Microsoft,held-out,dividends_paid,2026,26445000000.0,us-gaap:PaymentsOfDividendsCommonStock,abstain,label not found,Common stock cash dividends paid
+Microsoft,held-out,financing_cash_flow,2024,-37757000000.0,us-gaap:NetCashProvidedByUsedInFinancingActivities,abstain,label not found,Net cash used in financing
+Microsoft,held-out,financing_cash_flow,2025,-51699000000.0,us-gaap:NetCashProvidedByUsedInFinancingActivities,abstain,label not found,Net cash used in financing
+Microsoft,held-out,financing_cash_flow,2026,-52546000000.0,us-gaap:NetCashProvidedByUsedInFinancingActivities,abstain,label not found,Net cash used in financing
+Microsoft,held-out,investing_cash_flow,2024,-96970000000.0,us-gaap:NetCashProvidedByUsedInInvestingActivities,abstain,label not found,Net cash used in investing
+Microsoft,held-out,investing_cash_flow,2025,-72599000000.0,us-gaap:NetCashProvidedByUsedInInvestingActivities,abstain,label not found,Net cash used in investing
+Microsoft,held-out,investing_cash_flow,2026,-139500000000.0,us-gaap:NetCashProvidedByUsedInInvestingActivities,abstain,label not found,Net cash used in investing
+Microsoft,held-out,operating_cash_flow,2024,118548000000.0,us-gaap:NetCashProvidedByUsedInOperatingActivities,abstain,label not found,Net cash from operations
+Microsoft,held-out,operating_cash_flow,2025,136162000000.0,us-gaap:NetCashProvidedByUsedInOperatingActivities,abstain,label not found,Net cash from operations
+Microsoft,held-out,operating_cash_flow,2026,182935000000.0,us-gaap:NetCashProvidedByUsedInOperatingActivities,abstain,label not found,Net cash from operations
+Goldman Sachs,held-out,capex,2023,2316000000.0,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,abstain,label not found,"Purchase of property, leasehold improvements and equipment"
+Goldman Sachs,held-out,capex,2024,2091000000.0,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,abstain,label not found,"Purchase of property, leasehold improvements and equipment"
+Goldman Sachs,held-out,capex,2025,2064000000.0,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,abstain,label not found,"Purchase of property, leasehold improvements and equipment"
+Goldman Sachs,held-out,diluted_shares,2023,345800000.0,us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding,abstain,label not found,Diluted
+Goldman Sachs,held-out,diluted_shares,2024,333600000.0,us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding,abstain,label not found,Diluted
+Goldman Sachs,held-out,diluted_shares,2025,317600000.0,us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding,abstain,label not found,Diluted
+Goldman Sachs,held-out,dividends_paid,2023,4189000000.0,us-gaap:PaymentsOfDividends,abstain,label not found,"Dividends and dividend equivalents paid on common stock, preferred stock and share-based awards"
+Goldman Sachs,held-out,dividends_paid,2024,4497000000.0,us-gaap:PaymentsOfDividends,abstain,label not found,"Dividends and dividend equivalents paid on common stock, preferred stock and share-based awards"
+Goldman Sachs,held-out,dividends_paid,2025,5277000000.0,us-gaap:PaymentsOfDividends,abstain,label not found,"Dividends and dividend equivalents paid on common stock, preferred stock and share-based awards"
+Goldman Sachs,held-out,income_tax,2023,2223000000.0,us-gaap:IncomeTaxExpenseBenefit,abstain,label not found,Provision for taxes
+Goldman Sachs,held-out,income_tax,2024,4121000000.0,us-gaap:IncomeTaxExpenseBenefit,abstain,label not found,Provision for taxes
+Goldman Sachs,held-out,income_tax,2025,4676000000.0,us-gaap:IncomeTaxExpenseBenefit,abstain,label not found,Provision for taxes
+Goldman Sachs,held-out,pretax_income,2023,10739000000.0,us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,abstain,label not found,Pre-tax earnings
+Goldman Sachs,held-out,pretax_income,2024,18397000000.0,us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,abstain,label not found,Pre-tax earnings
+Goldman Sachs,held-out,pretax_income,2025,21852000000.0,us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,abstain,label not found,Pre-tax earnings
+Visa,held-out,capex,2023,1059000000.0,us-gaap:PaymentsToAcquireProductiveAssets,abstain,label not found,"Purchases of property, equipment and technology"
+Visa,held-out,capex,2024,1257000000.0,us-gaap:PaymentsToAcquireProductiveAssets,abstain,label not found,"Purchases of property, equipment and technology"
+Visa,held-out,capex,2025,1482000000.0,us-gaap:PaymentsToAcquireProductiveAssets,abstain,label not found,"Purchases of property, equipment and technology"
+Visa,held-out,income_tax,2023,3764000000.0,us-gaap:IncomeTaxExpenseBenefit,abstain,label not found,Income tax provision
+Visa,held-out,income_tax,2024,4173000000.0,us-gaap:IncomeTaxExpenseBenefit,abstain,label not found,Income tax provision
+Visa,held-out,income_tax,2025,4136000000.0,us-gaap:IncomeTaxExpenseBenefit,abstain,label not found,Income tax provision
+Visa,held-out,retained_earnings,2024,17289000000.0,us-gaap:RetainedEarningsAccumulatedDeficit,abstain,label not found,Accumulated income
+Visa,held-out,retained_earnings,2025,15106000000.0,us-gaap:RetainedEarningsAccumulatedDeficit,abstain,label not found,Accumulated income
+Visa,held-out,share_repurchases,2023,12101000000.0,us-gaap:PaymentsForRepurchaseOfCommonStock,abstain,label not found,Repurchases of class A common stock
+Visa,held-out,share_repurchases,2024,16713000000.0,us-gaap:PaymentsForRepurchaseOfCommonStock,abstain,label not found,Repurchases of class A common stock
+Visa,held-out,share_repurchases,2025,18316000000.0,us-gaap:PaymentsForRepurchaseOfCommonStock,abstain,label not found,Repurchases of class A common stock

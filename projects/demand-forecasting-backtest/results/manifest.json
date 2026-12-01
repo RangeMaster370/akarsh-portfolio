@@ -1,0 +1,12 @@
+{
+  "generated_utc": "2026-10-11T17:37:55+00:00",
+  "python": "3.13.16",
+  "results": {
+    "REPORT.md": "a044634fd482f5b8dae53dfac9736ab6cdbdeaee4ff887599f79fb67af732e02",
+    "backtest_by_origin.csv": "2d60386c88ca976501252b79312ed525754cfd6c7f48612c94954dbc8d62ddca",
+    "backtest_summary.csv": "4042883a45c2b89a90f0dc597fcef5cfa5db40c2ee0efe561e26c59c4c3dd81a",
+    "example_forecast.svg": "5364b319d943fc8e5888cb7cd4ece2bf1cd164ca1054b95a16621bbd8ed728af",
+    "mase_by_model.svg": "d15ce408c27b2e9ed3b22b61d10a08ac5039a69982eea605789e4ce6eab5f0c1",
+    "summary.json": "d220b5269f5ffc611d58db807514d20f7527477b1c8dc2238538d8936dce9801"
+  }
+}

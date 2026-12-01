@@ -1,0 +1,12 @@
+flowchart LR
+  A[BDG2 raw CSV<br/>1,578 meters x 17,544 h] --> B[01 load<br/>wide to long, text]
+  B --> C[02 quality rules<br/>missing, unparseable, negative,<br/>flat line 24 h, spike 5x p99]
+  C -->|rejects with reason| R[(stg_rejects)]
+  C --> D[03 dimensions<br/>date, site, building]
+  C --> E[04 facts<br/>electricity daily, weather daily]
+  D --> F[05 checks<br/>grain, keys, reconciliation]
+  E --> F
+  F --> G[Parquet export]
+  G --> H[Fabric lakehouse<br/>semantic model + DAX]
+  E --> I[reference.py<br/>expected DAX values]
+  I -.compare.-> H

@@ -1,0 +1,57 @@
+check_name,accession,holding_no,detail
+country_differs_from_lei_legal_address,0001410368-26-055166,53,NL vs GB
+country_differs_from_lei_legal_address,0001410368-26-055171,56,NL vs IT
+country_differs_from_lei_legal_address,0001410368-26-055172,63,NL vs GB
+country_differs_from_lei_legal_address,0001410368-26-055174,26,NL vs GB
+country_differs_from_lei_legal_address,0001410368-26-086647,56,NL vs IT
+country_differs_from_lei_legal_address,0001410368-26-086650,54,NL vs GB
+country_differs_from_lei_legal_address,0001410368-26-086654,26,NL vs GB
+country_differs_from_lei_legal_address,0001410368-26-086655,62,NL vs GB
+fx_outside_band,0001410368-26-055166,,2026-03-31 DKK fund 6.465200 ECB 6.499391 (-52.6 bp)
+fx_outside_band,0001410368-26-055166,,2026-03-31 EUR fund 0.865164 ECB 0.869716 (-52.3 bp)
+fx_outside_band,0001410368-26-055166,,2026-03-31 SEK fund 9.466650 ECB 9.517307 (-53.2 bp)
+fx_outside_band,0001410368-26-055171,,2026-03-31 DKK fund 6.465200 ECB 6.499391 (-52.6 bp)
+fx_outside_band,0001410368-26-055171,,2026-03-31 EUR fund 0.865164 ECB 0.869716 (-52.3 bp)
+fx_outside_band,0001410368-26-055171,,2026-03-31 NOK fund 9.682900 ECB 9.751696 (-70.5 bp)
+fx_outside_band,0001410368-26-055171,,2026-03-31 SEK fund 9.466650 ECB 9.517307 (-53.2 bp)
+fx_outside_band,0001410368-26-055171,,2026-03-31 THB fund 32.980000 ECB 32.759610 (+67.3 bp)
+fx_outside_band,0001410368-26-055172,,2026-03-31 DKK fund 6.465200 ECB 6.499391 (-52.6 bp)
+fx_outside_band,0001410368-26-055172,,2026-03-31 EUR fund 0.865164 ECB 0.869716 (-52.3 bp)
+fx_outside_band,0001410368-26-055172,,2026-03-31 INR fund 94.848750 ECB 93.823969 (+109.2 bp)
+fx_outside_band,0001410368-26-055172,,2026-03-31 SEK fund 9.466650 ECB 9.517307 (-53.2 bp)
+fx_outside_band,0001410368-26-055174,,2026-03-31 DKK fund 6.465200 ECB 6.499391 (-52.6 bp)
+fx_outside_band,0001410368-26-055174,,2026-03-31 EUR fund 0.865164 ECB 0.869716 (-52.3 bp)
+fx_outside_band,0001410368-26-086647,,2026-06-30 AUD fund 1.444356 ECB 1.451992 (-52.6 bp)
+lei_name_mismatch,0001410368-26-055171,12,Duerr AG | Dürr Aktiengesellschaft
+lei_name_mismatch,0001410368-26-086647,10,Duerr AG | Dürr Aktiengesellschaft
+lei_name_mismatch,0001410368-26-086650,12,"Cooper Cos Inc/The | THE COOPER COMPANIES, INC."
+lei_registration_not_issued,0001410368-26-055166,38,LAPSED
+lei_registration_not_issued,0001410368-26-055171,16,LAPSED
+lei_registration_not_issued,0001410368-26-055171,17,LAPSED
+lei_registration_not_issued,0001410368-26-055171,18,LAPSED
+lei_registration_not_issued,0001410368-26-055171,23,LAPSED
+lei_registration_not_issued,0001410368-26-055172,4,LAPSED
+lei_registration_not_issued,0001410368-26-086647,13,LAPSED
+lei_registration_not_issued,0001410368-26-086647,15,LAPSED
+lei_registration_not_issued,0001410368-26-086647,16,LAPSED
+lei_registration_not_issued,0001410368-26-086647,21,LAPSED
+lei_registration_not_issued,0001410368-26-086650,40,LAPSED
+lei_registration_not_issued,0001410368-26-086655,6,LAPSED
+no_lei,0001410368-26-055166,29,Hamamatsu Photonics KK
+no_lei,0001410368-26-055171,20,Hamamatsu Photonics KK
+no_lei,0001410368-26-055171,21,Jeol Ltd
+no_lei,0001410368-26-055171,24,Katitas Co Ltd
+no_lei,0001410368-26-055171,27,BNK Financial Group Inc
+no_lei,0001410368-26-055171,44,Megacable Holdings SAB de CV
+no_lei,0001410368-26-055171,49,iM Financial Group Co Ltd
+no_lei,0001410368-26-055171,50,Sarana Menara Nusantara Tbk PT
+no_lei,0001410368-26-055171,58,Visional Inc
+no_lei,0001410368-26-086647,19,Jeol Ltd
+no_lei,0001410368-26-086647,22,Katitas Co Ltd
+no_lei,0001410368-26-086647,26,BNK Financial Group Inc
+no_lei,0001410368-26-086647,44,Megacable Holdings SAB de CV
+no_lei,0001410368-26-086647,49,iM Financial Group Co Ltd
+no_lei,0001410368-26-086647,50,Sarana Menara Nusantara Tbk PT
+no_lei,0001410368-26-086647,58,Visional Inc
+no_reference_rate,0001410368-26-055171,6,CLP
+no_reference_rate,0001410368-26-086647,6,CLP

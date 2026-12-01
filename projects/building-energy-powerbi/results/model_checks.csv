@@ -1,0 +1,10 @@
+check,expected,actual,pass
+"fact grain unique (date_key, building_key)",1153518.0,1153518.0,True
+every fact building_key exists in dim_building,0.0,0.0,True
+every fact date_key exists in dim_date,0.0,0.0,True
+every fact site_key matches the building's site,0.0,0.0,True
+hourly readings in = hours in fact,27684432.0,27684432.0,True
+valid kWh in staging = kWh in fact (difference),0.0,0.0012211799621582031,True
+rejected hours = sum of reason columns,4262818.0,4262818.0,True
+"weather grain unique (date_key, site_key)",13869.0,13869.0,True
+every weather site_key exists in dim_site,0.0,0.0,True

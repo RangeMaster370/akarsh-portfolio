@@ -1,0 +1,89 @@
+{
+ "fetched": "2026-11-03T23:49:16.487Z",
+ "files": [
+  {
+   "source_id": "0001410368-26-086655",
+   "kind": "sec_nport",
+   "url": "https://www.sec.gov/Archives/edgar/data/872323/000141036826086655/primary_doc.xml",
+   "sha256": "2808eb3c36079edf26372d10df7cf51a0a8ecb22a88d43591601668b30bd834f",
+   "series": "Oakmark International Fund",
+   "period": "2026-06-30",
+   "filed": "2026-08-26"
+  },
+  {
+   "source_id": "0001410368-26-086654",
+   "kind": "sec_nport",
+   "url": "https://www.sec.gov/Archives/edgar/data/872323/000141036826086654/primary_doc.xml",
+   "sha256": "f6e29be8d485e17d8a5084e3f7ecf89ecca177112c260b8cfd957f267060cff3",
+   "series": "Oakmark Global Select Fund",
+   "period": "2026-06-30",
+   "filed": "2026-08-26"
+  },
+  {
+   "source_id": "0001410368-26-086650",
+   "kind": "sec_nport",
+   "url": "https://www.sec.gov/Archives/edgar/data/872323/000141036826086650/primary_doc.xml",
+   "sha256": "33f87b4f07658499c4e9343f55e41554bef3b2be9d240a22651144c0a589cc66",
+   "series": "Oakmark Global Fund",
+   "period": "2026-06-30",
+   "filed": "2026-08-26"
+  },
+  {
+   "source_id": "0001410368-26-086647",
+   "kind": "sec_nport",
+   "url": "https://www.sec.gov/Archives/edgar/data/872323/000141036826086647/primary_doc.xml",
+   "sha256": "fd889e28d9ca55d0b700aaaf8ef8c84f67bce10005fceb62d73c0bf9b63862f0",
+   "series": "Oakmark International Small Cap Fund",
+   "period": "2026-06-30",
+   "filed": "2026-08-26"
+  },
+  {
+   "source_id": "0001410368-26-055174",
+   "kind": "sec_nport",
+   "url": "https://www.sec.gov/Archives/edgar/data/872323/000141036826055174/primary_doc.xml",
+   "sha256": "f82b04f1487ea81b794fcb3bb5b1a13a513f625851c2714e8f4d4ab7a37d30b9",
+   "series": "Oakmark Global Select Fund",
+   "period": "2026-03-31",
+   "filed": "2026-05-28"
+  },
+  {
+   "source_id": "0001410368-26-055172",
+   "kind": "sec_nport",
+   "url": "https://www.sec.gov/Archives/edgar/data/872323/000141036826055172/primary_doc.xml",
+   "sha256": "b24a4d9bd5c1c4741d200387e5698a527f0c2d5cc1a2d8f952b5c696f7596739",
+   "series": "Oakmark International Fund",
+   "period": "2026-03-31",
+   "filed": "2026-05-28"
+  },
+  {
+   "source_id": "0001410368-26-055171",
+   "kind": "sec_nport",
+   "url": "https://www.sec.gov/Archives/edgar/data/872323/000141036826055171/primary_doc.xml",
+   "sha256": "e7a61f55603eb3b8cb396706e280880bde72492aa178b6124c0ec28f0229014d",
+   "series": "Oakmark International Small Cap Fund",
+   "period": "2026-03-31",
+   "filed": "2026-05-28"
+  },
+  {
+   "source_id": "0001410368-26-055166",
+   "kind": "sec_nport",
+   "url": "https://www.sec.gov/Archives/edgar/data/872323/000141036826055166/primary_doc.xml",
+   "sha256": "98dcc228d51307cf3c36ab764a58a14208da2c62742b36d551387f8ef9fe33fd",
+   "series": "Oakmark Global Fund",
+   "period": "2026-03-31",
+   "filed": "2026-05-28"
+  },
+  {
+   "source_id": "gleif",
+   "kind": "gleif_lei_records",
+   "url": "https://api.gleif.org/api/v1/lei-records?filter[lei]=<the LEIs in the filings>",
+   "sha256": "1b236e65d50052eef010f7d3cafc569835643ace7d77457353f03bd88aacf4e4"
+  },
+  {
+   "source_id": "ecb",
+   "kind": "ecb_exr",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+EUR+JPY+IDR+KRW+CHF+INR+SEK+DKK+HKD+CAD+CLP+MXN+PHP+SGD+AUD+THB+NOK.EUR.SP00.A?startPeriod=2026-03-20&endPeriod=2026-07-10&format=csvdata",
+   "sha256": "70d9a4b147cfe776770684f1d6f8840508134767fb96c6c84ff065daccaf5c41"
+  }
+ ]
+}

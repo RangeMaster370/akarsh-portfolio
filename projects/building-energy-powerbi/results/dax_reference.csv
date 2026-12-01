@@ -1,0 +1,85 @@
+context,measure,expected
+All dates,Total kWh,3532114114.098886
+All dates,Data Coverage %,0.846021
+All dates,Rejected Hours,4262818
+All dates,Metered Floor Area m2,13127124.900000
+All dates,EUI kWh per m2,269.069895
+All dates,Total kWh PY,1754788910.576587
+All dates,YoY %,1.012843
+All dates,Complete Building Days,963145
+All dates,Avg kWh per Complete Day,3621.167201
+All dates,Weekend to Weekday Ratio,0.870901
+All dates,Cooling Degree Days,28558.274944
+All dates,Heating Degree Days,81474.011993
+Year 2016,Total kWh,1754788910.576588
+Year 2016,Data Coverage %,0.850249
+Year 2016,Rejected Hours,2075718
+Year 2016,Metered Floor Area m2,12759700.200000
+Year 2016,EUI kWh per m2,137.525873
+Year 2016,Total kWh PY,
+Year 2016,YoY %,
+Year 2016,Complete Building Days,483984
+Year 2016,Avg kWh per Complete Day,3569.825757
+Year 2016,Weekend to Weekday Ratio,0.866563
+Year 2016,Cooling Degree Days,14540.742580
+Year 2016,Heating Degree Days,41263.423095
+Year 2017,Total kWh,1777325203.522380
+Year 2017,Data Coverage %,0.841781
+Year 2017,Rejected Hours,2187100
+Year 2017,Metered Floor Area m2,12936453.000000
+Year 2017,EUI kWh per m2,137.388912
+Year 2017,Total kWh PY,1754788910.576587
+Year 2017,YoY %,0.012843
+Year 2017,Complete Building Days,479161
+Year 2017,Avg kWh per Complete Day,3673.025423
+Year 2017,Weekend to Weekday Ratio,0.875104
+Year 2017,Cooling Degree Days,14017.532364
+Year 2017,Heating Degree Days,40210.588898
+"Year 2017, Office",Total kWh,338141078.791401
+"Year 2017, Office",Data Coverage %,0.876577
+"Year 2017, Office",Rejected Hours,320031
+"Year 2017, Office",Metered Floor Area m2,2352715.400000
+"Year 2017, Office",EUI kWh per m2,143.723749
+"Year 2017, Office",Total kWh PY,343277875.009698
+"Year 2017, Office",YoY %,-0.014964
+"Year 2017, Office",Complete Building Days,94006
+"Year 2017, Office",Avg kWh per Complete Day,3576.515823
+"Year 2017, Office",Weekend to Weekday Ratio,0.823315
+"Year 2017, Office",Cooling Degree Days,14017.532364
+"Year 2017, Office",Heating Degree Days,40210.588898
+"Year 2017, Education",Total kWh,933129529.155905
+"Year 2017, Education",Data Coverage %,0.861970
+"Year 2017, Education",Rejected Hours,730320
+"Year 2017, Education",Metered Floor Area m2,5532255.700000
+"Year 2017, Education",EUI kWh per m2,168.670716
+"Year 2017, Education",Total kWh PY,910846486.919702
+"Year 2017, Education",YoY %,0.024464
+"Year 2017, Education",Complete Building Days,187572
+"Year 2017, Education",Avg kWh per Complete Day,4916.130806
+"Year 2017, Education",Weekend to Weekday Ratio,0.872180
+"Year 2017, Education",Cooling Degree Days,14017.532364
+"Year 2017, Education",Heating Degree Days,40210.588898
+"Year 2017, site Panther",Total kWh,98014836.898000
+"Year 2017, site Panther",Data Coverage %,0.995499
+"Year 2017, site Panther",Rejected Hours,4140
+"Year 2017, site Panther",Metered Floor Area m2,842763.600000
+"Year 2017, site Panther",EUI kWh per m2,116.301697
+"Year 2017, site Panther",Total kWh PY,60309535.152300
+"Year 2017, site Panther",YoY %,0.625196
+"Year 2017, site Panther",Complete Building Days,37756
+"Year 2017, site Panther",Avg kWh per Complete Day,2570.102664
+"Year 2017, site Panther",Weekend to Weekday Ratio,0.924504
+"Year 2017, site Panther",Cooling Degree Days,1891.183333
+"Year 2017, site Panther",Heating Degree Days,147.487500
+"All dates, Lodging/residential",Total kWh,215837537.947100
+"All dates, Lodging/residential",Data Coverage %,0.918961
+"All dates, Lodging/residential",Rejected Hours,211840
+"All dates, Lodging/residential",Metered Floor Area m2,1177427.100000
+"All dates, Lodging/residential",EUI kWh per m2,183.312867
+"All dates, Lodging/residential",Total kWh PY,104813561.414700
+"All dates, Lodging/residential",YoY %,1.059252
+"All dates, Lodging/residential",Complete Building Days,98825
+"All dates, Lodging/residential",Avg kWh per Complete Day,2165.442990
+"All dates, Lodging/residential",Weekend to Weekday Ratio,0.970052
+"All dates, Lodging/residential",Cooling Degree Days,28558.274944
+"All dates, Lodging/residential",Heating Degree Days,81474.011993

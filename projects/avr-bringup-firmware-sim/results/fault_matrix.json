@@ -1,0 +1,279 @@
+[
+  {
+    "scenario": "nominal 25 °C",
+    "args": "",
+    "results": {
+      "supply": true,
+      "ntc": true,
+      "tmp102": true,
+      "xcheck": true,
+      "eeprom": true
+    },
+    "failed": [],
+    "expected_failed": [],
+    "detected_as_expected": true,
+    "status_led": 1,
+    "time_ms": 116.334,
+    "log": [
+      "SIB-1 BRING-UP v1",
+      "SUPPLY mV=4989 PASS",
+      "CAL offset=0.00 crc=OK",
+      "NTC code=511 T=25.10 PASS",
+      "TMP102 cfg=60A0 T=25.00 PASS",
+      "XCHECK dT=0.10 PASS",
+      "EEPROM pattern 8/8 PASS",
+      "RESULT PASS 5/5",
+      "SIM state=done cycles=930669 time_ms=116.334 led=1 ee_test_page=55AA0FF000FF3CC3"
+    ]
+  },
+  {
+    "scenario": "TMP102 missing (no ACK)",
+    "args": "--no-tmp102",
+    "results": {
+      "supply": true,
+      "ntc": true,
+      "tmp102": false,
+      "xcheck": false,
+      "eeprom": true
+    },
+    "failed": [
+      "tmp102",
+      "xcheck"
+    ],
+    "expected_failed": [
+      "tmp102",
+      "xcheck"
+    ],
+    "detected_as_expected": true,
+    "status_led": 0,
+    "time_ms": 113.469,
+    "log": [
+      "SIB-1 BRING-UP v1",
+      "SUPPLY mV=4989 PASS",
+      "CAL offset=0.00 crc=OK",
+      "NTC code=511 T=25.10 PASS",
+      "TMP102 status=0x20 FAIL",
+      "XCHECK skipped FAIL",
+      "EEPROM pattern 8/8 PASS",
+      "RESULT FAIL 3/5",
+      "SIM state=done cycles=907756 time_ms=113.469 led=0 ee_test_page=55AA0FF000FF3CC3"
+    ]
+  },
+  {
+    "scenario": "EEPROM missing (no ACK)",
+    "args": "--no-eeprom",
+    "results": {
+      "supply": true,
+      "ntc": true,
+      "tmp102": true,
+      "xcheck": true,
+      "eeprom": false
+    },
+    "failed": [
+      "eeprom"
+    ],
+    "expected_failed": [
+      "eeprom"
+    ],
+    "detected_as_expected": true,
+    "status_led": 0,
+    "time_ms": 121.329,
+    "log": [
+      "SIB-1 BRING-UP v1",
+      "SUPPLY mV=4989 PASS",
+      "CAL unreadable status=0x20",
+      "NTC code=511 T=25.10 PASS",
+      "TMP102 cfg=60A0 T=25.00 PASS",
+      "XCHECK dT=0.10 PASS",
+      "EEPROM pattern status=0x20 FAIL",
+      "RESULT FAIL 4/5",
+      "SIM state=done cycles=970636 time_ms=121.329 led=0 ee_test_page=FFFFFFFFFFFFFFFF"
+    ]
+  },
+  {
+    "scenario": "EEPROM bit 4 stuck at 0",
+    "args": "--eeprom-stuck-bit",
+    "results": {
+      "supply": true,
+      "ntc": true,
+      "tmp102": true,
+      "xcheck": true,
+      "eeprom": false
+    },
+    "failed": [
+      "eeprom"
+    ],
+    "expected_failed": [
+      "eeprom"
+    ],
+    "detected_as_expected": true,
+    "status_led": 0,
+    "time_ms": 116.334,
+    "log": [
+      "SIB-1 BRING-UP v1",
+      "SUPPLY mV=4989 PASS",
+      "CAL offset=0.00 crc=OK",
+      "NTC code=511 T=25.10 PASS",
+      "TMP102 cfg=60A0 T=25.00 PASS",
+      "XCHECK dT=0.10 PASS",
+      "EEPROM pattern 4/8 FAIL",
+      "RESULT FAIL 4/5",
+      "SIM state=done cycles=930670 time_ms=116.334 led=0 ee_test_page=45AA0FE000EF2CC3"
+    ]
+  },
+  {
+    "scenario": "NTC open circuit",
+    "args": "--ntc-mv 3300",
+    "results": {
+      "supply": true,
+      "ntc": false,
+      "tmp102": true,
+      "xcheck": false,
+      "eeprom": true
+    },
+    "failed": [
+      "ntc",
+      "xcheck"
+    ],
+    "expected_failed": [
+      "ntc",
+      "xcheck"
+    ],
+    "detected_as_expected": true,
+    "status_led": 0,
+    "time_ms": 114.557,
+    "log": [
+      "SIB-1 BRING-UP v1",
+      "SUPPLY mV=4989 PASS",
+      "CAL offset=0.00 crc=OK",
+      "NTC code=1023 open FAIL",
+      "TMP102 cfg=60A0 T=25.00 PASS",
+      "XCHECK skipped FAIL",
+      "EEPROM pattern 8/8 PASS",
+      "RESULT FAIL 3/5",
+      "SIM state=done cycles=916454 time_ms=114.557 led=0 ee_test_page=55AA0FF000FF3CC3"
+    ]
+  },
+  {
+    "scenario": "NTC short circuit",
+    "args": "--ntc-mv 0",
+    "results": {
+      "supply": true,
+      "ntc": false,
+      "tmp102": true,
+      "xcheck": false,
+      "eeprom": true
+    },
+    "failed": [
+      "ntc",
+      "xcheck"
+    ],
+    "expected_failed": [
+      "ntc",
+      "xcheck"
+    ],
+    "detected_as_expected": true,
+    "status_led": 0,
+    "time_ms": 113.407,
+    "log": [
+      "SIB-1 BRING-UP v1",
+      "SUPPLY mV=4989 PASS",
+      "CAL offset=0.00 crc=OK",
+      "NTC code=0 short FAIL",
+      "TMP102 cfg=60A0 T=25.00 PASS",
+      "XCHECK skipped FAIL",
+      "EEPROM pattern 8/8 PASS",
+      "RESULT FAIL 3/5",
+      "SIM state=done cycles=907259 time_ms=113.407 led=0 ee_test_page=55AA0FF000FF3CC3"
+    ]
+  },
+  {
+    "scenario": "Input low (4.2 V)",
+    "args": "--vin-mv 4200",
+    "results": {
+      "supply": false,
+      "ntc": true,
+      "tmp102": true,
+      "xcheck": true,
+      "eeprom": true
+    },
+    "failed": [
+      "supply"
+    ],
+    "expected_failed": [
+      "supply"
+    ],
+    "detected_as_expected": true,
+    "status_led": 0,
+    "time_ms": 116.335,
+    "log": [
+      "SIB-1 BRING-UP v1",
+      "SUPPLY mV=4196 FAIL",
+      "CAL offset=0.00 crc=OK",
+      "NTC code=511 T=25.10 PASS",
+      "TMP102 cfg=60A0 T=25.00 PASS",
+      "XCHECK dT=0.10 PASS",
+      "EEPROM pattern 8/8 PASS",
+      "RESULT FAIL 4/5",
+      "SIM state=done cycles=930682 time_ms=116.335 led=0 ee_test_page=55AA0FF000FF3CC3"
+    ]
+  },
+  {
+    "scenario": "Sensors disagree by 5 °C",
+    "args": "--tmp102-cdeg 3000",
+    "results": {
+      "supply": true,
+      "ntc": true,
+      "tmp102": true,
+      "xcheck": false,
+      "eeprom": true
+    },
+    "failed": [
+      "xcheck"
+    ],
+    "expected_failed": [
+      "xcheck"
+    ],
+    "detected_as_expected": true,
+    "status_led": 0,
+    "time_ms": 116.907,
+    "log": [
+      "SIB-1 BRING-UP v1",
+      "SUPPLY mV=4989 PASS",
+      "CAL offset=0.00 crc=OK",
+      "NTC code=511 T=25.10 PASS",
+      "TMP102 cfg=60A0 T=30.00 PASS",
+      "XCHECK dT=-4.90 FAIL",
+      "EEPROM pattern 8/8 PASS",
+      "RESULT FAIL 4/5",
+      "SIM state=done cycles=935253 time_ms=116.907 led=0 ee_test_page=55AA0FF000FF3CC3"
+    ]
+  },
+  {
+    "scenario": "Calibration CRC corrupted",
+    "args": "--cal-corrupt --cal-offset-cdeg 50",
+    "results": {
+      "supply": true,
+      "ntc": true,
+      "tmp102": true,
+      "xcheck": true,
+      "eeprom": true
+    },
+    "failed": [],
+    "expected_failed": [],
+    "detected_as_expected": true,
+    "status_led": 1,
+    "time_ms": 117.478,
+    "log": [
+      "SIB-1 BRING-UP v1",
+      "SUPPLY mV=4989 PASS",
+      "CAL invalid, offset=0.00",
+      "NTC code=511 T=25.10 PASS",
+      "TMP102 cfg=60A0 T=25.00 PASS",
+      "XCHECK dT=0.10 PASS",
+      "EEPROM pattern 8/8 PASS",
+      "RESULT PASS 5/5",
+      "SIM state=done cycles=939827 time_ms=117.478 led=1 ee_test_page=55AA0FF000FF3CC3"
+    ]
+  }
+]

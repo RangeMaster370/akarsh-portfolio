@@ -1,0 +1,54 @@
+{
+  "provenance": "simavr (built from source) running the avr-gcc firmware with C models of the SIB-1 sensors and EEPROM; inputs are nominal-part voltages, not measurements.",
+  "toolchain": {
+    "avr_gcc": "7.3.0",
+    "simavr_commit": "d6aed53"
+  },
+  "firmware": {
+    "flash_bytes": 4474,
+    "ram_bytes": 244,
+    "flash_pct": 13.7,
+    "ram_pct": 11.9,
+    "modules_flash_bytes": {
+      "main.c": 1228,
+      "hal.c": 997,
+      "convert.c": 434
+    }
+  },
+  "self_test": {
+    "tests": [
+      "supply",
+      "ntc",
+      "tmp102",
+      "xcheck",
+      "eeprom"
+    ],
+    "nominal_time_ms": 116.334,
+    "nominal_result": "PASS"
+  },
+  "temperature_sweep": {
+    "points": 25,
+    "range_c": [
+      -20,
+      100
+    ],
+    "max_abs_ntc_error_0_85_c": 0.26,
+    "max_abs_ntc_error_full_c": 0.36,
+    "all_pass_0_85": true,
+    "max_abs_tmp102_error_c": 0.0
+  },
+  "faults": {
+    "scenarios": 8,
+    "detected_as_expected": 8,
+    "nominal_led_on": true,
+    "fault_led_off": true
+  },
+  "calibration": {
+    "offset_applied_c": 0.5,
+    "corrupted_record_ignored": true
+  },
+  "host_unit": {
+    "max_c_vs_python_conversion_error_c": 0.005,
+    "crc8_check_value_123456789": "0xf4"
+  }
+}

@@ -1,0 +1,8150 @@
+{
+ "dei:EntityCommonStockSharesOutstanding": {
+  "label": "Entity Common Stock, Shares Outstanding",
+  "units": {
+   "shares": [
+    {
+     "end": "2026-07-23",
+     "val": 7425545491,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "dei:EntityListingParValuePerShare": {
+  "label": "Entity Listing, Par Value Per Share",
+  "units": {
+   "USD/shares": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 6e-06,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "dei:EntityPublicFloat": {
+  "label": "Entity Public Float",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-12-31",
+     "val": 3600000000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q4I"
+    }
+   ]
+  }
+ },
+ "us-gaap:AccountsPayableCurrent": {
+  "label": "Accounts Payable, Current",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 27724000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 42416000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:AccountsReceivableNetCurrent": {
+  "label": "Accounts Receivable, after Allowance for Credit Loss, Current",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 69905000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 80876000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:AccountsReceivableNetNoncurrent": {
+  "label": "Accounts Receivable, after Allowance for Credit Loss, Noncurrent",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 5200000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 5500000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:AccruedIncomeTaxesCurrent": {
+  "label": "Accrued Income Taxes, Current",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 7211000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 2534000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:AccruedIncomeTaxesNoncurrent": {
+  "label": "Accrued Income Taxes, Noncurrent",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 25986000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 28647000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment": {
+  "label": "Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 93653000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 118691000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax": {
+  "label": "Accumulated Other Comprehensive Income (Loss), Net of Tax",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": -3347000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": -3284000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:AdvertisingExpense": {
+  "label": "Advertising Expense",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 1700000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 2100000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 2700000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:AllocatedShareBasedCompensationExpense": {
+  "label": "Share-based Payment Arrangement, Expense",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 10734000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 11974000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 12405000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:AllowanceForDoubtfulAccountsReceivableCurrent": {
+  "label": "Accounts Receivable, Allowance for Credit Loss, Current",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 944000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 1040000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:AmortizationOfIntangibleAssets": {
+  "label": "Amortization of Intangible Assets",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 4800000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 6000000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 4700000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:Assets": {
+  "label": "Assets",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 619003000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 758376000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:AssetsCurrent": {
+  "label": "Assets, Current",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 191131000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 207710000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:AvailableForSaleDebtSecuritiesAmortizedCostBasis": {
+  "label": "Debt Securities, Available-for-sale, Amortized Cost",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 72170000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:AvailableForSaleSecuritiesDebtMaturitiesNextRollingTwelveMonthsAmortizedCostBasis": {
+  "label": "Debt Securities, Available-for-sale, Maturity, Allocated and Single Maturity Date, Rolling within One Year, Amortized Cost",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 28764000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:AvailableForSaleSecuritiesDebtMaturitiesNextRollingTwelveMonthsFairValue": {
+  "label": "Debt Securities, Available-for-sale, Maturity, Allocated and Single Maturity Date, Rolling within One Year, Fair Value",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 28697000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:AvailableForSaleSecuritiesDebtMaturitiesRollingAfterYearTenAmortizedCostBasis": {
+  "label": "Debt Securities, Available-for-sale, Maturity, Allocated and Single Maturity Date, Rolling after 10 Years, Amortized Cost",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 1537000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:AvailableForSaleSecuritiesDebtMaturitiesRollingAfterYearTenFairValue": {
+  "label": "Debt Securities, Available-for-sale, Maturity, Allocated and Single Maturity Date, Rolling after 10 Years, Fair Value",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 1406000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:AvailableForSaleSecuritiesDebtMaturitiesRollingYearSixThroughTenAmortizedCostBasis": {
+  "label": "Debt Securities, Available-for-sale, Maturity, Allocated and Single Maturity Date, Rolling after Five Through Ten Years, Amortized Cost",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 3493000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:AvailableForSaleSecuritiesDebtMaturitiesRollingYearSixThroughTenFairValue": {
+  "label": "Debt Securities, Available-for-sale, Maturity, Allocated and Single Maturity Date, Rolling after Five Through Ten Years, Fair Value",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 3586000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:AvailableForSaleSecuritiesDebtMaturitiesRollingYearTwoThroughFiveAmortizedCostBasis": {
+  "label": "Debt Securities, Available-for-sale, Maturity, Allocated and Single Maturity Date, Rolling after One Through Five Years, Amortized Cost",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 38376000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:AvailableForSaleSecuritiesDebtMaturitiesRollingYearTwoThroughFiveFairValue": {
+  "label": "Debt Securities, Available-for-sale, Maturity, Allocated and Single Maturity Date, Rolling after One Through Five Years, Fair Value",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 37395000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:AvailableForSaleSecuritiesDebtSecurities": {
+  "label": "Debt Securities, Available-for-sale",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 71084000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:BuildingsAndImprovementsGross": {
+  "label": "Buildings and Improvements, Gross",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 137921000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 182749000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:CashAndCashEquivalentsAtCarryingValue": {
+  "label": "Cash and Cash Equivalents, at Carrying Value",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 30242000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 20935000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:CashCashEquivalentsAndShortTermInvestments": {
+  "label": "Cash, Cash Equivalents, and Short-term Investments",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 94565000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 76843000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": {
+  "label": "Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents",
+  "units": {
+   "USD": [
+    {
+     "end": "2023-06-30",
+     "val": 34704000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2023Q2I"
+    },
+    {
+     "end": "2024-06-30",
+     "val": 18315000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q2I"
+    },
+    {
+     "end": "2025-06-30",
+     "val": 30242000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 20935000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect": {
+  "label": "Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents, Period Increase (Decrease), Including Exchange Rate Effect",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -16389000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 11927000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": -9307000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:CommonStockDividendsPerShareDeclared": {
+  "label": "Common Stock, Dividends, Per Share, Declared",
+  "units": {
+   "USD/shares": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 3,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 0.83,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q3"
+    },
+    {
+     "start": "2024-10-01",
+     "end": "2024-12-31",
+     "val": 0.83,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q4"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 0.83,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q1"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 3.32,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 0.83,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 0.91,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    },
+    {
+     "start": "2025-10-01",
+     "end": "2025-12-31",
+     "val": 0.91,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q4"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 0.91,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q1"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 3.64,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 0.91,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2"
+    }
+   ]
+  }
+ },
+ "us-gaap:CommonStockSharesAuthorized": {
+  "label": "Common Stock, Shares Authorized",
+  "units": {
+   "shares": [
+    {
+     "end": "2025-06-30",
+     "val": 24000000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 24000000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:CommonStockSharesOutstanding": {
+  "label": "Common Stock, Shares, Outstanding",
+  "units": {
+   "shares": [
+    {
+     "end": "2023-06-30",
+     "val": 7432000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2023Q2I"
+    },
+    {
+     "end": "2024-06-30",
+     "val": 7434000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q2I"
+    },
+    {
+     "end": "2025-06-30",
+     "val": 7434000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 7427000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:CommonStocksIncludingAdditionalPaidInCapital": {
+  "label": "Common Stocks, Including Additional Paid in Capital",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 109095000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 117406000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:ComprehensiveIncomeNetOfTax": {
+  "label": "Comprehensive Income (Loss), Net of Tax, Attributable to Parent",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 88889000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 104075000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 133812000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:ContractWithCustomerLiability": {
+  "label": "Contract with Customer, Liability",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 67265000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 75712000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:ContractWithCustomerLiabilityCurrent": {
+  "label": "Contract with Customer, Liability, Current",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 64555000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 72965000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:ContractWithCustomerLiabilityNoncurrent": {
+  "label": "Contract with Customer, Liability, Noncurrent",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 2710000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 2747000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:CostOfGoodsAndServicesSold": {
+  "label": "Cost of Goods and Services Sold",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 74114000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 87831000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 106374000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:CurrentFederalTaxExpenseBenefit": {
+  "label": "Current Federal Tax Expense (Benefit)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 12165000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 14086000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 2461000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:CurrentForeignTaxExpenseBenefit": {
+  "label": "Current Foreign Tax Expense (Benefit)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 9858000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 11423000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 12587000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:CurrentIncomeTaxExpenseBenefit": {
+  "label": "Current Income Tax Expense (Benefit)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 24389000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 28851000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 17761000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:CurrentStateAndLocalTaxExpenseBenefit": {
+  "label": "Current State and Local Tax Expense (Benefit)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 2366000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 3342000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 2713000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:DebtInstrumentCarryingAmount": {
+  "label": "Long-term Debt, Gross",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 49206000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 46136000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DebtInstrumentUnamortizedDiscountPremiumAndDebtIssuanceCostsNet": {
+  "label": "Debt Instrument, Unamortized Discount (Premium) and Debt Issuance Costs, Net",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 1155000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 1081000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DebtSecuritiesAvailableForSaleContinuousUnrealizedLossPosition12MonthsOrLonger": {
+  "label": "Debt Securities, Available-for-sale, Continuous Unrealized Loss Position, 12 Months or Longer",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 38176000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 23232000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DebtSecuritiesAvailableForSaleContinuousUnrealizedLossPosition12MonthsOrLongerAccumulatedLoss": {
+  "label": "Debt Securities, Available-for-sale, Continuous Unrealized Loss Position, 12 Months or Longer, Accumulated Loss",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 1560000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 1137000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DebtSecuritiesAvailableForSaleContinuousUnrealizedLossPositionLessThan12Months": {
+  "label": "Debt Securities, Available-for-sale, Continuous Unrealized Loss Position, Less than 12 Months",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 4560000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 25145000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DebtSecuritiesAvailableForSaleContinuousUnrealizedLossPositionLessThan12MonthsAccumulatedLoss": {
+  "label": "Debt Securities, Available-for-sale, Continuous Unrealized Loss Position, Less than 12 Months, Accumulated Loss",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 65000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 137000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DebtSecuritiesAvailableForSaleRealizedGain": {
+  "label": "Debt Securities, Available-for-sale, Realized Gain",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 22000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 40000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 103000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:DebtSecuritiesAvailableForSaleRealizedLoss": {
+  "label": "Debt Securities, Available-for-sale, Realized Loss",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 98000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 65000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 56000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:DebtSecuritiesAvailableForSaleUnrealizedLossPosition": {
+  "label": "Debt Securities, Available-for-sale, Unrealized Loss Position",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 42736000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 48377000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DebtSecuritiesAvailableForSaleUnrealizedLossPositionAccumulatedLoss": {
+  "label": "Debt Securities, Available-for-sale, Unrealized Loss Position, Accumulated Loss",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 1625000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 1274000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredFederalIncomeTaxExpenseBenefit": {
+  "label": "Deferred Federal Income Tax Expense (Benefit)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -4791000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -6250000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 12780000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredForeignIncomeTaxExpenseBenefit": {
+  "label": "Deferred Foreign Income Tax Expense (Benefit)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 432000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 281000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 531000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredIncomeTaxExpenseBenefit": {
+  "label": "Deferred Income Tax Expense (Benefit)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -4738000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -7056000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 14424000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredIncomeTaxesAndTaxCredits": {
+  "label": "Deferred Income Taxes and Tax Credits",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -4738000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -7056000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 14189000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredIncomeTaxLiabilities": {
+  "label": "Deferred Tax Liabilities, Gross",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 19670000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 42669000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredIncomeTaxLiabilitiesNet": {
+  "label": "Deferred Income Tax Liabilities, Net",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 2835000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 3054000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredStateAndLocalIncomeTaxExpenseBenefit": {
+  "label": "Deferred State and Local Income Tax Expense (Benefit)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -379000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -1087000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 1113000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredTaxAssetsDeferredIncome": {
+  "label": "Deferred Tax Assets, Deferred Income",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 4324000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 5515000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredTaxAssetsGross": {
+  "label": "Deferred Tax Assets, Gross",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 47112000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 56061000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredTaxAssetsLiabilitiesNet": {
+  "label": "Deferred Tax Assets, Net",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 26273000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 12060000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredTaxAssetsNet": {
+  "label": "Deferred Tax Assets, Net of Valuation Allowance",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 45943000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 54729000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredTaxAssetsOther": {
+  "label": "Deferred Tax Assets, Other",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 529000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 545000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredTaxAssetsTaxDeferredExpenseCompensationAndBenefitsShareBasedCompensationCost": {
+  "label": "Deferred Tax Assets, Tax Deferred Expense, Compensation and Benefits, Share-based Compensation Cost",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 909000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 945000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredTaxAssetsTaxDeferredExpenseReservesAndAccrualsOther": {
+  "label": "Deferred Tax Assets, Tax Deferred Expense, Reserves and Accruals, Other",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 5050000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 5509000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredTaxAssetsValuationAllowance": {
+  "label": "Deferred Tax Assets, Valuation Allowance",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 1169000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 1332000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredTaxLiabilitiesLeasingArrangements": {
+  "label": "Deferred Tax Liabilities, Leasing Arrangements",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 12696000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 21474000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:DeferredTaxLiabilitiesOther": {
+  "label": "Deferred Tax Liabilities, Other",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 127000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 152000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:DefinedContributionPlanCostRecognized": {
+  "label": "Defined Contribution Plan, Cost",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 1700000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 1800000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 1800000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:Depreciation": {
+  "label": "Depreciation",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 15200000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 22000000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 34300000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:DerivativeAssetFairValueGrossAssetIncludingNotSubjectToMasterNettingArrangement": {
+  "label": "Derivative Asset, Fair Value, Gross Asset Including Not Subject to Master Netting Arrangement",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 758000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 2176000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DerivativeAssetFairValueGrossLiability": {
+  "label": "Derivative Asset, Fair Value, Gross Liability",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 258000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 1300000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DerivativeAssets": {
+  "label": "Derivative Asset",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 500000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 876000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DerivativeCollateralObligationToReturnCash": {
+  "label": "Derivative, Collateral, Obligation to Return Cash",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 99000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 366000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DerivativeCollateralRightToReclaimCash": {
+  "label": "Derivative, Collateral, Right to Reclaim Cash",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 0,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 0,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DerivativeFairValueOfDerivativeAsset": {
+  "label": "Derivative Asset, Fair Value, Gross Asset",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 452000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 2200000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DerivativeFairValueOfDerivativeLiability": {
+  "label": "Derivative Liability, Fair Value, Gross Liability",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 1800000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 1400000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DerivativeLiabilities": {
+  "label": "Derivative Liability",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 1676000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 495000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DerivativeLiabilityFairValueGrossAsset": {
+  "label": "Derivative Liability, Fair Value, Gross Asset",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 260000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 1301000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DerivativeLiabilityFairValueGrossLiabilityIncludingNotSubjectToMasterNettingArrangement": {
+  "label": "Derivative Liability, Fair Value, Gross Liability Including Not Subject to Master Netting Arrangement",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 1837000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 1430000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DividendsCommonStockCash": {
+  "label": "Dividends, Common Stock, Cash",
+  "units": {
+   "USD": [
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 6170000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q3"
+    },
+    {
+     "start": "2024-10-01",
+     "end": "2024-12-31",
+     "val": 6169000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q4"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 6169000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q1"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 24676000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 6168000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 6762000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    },
+    {
+     "start": "2025-10-01",
+     "end": "2025-12-31",
+     "val": 6756000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q4"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 6758000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q1"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 27035000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 6759000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2"
+    }
+   ]
+  }
+ },
+ "us-gaap:EarningsPerShareBasic": {
+  "label": "Earnings Per Share, Basic",
+  "units": {
+   "USD/shares": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 11.86,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 13.7,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 18,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EarningsPerShareDiluted": {
+  "label": "Earnings Per Share, Diluted",
+  "units": {
+   "USD/shares": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 11.8,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 13.64,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 17.95,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateContinuingOperations": {
+  "label": "Effective Income Tax Rate Reconciliation, Percent",
+  "units": {
+   "pure": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 0.182,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 0.176,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0.194,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationAtFederalStatutoryIncomeTaxRate": {
+  "label": "Effective Income Tax Rate Reconciliation, at Federal Statutory Income Tax Rate, Percent",
+  "units": {
+   "pure": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 0.21,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 0.21,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0.21,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationForeignIncomeTaxRateDifferential": {
+  "label": "Effective Income Tax Rate Reconciliation, Foreign Income Tax Rate Differential, Percent",
+  "units": {
+   "pure": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -0.014,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -0.015,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationOtherAdjustments": {
+  "label": "Effective Income Tax Rate Reconciliation, Other Adjustments, Percent",
+  "units": {
+   "pure": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -0.007,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -0.014,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": -0.006,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationStateAndLocalIncomeTaxes": {
+  "label": "Effective Income Tax Rate Reconciliation, State and Local Income Taxes, Percent",
+  "units": {
+   "pure": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 0.015,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 0.015,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0.016,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationTaxCreditsResearch": {
+  "label": "Effective Income Tax Rate Reconciliation, Tax Credit, Research, Percent",
+  "units": {
+   "pure": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 0.011,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 0.011,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0.009,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EmployeeRelatedLiabilitiesCurrent": {
+  "label": "Employee-related Liabilities, Current",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 13709000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 14945000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:EmployeeServiceShareBasedCompensationTaxBenefitFromCompensationExpense": {
+  "label": "Share-based Payment Arrangement, Expense, Tax Benefit",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 1826000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 2027000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 2089000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EquitySecuritiesFvNiRealizedGainLoss": {
+  "label": "Equity Securities, FV-NI, Realized Gain (Loss)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 18000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 83000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 125000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EquitySecuritiesFvNiUnrealizedGainLoss": {
+  "label": "Equity Securities, FV-NI, Unrealized Gain (Loss)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 146000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 536000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 4391000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EquitySecuritiesWithoutReadilyDeterminableFairValueAmount": {
+  "label": "Equity Securities without Readily Determinable Fair Value, Amount",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 2900000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 12400000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseInterestExpense": {
+  "label": "Finance Lease, Interest Expense",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 734000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 1417000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 2547000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseInterestPaymentOnLiability": {
+  "label": "Finance Lease, Interest Payment on Liability",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 734000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 1372000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 2547000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseLiability": {
+  "label": "Finance Lease, Liability",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 46172000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 66594000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseLiabilityPaymentsDue": {
+  "label": "Finance Lease, Liability, Payment, Due",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 89686000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseLiabilityPaymentsDueAfterYearFive": {
+  "label": "Finance Lease, Liability, to be Paid, after Year Five",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 55490000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseLiabilityPaymentsDueNextTwelveMonths": {
+  "label": "Finance Lease, Liability, to be Paid, Year One",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 7121000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseLiabilityPaymentsDueYearFive": {
+  "label": "Finance Lease, Liability, to be Paid, Year Five",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 6543000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseLiabilityPaymentsDueYearFour": {
+  "label": "Finance Lease, Liability, to be Paid, Year Four",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 6570000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseLiabilityPaymentsDueYearThree": {
+  "label": "Finance Lease, Liability, to be Paid, Year Three",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 6668000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseLiabilityPaymentsDueYearTwo": {
+  "label": "Finance Lease, Liability, to be Paid, Year Two",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 7294000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseLiabilityUndiscountedExcessAmount": {
+  "label": "Finance Lease, Liability, Undiscounted Excess Amount",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 23092000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeasePrincipalPayments": {
+  "label": "Finance Lease, Principal Payments",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 1286000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 2283000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 3101000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseRightOfUseAssetAmortization": {
+  "label": "Finance Lease, Right-of-Use Asset, Amortization",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 1800000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 3408000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 5403000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinanceLeaseWeightedAverageDiscountRatePercent": {
+  "label": "Finance Lease, Weighted Average Discount Rate, Percent",
+  "units": {
+   "pure": [
+    {
+     "end": "2025-06-30",
+     "val": 0.042,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 0.045,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:FiniteLivedIntangibleAssetsAccumulatedAmortization": {
+  "label": "Finite-Lived Intangible Assets, Accumulated Amortization",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 20953000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 25470000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:FiniteLivedIntangibleAssetsAmortizationExpenseAfterYearFive": {
+  "label": "Finite-Lived Intangible Asset, Expected Amortization, after Year Five",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 8822000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FiniteLivedIntangibleAssetsAmortizationExpenseNextTwelveMonths": {
+  "label": "Finite-Lived Intangible Asset, Expected Amortization, Year One",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 3097000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FiniteLivedIntangibleAssetsAmortizationExpenseYearFive": {
+  "label": "Finite-Lived Intangible Asset, Expected Amortization, Year Five",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 1128000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FiniteLivedIntangibleAssetsAmortizationExpenseYearFour": {
+  "label": "Finite-Lived Intangible Asset, Expected Amortization, Year Four",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 1477000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FiniteLivedIntangibleAssetsAmortizationExpenseYearThree": {
+  "label": "Finite-Lived Intangible Asset, Expected Amortization, Year Three",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 1944000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FiniteLivedIntangibleAssetsAmortizationExpenseYearTwo": {
+  "label": "Finite-Lived Intangible Asset, Expected Amortization, Year Two",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 2141000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:FiniteLivedIntangibleAssetsGross": {
+  "label": "Finite-Lived Intangible Assets, Gross",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 43557000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 44079000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:FiniteLivedIntangibleAssetsNet": {
+  "label": "Finite-Lived Intangible Assets, Net",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 22604000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 18609000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:FinitelivedIntangibleAssetsAcquired1": {
+  "label": "Finite-lived Intangible Assets Acquired",
+  "units": {
+   "USD": [
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 1096000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 804000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:ForeignCurrencyTransactionGainLossBeforeTax": {
+  "label": "Foreign Currency Transaction Gain (Loss), before Tax",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -244000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 171000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": -527000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:FurnitureAndFixturesGross": {
+  "label": "Furniture and Fixtures, Gross",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 6407000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 6250000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:GainLossOnDerivativeInstrumentsNetPretax": {
+  "label": "Gain (Loss) on Derivative Instruments, Net, Pretax",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -187000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -260000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 1867000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:GainLossOnInvestments": {
+  "label": "Gain (Loss) on Investments",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -118000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -349000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 4385000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:GeneralAndAdministrativeExpense": {
+  "label": "General and Administrative Expense",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 7609000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 7223000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 7956000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:Goodwill": {
+  "label": "Goodwill",
+  "units": {
+   "USD": [
+    {
+     "end": "2024-06-30",
+     "val": 119220000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q2I"
+    },
+    {
+     "end": "2025-06-30",
+     "val": 119509000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 119651000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:GoodwillAcquiredDuringPeriod": {
+  "label": "Goodwill, Acquired During Period",
+  "units": {
+   "USD": [
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 0,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 108000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:GoodwillImpairedAccumulatedImpairmentLoss": {
+  "label": "Goodwill, Impaired, Accumulated Impairment Loss",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 11300000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 11300000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:GoodwillImpairmentLoss": {
+  "label": "Goodwill, Impairment Loss",
+  "units": {
+   "USD": [
+    {
+     "end": "2024-05-01",
+     "val": 0,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q1I"
+    },
+    {
+     "end": "2025-05-01",
+     "val": 0,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q1I"
+    },
+    {
+     "end": "2026-05-01",
+     "val": 0,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q1I"
+    }
+   ]
+  }
+ },
+ "us-gaap:GoodwillOtherIncreaseDecrease": {
+  "label": "Goodwill, Other Increase (Decrease)",
+  "units": {
+   "USD": [
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 289000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 34000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:GrossProfit": {
+  "label": "Gross Profit",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 171008000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 193893000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 225465000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic": {
+  "label": "Income (Loss) from Continuing Operations before Income Taxes, Domestic",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 62886000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 69212000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 103591000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign": {
+  "label": "Income (Loss) from Continuing Operations before Income Taxes, Foreign",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 44901000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 54415000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 62343000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeTaxExpenseBenefit": {
+  "label": "Income Tax Expense (Benefit)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 19651000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 21795000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 32185000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeTaxesPaidNet": {
+  "label": "Income Taxes Paid, Net",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 23400000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 28700000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 21188000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncreaseDecreaseInAccountsPayable": {
+  "label": "Increase (Decrease) in Accounts Payable",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 3545000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 569000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 5268000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncreaseDecreaseInAccountsReceivable": {
+  "label": "Increase (Decrease) in Accounts Receivable",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 7191000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 10581000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 12737000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncreaseDecreaseInAccruedIncomeTaxesPayable": {
+  "label": "Increase (Decrease) in Income Taxes Payable",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 1687000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -38000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": -1875000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncreaseDecreaseInContractWithCustomerLiability": {
+  "label": "Increase (Decrease) in Contract with Customer, Liability",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 5348000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 5438000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 9361000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncreaseDecreaseInInventories": {
+  "label": "Increase (Decrease) in Inventories",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -1284000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -309000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 461000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncreaseDecreaseInOtherCurrentAssets": {
+  "label": "Increase (Decrease) in Other Current Assets",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 1648000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 3044000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 2627000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncreaseDecreaseInOtherCurrentLiabilities": {
+  "label": "Increase (Decrease) in Other Current Liabilities",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 4867000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 5922000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 6847000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncreaseDecreaseInOtherNoncurrentAssets": {
+  "label": "Increase (Decrease) in Other Noncurrent Assets",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 6817000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 2950000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 3964000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncreaseDecreaseInOtherNoncurrentLiabilities": {
+  "label": "Increase (Decrease) in Other Noncurrent Liabilities",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 749000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -975000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": -4707000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncrementalCommonSharesAttributableToShareBasedPaymentArrangements": {
+  "label": "Incremental Common Shares Attributable to Dilutive Effect of Share-based Payment Arrangements",
+  "units": {
+   "shares": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 38000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 32000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 24000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:InterestPaid": {
+  "label": "Interest Paid, Including Capitalized Interest, Operating and Investing Activities",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 1700000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 1600000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 1500000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:InventoryNet": {
+  "label": "Inventory, Net",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 938000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 1397000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:InvestmentIncomeNet": {
+  "label": "Investment Income, Net",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 3157000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 2647000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 3301000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:Land": {
+  "label": "Land",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 9338000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 10546000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:LeaseholdImprovementsGross": {
+  "label": "Leasehold Improvements, Gross",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 12117000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 16348000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue": {
+  "label": "Lessee, Operating Lease, Liability, to be Paid",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 24706000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueAfterYearFive": {
+  "label": "Lessee, Operating Lease, Liability, to be Paid, after Year Five",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 6216000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueNextTwelveMonths": {
+  "label": "Lessee, Operating Lease, Liability, to be Paid, Year One",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 6082000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearFive": {
+  "label": "Lessee, Operating Lease, Liability, to be Paid, Year Five",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 2316000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearFour": {
+  "label": "Lessee, Operating Lease, Liability, to be Paid, Year Four",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 2612000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearThree": {
+  "label": "Lessee, Operating Lease, Liability, to be Paid, Year Three",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 3146000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearTwo": {
+  "label": "Lessee, Operating Lease, Liability, to be Paid, Year Two",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 4334000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LesseeOperatingLeaseLiabilityUndiscountedExcessAmount": {
+  "label": "Lessee, Operating Lease, Liability, Undiscounted Excess Amount",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 2781000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:Liabilities": {
+  "label": "Liabilities",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 275524000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 315989000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:LiabilitiesAndStockholdersEquity": {
+  "label": "Liabilities and Equity",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 619003000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 758376000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:LiabilitiesCurrent": {
+  "label": "Liabilities, Current",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 141218000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 168825000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:LongTermDebt": {
+  "label": "Long-term Debt",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 43151000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 40294000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:LongTermDebtCurrent": {
+  "label": "Long-term Debt, Current Maturities",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 2999000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 9227000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:LongTermDebtFairValue": {
+  "label": "Long-term Debt, Fair Value",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 40400000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 36500000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive": {
+  "label": "Long-Term Debt, Maturity, after Year Five",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 34385000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths": {
+  "label": "Long-Term Debt, Maturity, Year One",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 9250000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive": {
+  "label": "Long-Term Debt, Maturity, Year Five",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 500000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour": {
+  "label": "Long-Term Debt, Maturity, Year Four",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 0,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree": {
+  "label": "Long-Term Debt, Maturity, Year Three",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 2001000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo": {
+  "label": "Long-Term Debt, Maturity, Year Two",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 0,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:LongTermDebtNoncurrent": {
+  "label": "Long-term Debt, Excluding Current Maturities",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 40152000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 31067000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:LongTermInvestments": {
+  "label": "Long-term Investments",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 15405000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 36348000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:LossContingencyRangeOfPossibleLossPortionNotAccrued": {
+  "label": "Loss Contingency, Range of Possible Loss, Portion Not Accrued",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 400000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:NetCashProvidedByUsedInFinancingActivities": {
+  "label": "Net Cash Provided by (Used in) Financing Activities",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -37757000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -51699000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": -52546000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:NetCashProvidedByUsedInInvestingActivities": {
+  "label": "Net Cash Provided by (Used in) Investing Activities",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -96970000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -72599000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": -139500000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:NetCashProvidedByUsedInOperatingActivities": {
+  "label": "Net Cash Provided by (Used in) Operating Activities",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 118548000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 136162000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 182935000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:NetIncomeLoss": {
+  "label": "Net Income (Loss) Attributable to Parent",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 88136000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 101832000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 133749000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:NoncurrentAssets": {
+  "label": "Long-Lived Assets",
+  "units": {
+   "USD": [
+    {
+     "end": "2024-06-30",
+     "val": 301369000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q2I"
+    },
+    {
+     "end": "2025-06-30",
+     "val": 371902000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 475513000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:NonoperatingIncomeExpense": {
+  "label": "Nonoperating Income (Expense)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -1646000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -4901000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 10697000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:NumberOfReportableSegments": {
+  "label": "Number of Reportable Segments",
+  "units": {
+   "Segment": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 3,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:OperatingExpenses": {
+  "label": "Operating Expenses",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 61575000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 65365000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 70228000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:OperatingIncomeLoss": {
+  "label": "Operating Income (Loss)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 109433000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 128528000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 155237000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:OperatingLeaseCost": {
+  "label": "Operating Lease, Cost",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 3555000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 5524000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 6968000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:OperatingLeaseLiability": {
+  "label": "Operating Lease, Liability",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 22861000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 21925000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:OperatingLeaseLiabilityNoncurrent": {
+  "label": "Operating Lease, Liability, Noncurrent",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 17437000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 16532000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:OperatingLeasePayments": {
+  "label": "Operating Lease, Payments",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 3550000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 4931000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 6443000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:OperatingLeaseRightOfUseAsset": {
+  "label": "Operating Lease, Right-of-Use Asset",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 24823000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 24177000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:OperatingLeaseWeightedAverageDiscountRatePercent": {
+  "label": "Operating Lease, Weighted Average Discount Rate, Percent",
+  "units": {
+   "pure": [
+    {
+     "end": "2025-06-30",
+     "val": 0.035,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 0.037,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:OtherAssetsCurrent": {
+  "label": "Other Assets, Current",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 25723000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 48594000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:OtherAssetsNoncurrent": {
+  "label": "Other Assets, Noncurrent",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 40565000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 38805000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:OtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentNetOfTax": {
+  "label": "OCI, Debt Securities, Available-for-Sale, Gain (Loss), after Adjustment and Tax",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 957000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 1574000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 215000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:OtherComprehensiveIncomeLossCashFlowHedgeGainLossAfterReclassificationAndTax": {
+  "label": "Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), after Reclassification and Tax",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 24000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -5000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 8000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentNetOfTax": {
+  "label": "Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Adjustment, Net of Tax",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -228000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 674000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": -160000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:OtherComprehensiveIncomeLossNetOfTaxPortionAttributableToParent": {
+  "label": "Other Comprehensive Income (Loss), Net of Tax, Portion Attributable to Parent",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 753000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 2243000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 63000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:OtherLiabilitiesCurrent": {
+  "label": "Other Liabilities, Current",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 25020000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 26738000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:OtherLiabilitiesNoncurrent": {
+  "label": "Other Liabilities, Noncurrent",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 45186000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 65117000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:OtherNonoperatingIncomeExpense": {
+  "label": "Other Nonoperating Income (Expense)",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -1319000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -4725000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 4722000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:PaymentsForProceedsFromOtherInvestingActivities": {
+  "label": "Payments for (Proceeds from) Other Investing Activities",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 1298000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -2317000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 19861000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:PaymentsForRepurchaseOfCommonStock": {
+  "label": "Payments for Repurchase of Common Stock",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 17254000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 18420000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 22271000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:PaymentsOfDividendsCommonStock": {
+  "label": "Payments of Ordinary Dividends, Common Stock",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 21771000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 24082000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 26445000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:PaymentsRelatedToTaxWithholdingForShareBasedCompensation": {
+  "label": "Payment, Tax Withholding, Share-based Payment Arrangement",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 5300000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 5400000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 5600000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:PaymentsToAcquireInvestments": {
+  "label": "Payments to Acquire Investments",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 17732000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 29775000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 58351000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment": {
+  "label": "Payments to Acquire Property, Plant, and Equipment",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 44477000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 64551000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 115948000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:ProceedsFromDebtMaturingInMoreThanThreeMonths": {
+  "label": "Proceeds from Debt, Maturing in More than Three Months",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 24395000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 0,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:ProceedsFromIssuanceOfCommonStock": {
+  "label": "Proceeds from Issuance of Common Stock",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 2002000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 2056000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 2009000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities": {
+  "label": "Proceeds from Maturities, Prepayments and Calls of Debt Securities, Available-for-sale",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 24775000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 16079000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 34605000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:ProceedsFromPaymentsForOtherFinancingActivities": {
+  "label": "Proceeds from (Payments for) Other Financing Activities",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -1309000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -2291000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": -2839000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:ProceedsFromRepaymentsOfShortTermDebtMaturingInThreeMonthsOrLess": {
+  "label": "Proceeds from (Repayments of) Short-term Debt, Maturing in Three Months or Less",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 5250000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -5746000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:PropertyPlantAndEquipmentGross": {
+  "label": "Property, Plant and Equipment, Gross",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 298619000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 431767000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:PropertyPlantAndEquipmentNet": {
+  "label": "Property, Plant and Equipment, Net",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 204966000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 313076000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:RepaymentsOfDebtMaturingInMoreThanThreeMonths": {
+  "label": "Repayments of Debt, Maturing in More than Three Months",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 29070000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 3216000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 3000000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:ResearchAndDevelopmentExpense": {
+  "label": "Research and Development Expense",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 29510000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 32488000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 35562000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:RetainedEarningsAccumulatedDeficit": {
+  "label": "Retained Earnings (Accumulated Deficit)",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 237731000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 328265000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax": {
+  "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 245122000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 281724000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 331839000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:RevenueRemainingPerformanceObligation": {
+  "label": "Revenue, Remaining Performance Obligation, Amount",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 684000000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:RightOfUseAssetObtainedInExchangeForFinanceLeaseLiability": {
+  "label": "Right-of-Use Asset Obtained in Exchange for Finance Lease Liability",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 11633000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 20511000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 24608000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability": {
+  "label": "Right-of-Use Asset Obtained in Exchange for Operating Lease Liability",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 6703000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 7826000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 4555000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:SellingAndMarketingExpense": {
+  "label": "Selling and Marketing Expense",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 24456000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 25654000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 26710000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:ShareBasedCompensation": {
+  "label": "Share-based Payment Arrangement, Noncash Expense",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 10734000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 11974000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 12405000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardFairValueAssumptionsRiskFreeInterestRateMaximum": {
+  "label": "Share-based Compensation Arrangement by Share-based Payment Award, Fair Value Assumptions, Risk Free Interest Rate, Maximum",
+  "units": {
+   "pure": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 0.056,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 0.055,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0.045,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardFairValueAssumptionsRiskFreeInterestRateMinimum": {
+  "label": "Share-based Compensation Arrangement by Share-based Payment Award, Fair Value Assumptions, Risk Free Interest Rate, Minimum",
+  "units": {
+   "pure": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 0.038,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 0.034,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0.034,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:ShortTermInvestments": {
+  "label": "Short-term Investments",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 64323000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 55908000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:StockholdersEquity": {
+  "label": "Stockholders' Equity Attributable to Parent",
+  "units": {
+   "USD": [
+    {
+     "end": "2024-06-30",
+     "val": 268477000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q2I"
+    },
+    {
+     "end": "2025-06-30",
+     "val": 343479000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 442387000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:StockIssuedDuringPeriodSharesEmployeeStockPurchasePlans": {
+  "label": "Stock Issued During Period, Shares, Employee Stock Purchase Plans",
+  "units": {
+   "shares": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 6000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 6000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 5000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:StockIssuedDuringPeriodSharesNewIssues": {
+  "label": "Stock Issued During Period, Shares, New Issues",
+  "units": {
+   "shares": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 34000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 31000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 29000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:StockRepurchasedDuringPeriodShares": {
+  "label": "Stock Repurchased During Period, Shares",
+  "units": {
+   "shares": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 32000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 31000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 36000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:UnrecognizedTaxBenefits": {
+  "label": "Unrecognized Tax Benefits",
+  "units": {
+   "USD": [
+    {
+     "end": "2023-06-30",
+     "val": 17120000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2023Q2I"
+    },
+    {
+     "end": "2024-06-30",
+     "val": 22760000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q2I"
+    },
+    {
+     "end": "2025-06-30",
+     "val": 24729000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 25831000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:UnrecognizedTaxBenefitsDecreasesResultingFromPriorPeriodTaxPositions": {
+  "label": "Unrecognized Tax Benefits, Decrease Resulting from Prior Period Tax Positions",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 464000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 300000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 404000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:UnrecognizedTaxBenefitsDecreasesResultingFromSettlementsWithTaxingAuthorities": {
+  "label": "Unrecognized Tax Benefits, Decrease Resulting from Settlements with Taxing Authorities",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 76000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 240000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 221000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:UnrecognizedTaxBenefitsIncomeTaxPenaltiesAndInterestAccrued": {
+  "label": "Unrecognized Tax Benefits, Income Tax Penalties and Interest Accrued",
+  "units": {
+   "USD": [
+    {
+     "end": "2024-06-30",
+     "val": 6800000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q2I"
+    },
+    {
+     "end": "2025-06-30",
+     "val": 8200000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 9400000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:UnrecognizedTaxBenefitsIncomeTaxPenaltiesAndInterestExpense": {
+  "label": "Unrecognized Tax Benefits, Income Tax Penalties and Interest Expense",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 1500000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 1300000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 1400000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:UnrecognizedTaxBenefitsIncreasesResultingFromCurrentPeriodTaxPositions": {
+  "label": "Unrecognized Tax Benefits, Increase Resulting from Current Period Tax Positions",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 1903000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 2066000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 1517000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:UnrecognizedTaxBenefitsIncreasesResultingFromPriorPeriodTaxPositions": {
+  "label": "Unrecognized Tax Benefits, Increase Resulting from Prior Period Tax Positions",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 4289000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 468000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 263000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:UnrecognizedTaxBenefitsReductionsResultingFromLapseOfApplicableStatuteOfLimitations": {
+  "label": "Unrecognized Tax Benefits, Reduction Resulting from Lapse of Applicable Statute of Limitations",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 12000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 25000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 53000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:UnrecognizedTaxBenefitsThatWouldImpactEffectiveTaxRate": {
+  "label": "Unrecognized Tax Benefits that Would Impact Effective Tax Rate",
+  "units": {
+   "USD": [
+    {
+     "end": "2024-06-30",
+     "val": 19600000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024Q2I"
+    },
+    {
+     "end": "2025-06-30",
+     "val": 21200000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 21600000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding": {
+  "label": "Weighted Average Number of Shares Outstanding, Diluted",
+  "units": {
+   "shares": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 7469000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 7465000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 7453000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic": {
+  "label": "Weighted Average Number of Shares Outstanding, Basic",
+  "units": {
+   "shares": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 7431000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 7433000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 7429000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest": {
+  "label": "Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 107787000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 123627000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 165934000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationFdiiPercent": {
+  "label": null,
+  "units": {
+   "pure": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 0.011,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 0.01,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0.004,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations": {
+  "label": "Effect of Exchange Rate on Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents, Including Disposal Group and Discontinued Operations",
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -210000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 63000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": -196000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:LossContingencyAccrualAtCarryingValue": {
+  "label": "Loss Contingency Accrual",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 553000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026Q2I"
+    }
+   ]
+  }
+ },
+ "us-gaap:EquityMethodInvestments": {
+  "label": "Equity Method Investments",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 6000000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 12000000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:InterestExpenseNonoperating": {
+  "label": null,
+  "units": {
+   "USD": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": 2935000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": 2385000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 3051000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:DerivativeLiabilitiesCurrent": {
+  "label": "Derivative Liability, Current",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 1639000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 379000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:DerivativeLiabilitiesNoncurrent": {
+  "label": "Derivative Liability, Noncurrent",
+  "units": {
+   "USD": [
+    {
+     "end": "2025-06-30",
+     "val": 37000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 116000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:CommonStockSharesIssued": {
+  "label": "Common Stock, Shares, Issued",
+  "units": {
+   "shares": [
+    {
+     "end": "2025-06-30",
+     "val": 7434000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025Q2I"
+    },
+    {
+     "end": "2026-06-30",
+     "val": 7427000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:RestrictedInvestments": {
+  "label": "Restricted Investments",
+  "units": {
+   "USD": [
+    {
+     "end": "2026-06-30",
+     "val": 11300000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationCrossBorderOtherAmount": {
+  "label": "",
+  "units": {
+   "USD": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 799000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationCrossBorderOtherPercent": {
+  "label": "",
+  "units": {
+   "pure": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0.005,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationFdiiAmount": {
+  "label": "",
+  "units": {
+   "USD": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 603000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationGiltiAmount": {
+  "label": "",
+  "units": {
+   "USD": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 5068000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationGiltiPercent": {
+  "label": "",
+  "units": {
+   "pure": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0.031,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationShareBasedCompensationExcessTaxBenefitPercent": {
+  "label": "Effective Income Tax Rate Reconciliation, Tax Expense (Benefit), Share-based Payment Arrangement, Percent",
+  "units": {
+   "pure": [
+    {
+     "start": "2023-07-01",
+     "end": "2024-06-30",
+     "val": -0.011,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2024"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2025-06-30",
+     "val": -0.009,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2025"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationTaxContingencies": {
+  "label": "Effective Income Tax Rate Reconciliation, Tax Contingency, Percent",
+  "units": {
+   "pure": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0.007,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationTaxCreditsForeign": {
+  "label": "Effective Income Tax Rate Reconciliation, Tax Credit, Foreign, Percent",
+  "units": {
+   "pure": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0.055,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:EffectiveIncomeTaxRateReconciliationTaxCreditsOther": {
+  "label": "Effective Income Tax Rate Reconciliation, Tax Credit, Other, Percent",
+  "units": {
+   "pure": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 0,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeTaxPaidFederalAfterRefundReceived": {
+  "label": "",
+  "units": {
+   "USD": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 6246000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeTaxPaidStateAndLocalAfterRefundReceived": {
+  "label": "",
+  "units": {
+   "USD": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 2917000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeTaxReconciliationIncomeTaxExpenseBenefitAtFederalStatutoryIncomeTaxRate": {
+  "label": "Effective Income Tax Rate Reconciliation at Federal Statutory Income Tax Rate, Amount",
+  "units": {
+   "USD": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 34846000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeTaxReconciliationOtherAdjustments": {
+  "label": "Effective Income Tax Rate Reconciliation, Other Adjustments, Amount",
+  "units": {
+   "USD": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": -730000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeTaxReconciliationStateAndLocalIncomeTaxes": {
+  "label": "Effective Income Tax Rate Reconciliation, State and Local Income Taxes, Amount",
+  "units": {
+   "USD": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 2573000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeTaxReconciliationTaxContingencies": {
+  "label": "Effective Income Tax Rate Reconciliation, Tax Contingency, Amount",
+  "units": {
+   "USD": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 1094000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeTaxReconciliationTaxCreditsForeign": {
+  "label": "Effective Income Tax Rate Reconciliation, Tax Credit, Foreign, Amount",
+  "units": {
+   "USD": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 9151000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeTaxReconciliationTaxCreditsOther": {
+  "label": "Effective Income Tax Rate Reconciliation, Tax Credit, Other, Amount",
+  "units": {
+   "USD": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 14000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ },
+ "us-gaap:IncomeTaxReconciliationTaxCreditsResearch": {
+  "label": "Effective Income Tax Rate Reconciliation, Tax Credit, Research, Amount",
+  "units": {
+   "USD": [
+    {
+     "start": "2025-07-01",
+     "end": "2026-06-30",
+     "val": 1453000000,
+     "accn": "0001193125-26-323660",
+     "fy": 2026,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "frame": "CY2026"
+    }
+   ]
+  }
+ }
+}

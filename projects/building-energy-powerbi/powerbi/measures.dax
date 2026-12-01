@@ -1,0 +1,47 @@
+// Measures for the semantic model. Home table: fact_electricity_daily (weather measures: fact_weather_daily).
+// Expected values for 7 filter contexts: results/dax_reference.csv (computed in SQL by src/bem/reference.py).
+
+Total kWh =
+SUM ( fact_electricity_daily[kwh] )
+
+Data Coverage % =
+DIVIDE ( SUM ( fact_electricity_daily[valid_hours] ), SUM ( fact_electricity_daily[total_hours] ) )
+
+Rejected Hours =
+SUM ( fact_electricity_daily[total_hours] ) - SUM ( fact_electricity_daily[valid_hours] )
+
+// floor area of the buildings that have consumption in the current filter context
+Metered Floor Area m2 =
+SUMX ( FILTER ( dim_building, [Total kWh] > 0 ), dim_building[floor_area_m2] )
+
+EUI kWh per m2 =
+DIVIDE ( [Total kWh], [Metered Floor Area m2] )
+
+// needs dim_date marked as date table (column: date)
+Total kWh PY =
+CALCULATE ( [Total kWh], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+
+YoY % =
+DIVIDE ( [Total kWh] - [Total kWh PY], [Total kWh PY] )
+
+Complete Building Days =
+CALCULATE ( COUNTROWS ( fact_electricity_daily ), fact_electricity_daily[valid_hours] = 24 )
+
+Avg kWh per Complete Day =
+DIVIDE (
+    CALCULATE ( [Total kWh], fact_electricity_daily[valid_hours] = 24 ),
+    [Complete Building Days]
+)
+
+// close to 1 = the building uses as much power at weekends as on weekdays (scheduling candidate)
+Weekend to Weekday Ratio =
+DIVIDE (
+    CALCULATE ( [Avg kWh per Complete Day], dim_date[is_weekend] = TRUE () ),
+    CALCULATE ( [Avg kWh per Complete Day], dim_date[is_weekend] = FALSE () )
+)
+
+Cooling Degree Days =
+SUM ( fact_weather_daily[cdd] )
+
+Heating Degree Days =
+SUM ( fact_weather_daily[hdd] )

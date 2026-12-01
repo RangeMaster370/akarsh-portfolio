@@ -1,0 +1,46 @@
+{
+ "split": "heldout",
+ "questions": 77,
+ "requests_failed": 0,
+ "excluded_invalid_questions": [],
+ "retrieval": {
+  "bm25": {
+   "n": 64,
+   "hit@3": 0.891,
+   "mrr": 0.826
+  },
+  "vector": {
+   "n": 64,
+   "hit@3": 0.953,
+   "mrr": 0.915
+  },
+  "hybrid": {
+   "n": 64,
+   "hit@3": 0.969,
+   "mrr": 0.902
+  }
+ },
+ "answers": {
+  "n_in_scope": 64,
+  "n_out_of_scope": 13,
+  "correct_citation_rate": 0.703,
+  "expected_fact_rate": 0.641,
+  "answers_without_citation": 4,
+  "false_refusal_rate": 0.219,
+  "correct_refusal_rate": 1.0,
+  "latency_median_s": 0.99,
+  "latency_p90_s": 1.65,
+  "prompt_tokens_mean": 1351,
+  "output_tokens_mean": 62
+ },
+ "config": {
+  "chat_model": "qwen2.5:3b",
+  "embed_model": "nomic-embed-text",
+  "context_chunks": 5,
+  "prompt_hash": "591c5ac01cff49bf",
+  "questions_hash": "211466e5912750da",
+  "chunks": 491,
+  "python": "3.9.6",
+  "run_at": "2026-12-01 13:44"
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "generated_utc": "2026-10-06T06:59:32+00:00",
+  "python": "3.13.16",
+  "results": {
+    "REPORT.md": "1a288f7d77ef10147ca083240fa18c05717b4546d093041c15ae7ec2cc3ac9c1",
+    "fault_matrix.json": "3bc099eb4bb5a0dd6addcc0dc2ccd348ae409841f372b7375e5e655c5ec09bf5",
+    "fault_matrix.svg": "608e13cdec133770b5bc38cf470e9710aef95f23f78c491292c9ab1da8da0919",
+    "flash_usage.svg": "c22a0e103b05d8d114a55a97c8a961c18dfa1e769a9282e206640ada9e9869e8",
+    "nominal_uart_log.txt": "05f5f12046cdbf398677bfb6be5edc27b674092c6aa8cd63dcce5697851ff979",
+    "summary.json": "0f69bd8540fec7bdd8b63fe8c8c207c91b9ee2e41a9082d0b720b125bf41e66a",
+    "temperature_sweep.csv": "1cc547bf31fbc454b00974c03ea3e4acfc4cf37f4ed446219840f19bbe403ee0",
+    "temperature_sweep.svg": "72b0e8351649c6540d7e6be4a6d4b4de520086af62dbece672c0bcf69d2de616"
+  }
+}

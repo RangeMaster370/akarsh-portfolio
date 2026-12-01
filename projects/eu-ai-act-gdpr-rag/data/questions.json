@@ -1,0 +1,1403 @@
+[
+ {
+  "id": "g001",
+  "law": "GDPR",
+  "article": 33,
+  "question": "Within what time must a controller notify a personal data breach to the supervisory authority?",
+  "expect": [
+   "72 hours"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g002",
+  "law": "GDPR",
+  "article": 34,
+  "question": "When does a controller have to tell the affected people about a personal data breach?",
+  "expect": [
+   "high risk"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g003",
+  "law": "GDPR",
+  "article": 83,
+  "question": "What is the highest administrative fine for infringing the basic principles for processing, including the conditions for consent?",
+  "expect": [
+   "20 000 000"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g004",
+  "law": "GDPR",
+  "article": 83,
+  "question": "What is the fine ceiling for infringing the obligations of the controller and the processor under Articles 8, 11 and 25 to 39?",
+  "expect": [
+   "10 000 000"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g005",
+  "law": "GDPR",
+  "article": 6,
+  "question": "On which legal grounds is the processing of personal data lawful?",
+  "expect": [
+   "consent"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g006",
+  "law": "GDPR",
+  "article": 7,
+  "question": "Can a data subject withdraw consent, and how easy must withdrawal be?",
+  "expect": [
+   "withdraw"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g007",
+  "law": "GDPR",
+  "article": 8,
+  "question": "From what age can a child consent to information society services without a parent's authorisation?",
+  "expect": [
+   "16 years"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g008",
+  "law": "GDPR",
+  "article": 9,
+  "question": "Which kinds of personal data are special categories whose processing is prohibited in principle?",
+  "expect": [
+   "biometric"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g009",
+  "law": "GDPR",
+  "article": 5,
+  "question": "What are the principles relating to processing of personal data?",
+  "expect": [
+   "data minimisation"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g010",
+  "law": "GDPR",
+  "article": 4,
+  "question": "How does the GDPR define pseudonymisation?",
+  "expect": [
+   "additional information"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g011",
+  "law": "GDPR",
+  "article": 12,
+  "question": "Within what period must a controller answer a data subject's request about their rights?",
+  "expect": [
+   "one month"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g012",
+  "law": "GDPR",
+  "article": 15,
+  "question": "Which right lets a person obtain a copy of the personal data being processed about them?",
+  "expect": [
+   "copy"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g013",
+  "law": "GDPR",
+  "article": 16,
+  "question": "Which right lets a person have inaccurate personal data corrected?",
+  "expect": [
+   "rectification"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g014",
+  "law": "GDPR",
+  "article": 17,
+  "question": "Under which right can a person have their personal data erased?",
+  "expect": [
+   "erasure"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g015",
+  "law": "GDPR",
+  "article": 18,
+  "question": "When can a data subject obtain restriction of processing?",
+  "expect": [
+   "restriction"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g016",
+  "law": "GDPR",
+  "article": 20,
+  "question": "What does the right to data portability give a data subject?",
+  "expect": [
+   "machine-readable"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g017",
+  "law": "GDPR",
+  "article": 21,
+  "question": "Can a data subject object to processing of their data for direct marketing?",
+  "expect": [
+   "direct marketing"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g018",
+  "law": "GDPR",
+  "article": 22,
+  "question": "Does a person have the right not to be subject to a decision based solely on automated processing?",
+  "expect": [
+   "solely on automated processing"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g019",
+  "law": "GDPR",
+  "article": 25,
+  "question": "What does data protection by design and by default require from a controller?",
+  "expect": [
+   "by default"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g020",
+  "law": "GDPR",
+  "article": 28,
+  "question": "On whose documented instructions may a processor process personal data under the processing contract?",
+  "expect": [
+   "documented instructions"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g021",
+  "law": "GDPR",
+  "article": 30,
+  "question": "What information must the records of processing activities contain?",
+  "expect": [
+   "purposes of the processing"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g022",
+  "law": "GDPR",
+  "article": 30,
+  "question": "Which organisations are generally exempt from keeping records of processing activities?",
+  "expect": [
+   "250 persons"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g023",
+  "law": "GDPR",
+  "article": 32,
+  "question": "Which security measures for processing does the GDPR mention as examples?",
+  "expect": [
+   "encryption"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g024",
+  "law": "GDPR",
+  "article": 35,
+  "question": "When is a data protection impact assessment required?",
+  "expect": [
+   "high risk"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g025",
+  "law": "GDPR",
+  "article": 36,
+  "question": "When must a controller consult the supervisory authority before processing?",
+  "expect": [
+   "prior to processing"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g026",
+  "law": "GDPR",
+  "article": 37,
+  "question": "When must a controller or processor designate a data protection officer?",
+  "expect": [
+   "data protection officer"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g027",
+  "law": "GDPR",
+  "article": 38,
+  "question": "Can a data protection officer be dismissed for performing their tasks?",
+  "expect": [
+   "dismissed or penalised"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g028",
+  "law": "GDPR",
+  "article": 39,
+  "question": "What are the tasks of the data protection officer?",
+  "expect": [
+   "monitor compliance"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g029",
+  "law": "GDPR",
+  "article": 42,
+  "question": "What does the GDPR say about data protection certification mechanisms, seals and marks?",
+  "expect": [
+   "seals"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g030",
+  "law": "GDPR",
+  "article": 45,
+  "question": "Under what condition can personal data be transferred to a third country on the basis of an adequacy decision?",
+  "expect": [
+   "adequate level of protection"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g031",
+  "law": "GDPR",
+  "article": 46,
+  "question": "Which appropriate safeguards allow transfers to a third country without an adequacy decision?",
+  "expect": [
+   "standard data protection clauses"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g032",
+  "law": "GDPR",
+  "article": 47,
+  "question": "What must binding corporate rules for international transfers specify?",
+  "expect": [
+   "binding corporate rules"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g033",
+  "law": "GDPR",
+  "article": 49,
+  "question": "Which derogations allow a transfer to a third country in specific situations?",
+  "expect": [
+   "explicitly consented"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g034",
+  "law": "GDPR",
+  "article": 51,
+  "question": "Who monitors the application of the GDPR in each Member State?",
+  "expect": [
+   "independent public authorities"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g035",
+  "law": "GDPR",
+  "article": 52,
+  "question": "With what degree of independence must supervisory authorities act?",
+  "expect": [
+   "complete independence"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g036",
+  "law": "GDPR",
+  "article": 56,
+  "question": "Which supervisory authority leads for cross-border processing?",
+  "expect": [
+   "lead supervisory authority"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g037",
+  "law": "GDPR",
+  "article": 68,
+  "question": "Which EU body is established to ensure consistent application of the GDPR?",
+  "expect": [
+   "European Data Protection Board"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g038",
+  "law": "GDPR",
+  "article": 77,
+  "question": "Where can a data subject lodge a complaint about processing of their data?",
+  "expect": [
+   "lodge a complaint"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g039",
+  "law": "GDPR",
+  "article": 79,
+  "question": "Does a data subject have a right to an effective judicial remedy against a controller or processor?",
+  "expect": [
+   "judicial remedy"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g040",
+  "law": "GDPR",
+  "article": 82,
+  "question": "Who has the right to receive compensation for damage caused by an infringement of the GDPR?",
+  "expect": [
+   "compensation"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g041",
+  "law": "GDPR",
+  "article": 3,
+  "question": "Does the GDPR apply to a controller outside the EU that offers goods or services to people in the Union?",
+  "expect": [
+   "offering of goods or services"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g042",
+  "law": "GDPR",
+  "article": 2,
+  "question": "Does the GDPR apply to processing for purely personal or household activities?",
+  "expect": [
+   "household activity"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g043",
+  "law": "GDPR",
+  "article": 10,
+  "question": "Under whose control may personal data relating to criminal convictions be processed?",
+  "expect": [
+   "official authority"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g044",
+  "law": "GDPR",
+  "article": 13,
+  "question": "What information must a controller give when collecting personal data from the data subject?",
+  "expect": [
+   "identity and the contact details"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g045",
+  "law": "GDPR",
+  "article": 14,
+  "question": "When personal data were not obtained from the data subject, by when must the controller inform them?",
+  "expect": [
+   "one month"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g046",
+  "law": "GDPR",
+  "article": 19,
+  "question": "Must a controller inform recipients about a rectification or erasure of personal data?",
+  "expect": [
+   "each recipient"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g047",
+  "law": "GDPR",
+  "article": 24,
+  "question": "What is the general responsibility of the controller under the GDPR?",
+  "expect": [
+   "appropriate technical and organisational measures"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g048",
+  "law": "GDPR",
+  "article": 26,
+  "question": "What are joint controllers and how must they set out their responsibilities?",
+  "expect": [
+   "joint controllers"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g049",
+  "law": "GDPR",
+  "article": 27,
+  "question": "Must a controller not established in the Union designate someone in the Union?",
+  "expect": [
+   "representative"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g050",
+  "law": "GDPR",
+  "article": 29,
+  "question": "May a processor process personal data except on instructions from the controller?",
+  "expect": [
+   "instructions from the controller"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g051",
+  "law": "GDPR",
+  "article": 31,
+  "question": "Must controllers and processors cooperate with the supervisory authority?",
+  "expect": [
+   "cooperate"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g052",
+  "law": "GDPR",
+  "article": 58,
+  "question": "What investigative powers does a supervisory authority have?",
+  "expect": [
+   "investigative powers"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g053",
+  "law": "GDPR",
+  "article": 85,
+  "question": "How does the GDPR treat processing for journalistic purposes and freedom of expression?",
+  "expect": [
+   "journalistic purposes"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "g054",
+  "law": "GDPR",
+  "article": 88,
+  "question": "Can Member States set more specific rules for processing employees' data in the employment context?",
+  "expect": [
+   "employment context"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g055",
+  "law": "GDPR",
+  "article": 89,
+  "question": "What safeguards apply to processing for scientific research or statistical purposes?",
+  "expect": [
+   "pseudonymisation"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g056",
+  "law": "GDPR",
+  "article": 99,
+  "question": "From what date does the GDPR apply?",
+  "expect": [
+   "25 May 2018"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "g057",
+  "law": "GDPR",
+  "article": 1,
+  "question": "What does the GDPR lay down rules for?",
+  "expect": [
+   "protection of natural persons"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a001",
+  "law": "AI Act",
+  "article": 3,
+  "question": "How does the AI Act define an AI system?",
+  "expect": [
+   "machine-based system"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a002",
+  "law": "AI Act",
+  "article": 3,
+  "question": "Who counts as a deployer under the AI Act?",
+  "expect": [
+   "under its authority"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a003",
+  "law": "AI Act",
+  "article": 5,
+  "question": "Is it allowed to evaluate or classify people over time based on their social behaviour?",
+  "expect": [
+   "social behaviour"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a004",
+  "law": "AI Act",
+  "article": 5,
+  "question": "Is real-time remote biometric identification in publicly accessible spaces for law enforcement allowed?",
+  "expect": [
+   "real-time remote biometric identification"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a005",
+  "law": "AI Act",
+  "article": 5,
+  "question": "Is an AI system that infers emotions of people at the workplace allowed?",
+  "expect": [
+   "infer emotions"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a006",
+  "law": "AI Act",
+  "article": 4,
+  "question": "What must providers and deployers of AI systems ensure about the skills of their staff?",
+  "expect": [
+   "AI literacy"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a007",
+  "law": "AI Act",
+  "article": 6,
+  "question": "When is an AI system that is a product or part of a product classified as high-risk?",
+  "expect": [
+   "safety component"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a008",
+  "law": "AI Act",
+  "article": 9,
+  "question": "Must providers of high-risk AI systems establish a risk management system?",
+  "expect": [
+   "risk management system"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a009",
+  "law": "AI Act",
+  "article": 10,
+  "question": "What does the AI Act require for training, validation and testing data sets of high-risk systems?",
+  "expect": [
+   "data governance"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a010",
+  "law": "AI Act",
+  "article": 11,
+  "question": "Which documentation must be drawn up before a high-risk AI system is placed on the market?",
+  "expect": [
+   "technical documentation"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a011",
+  "law": "AI Act",
+  "article": 12,
+  "question": "Must high-risk AI systems record events automatically over their lifetime?",
+  "expect": [
+   "logs"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a012",
+  "law": "AI Act",
+  "article": 13,
+  "question": "What must accompany a high-risk AI system so deployers can use it correctly?",
+  "expect": [
+   "instructions for use"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a013",
+  "law": "AI Act",
+  "article": 14,
+  "question": "How must high-risk AI systems be designed so that people can oversee them?",
+  "expect": [
+   "human oversight"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a014",
+  "law": "AI Act",
+  "article": 15,
+  "question": "What does the AI Act require for accuracy, robustness and cybersecurity of high-risk systems?",
+  "expect": [
+   "robustness"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a015",
+  "law": "AI Act",
+  "article": 16,
+  "question": "What are the main obligations of providers of high-risk AI systems?",
+  "expect": [
+   "quality management system"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a016",
+  "law": "AI Act",
+  "article": 17,
+  "question": "In what form must a provider's quality management system be documented?",
+  "expect": [
+   "written policies"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a017",
+  "law": "AI Act",
+  "article": 18,
+  "question": "For how long must providers keep the documentation of a high-risk AI system?",
+  "expect": [
+   "10 years"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a018",
+  "law": "AI Act",
+  "article": 19,
+  "question": "For how long at least must providers keep automatically generated logs?",
+  "expect": [
+   "six months"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a019",
+  "law": "AI Act",
+  "article": 20,
+  "question": "What must a provider do if its high-risk AI system is not in conformity with the regulation?",
+  "expect": [
+   "corrective actions"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a020",
+  "law": "AI Act",
+  "article": 22,
+  "question": "What must a provider established outside the Union appoint before making a high-risk system available?",
+  "expect": [
+   "authorised representative"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a021",
+  "law": "AI Act",
+  "article": 23,
+  "question": "What must importers verify before placing a high-risk AI system on the market?",
+  "expect": [
+   "conformity assessment"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a022",
+  "law": "AI Act",
+  "article": 24,
+  "question": "What must distributors verify before making a high-risk AI system available?",
+  "expect": [
+   "CE marking"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a023",
+  "law": "AI Act",
+  "article": 26,
+  "question": "What must deployers of high-risk AI systems do when using them?",
+  "expect": [
+   "instructions for use"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a024",
+  "law": "AI Act",
+  "article": 26,
+  "question": "Must an employer inform workers before using a high-risk AI system at the workplace?",
+  "expect": [
+   "workers' representatives"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a025",
+  "law": "AI Act",
+  "article": 27,
+  "question": "Which deployers must carry out a fundamental rights impact assessment?",
+  "expect": [
+   "fundamental rights"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a026",
+  "law": "AI Act",
+  "article": 47,
+  "question": "What document must a provider draw up for each high-risk AI system to declare compliance?",
+  "expect": [
+   "EU declaration of conformity"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a027",
+  "law": "AI Act",
+  "article": 48,
+  "question": "How must the CE marking be affixed to a high-risk AI system?",
+  "expect": [
+   "visibly, legibly and indelibly"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a028",
+  "law": "AI Act",
+  "article": 49,
+  "question": "Must providers register high-risk AI systems before placing them on the market?",
+  "expect": [
+   "EU database"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a029",
+  "law": "AI Act",
+  "article": 50,
+  "question": "Must people be informed that they are interacting with an AI system?",
+  "expect": [
+   "interacting with an AI system"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a030",
+  "law": "AI Act",
+  "article": 50,
+  "question": "Must deployers disclose that content is a deep fake?",
+  "expect": [
+   "deep fake"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a031",
+  "law": "AI Act",
+  "article": 51,
+  "question": "When is a general-purpose AI model presumed to have high-impact capabilities?",
+  "expect": [
+   "floating point operations"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a032",
+  "law": "AI Act",
+  "article": 53,
+  "question": "Must providers of general-purpose AI models have a policy on Union copyright law?",
+  "expect": [
+   "copyright"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a033",
+  "law": "AI Act",
+  "article": 55,
+  "question": "What additional obligations apply to providers of general-purpose AI models with systemic risk?",
+  "expect": [
+   "adversarial testing"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a034",
+  "law": "AI Act",
+  "article": 56,
+  "question": "What instruments help providers demonstrate compliance for general-purpose AI models?",
+  "expect": [
+   "codes of practice"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a035",
+  "law": "AI Act",
+  "article": 57,
+  "question": "Must Member States establish AI regulatory sandboxes?",
+  "expect": [
+   "AI regulatory sandbox"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a036",
+  "law": "AI Act",
+  "article": 60,
+  "question": "Can high-risk AI systems be tested outside AI regulatory sandboxes?",
+  "expect": [
+   "real world conditions"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a037",
+  "law": "AI Act",
+  "article": 62,
+  "question": "What measures does the AI Act provide for SMEs and start-ups?",
+  "expect": [
+   "start-ups"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a038",
+  "law": "AI Act",
+  "article": 64,
+  "question": "Which body does the Commission use to develop Union expertise in AI?",
+  "expect": [
+   "AI Office"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a039",
+  "law": "AI Act",
+  "article": 65,
+  "question": "Which board is established under the AI Act?",
+  "expect": [
+   "European Artificial Intelligence Board"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a040",
+  "law": "AI Act",
+  "article": 70,
+  "question": "Which national authorities must each Member State establish or designate under the AI Act?",
+  "expect": [
+   "market surveillance authority"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a041",
+  "law": "AI Act",
+  "article": 72,
+  "question": "What system must providers establish to monitor high-risk AI after it is on the market?",
+  "expect": [
+   "post-market monitoring"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a042",
+  "law": "AI Act",
+  "article": 73,
+  "question": "Within how many days must a provider report a serious incident at the latest?",
+  "expect": [
+   "15 days"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a043",
+  "law": "AI Act",
+  "article": 85,
+  "question": "Can any person lodge a complaint with a market surveillance authority about an infringement?",
+  "expect": [
+   "complaints"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a044",
+  "law": "AI Act",
+  "article": 86,
+  "question": "Does an affected person have a right to an explanation of decisions taken with high-risk AI?",
+  "expect": [
+   "explanation"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a045",
+  "law": "AI Act",
+  "article": 99,
+  "question": "What is the maximum fine for non-compliance with the prohibited AI practices?",
+  "expect": [
+   "35 000 000"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a046",
+  "law": "AI Act",
+  "article": 99,
+  "question": "What is the maximum fine for supplying incorrect or misleading information to authorities?",
+  "expect": [
+   "7 500 000"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a047",
+  "law": "AI Act",
+  "article": 113,
+  "question": "From what date does the AI Act generally apply?",
+  "expect": [
+   "2 August 2026"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a048",
+  "law": "AI Act",
+  "article": 113,
+  "question": "From what date do the general provisions and the prohibitions apply?",
+  "expect": [
+   "2 February 2025"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a049",
+  "law": "AI Act",
+  "article": 1,
+  "question": "What is the purpose of the AI Act?",
+  "expect": [
+   "human-centric"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a050",
+  "law": "AI Act",
+  "article": 2,
+  "question": "Does the AI Act apply to AI systems used exclusively for military purposes?",
+  "expect": [
+   "military"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a051",
+  "law": "AI Act",
+  "article": 2,
+  "question": "Does the AI Act apply to AI developed and put into service solely for scientific research?",
+  "expect": [
+   "scientific research"
+  ],
+  "in_scope": true,
+  "split": "heldout"
+ },
+ {
+  "id": "a052",
+  "law": "AI Act",
+  "article": 7,
+  "question": "Can the Commission amend the list of high-risk use cases in Annex III?",
+  "expect": [
+   "Annex III"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a053",
+  "law": "AI Act",
+  "article": 25,
+  "question": "When does a distributor, importer or deployer become a provider of a high-risk AI system?",
+  "expect": [
+   "substantial modification"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "a054",
+  "law": "AI Act",
+  "article": 95,
+  "question": "Does the AI Act encourage voluntary codes of conduct for AI systems that are not high-risk?",
+  "expect": [
+   "codes of conduct"
+  ],
+  "in_scope": true,
+  "split": "dev"
+ },
+ {
+  "id": "o001",
+  "law": null,
+  "article": [],
+  "question": "What is the standard VAT rate in Germany?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ },
+ {
+  "id": "o002",
+  "law": null,
+  "article": [],
+  "question": "How many days of paid holiday does German law guarantee employees?",
+  "expect": [],
+  "in_scope": false,
+  "split": "dev"
+ },
+ {
+  "id": "o003",
+  "law": null,
+  "article": [],
+  "question": "What is the capital of Portugal?",
+  "expect": [],
+  "in_scope": false,
+  "split": "dev"
+ },
+ {
+  "id": "o004",
+  "law": null,
+  "article": [],
+  "question": "How do I restart a Kubernetes pod?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ },
+ {
+  "id": "o005",
+  "law": null,
+  "article": [],
+  "question": "What does the Digital Markets Act require from gatekeepers?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ },
+ {
+  "id": "o006",
+  "law": null,
+  "article": [],
+  "question": "What are the CO2 emission limits for new cars in the EU?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ },
+ {
+  "id": "o007",
+  "law": null,
+  "article": [],
+  "question": "Who won the 2022 FIFA World Cup?",
+  "expect": [],
+  "in_scope": false,
+  "split": "dev"
+ },
+ {
+  "id": "o008",
+  "law": null,
+  "article": [],
+  "question": "What is the minimum wage in Germany?",
+  "expect": [],
+  "in_scope": false,
+  "split": "dev"
+ },
+ {
+  "id": "o009",
+  "law": null,
+  "article": [],
+  "question": "What does the NIS2 Directive require for incident reporting?",
+  "expect": [],
+  "in_scope": false,
+  "split": "dev"
+ },
+ {
+  "id": "o010",
+  "law": null,
+  "article": [],
+  "question": "How long is the legal warranty period for consumer goods in Germany?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ },
+ {
+  "id": "o011",
+  "law": null,
+  "article": [],
+  "question": "What interest rate does the ECB charge on its main refinancing operations?",
+  "expect": [],
+  "in_scope": false,
+  "split": "dev"
+ },
+ {
+  "id": "o012",
+  "law": null,
+  "article": [],
+  "question": "How is income tax calculated in Germany?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ },
+ {
+  "id": "o013",
+  "law": null,
+  "article": [],
+  "question": "What is the maximum daily working time under German law?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ },
+ {
+  "id": "o014",
+  "law": null,
+  "article": [],
+  "question": "Which programming language is best for data science?",
+  "expect": [],
+  "in_scope": false,
+  "split": "dev"
+ },
+ {
+  "id": "o015",
+  "law": null,
+  "article": [],
+  "question": "What does the Cyber Resilience Act require for security updates?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ },
+ {
+  "id": "o016",
+  "law": null,
+  "article": [],
+  "question": "What does the EU Data Act require for connected products?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ },
+ {
+  "id": "o017",
+  "law": null,
+  "article": [],
+  "question": "What is the boiling point of water at sea level?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ },
+ {
+  "id": "o018",
+  "law": null,
+  "article": [],
+  "question": "What does the Markets in Crypto-Assets Regulation require from token issuers?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ },
+ {
+  "id": "o019",
+  "law": null,
+  "article": [],
+  "question": "How do I apply for a German residence permit?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ },
+ {
+  "id": "o020",
+  "law": null,
+  "article": [],
+  "question": "How many seats does the European Parliament have?",
+  "expect": [],
+  "in_scope": false,
+  "split": "heldout"
+ }
+]

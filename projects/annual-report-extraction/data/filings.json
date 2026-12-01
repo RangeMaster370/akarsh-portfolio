@@ -1,0 +1,8 @@
+[
+  {"company": "Apple", "cik": 320193, "accession": "0000320193-26-000026", "document": "aapl-20260926.htm", "split": "development"},
+  {"company": "Coca-Cola", "cik": 21344, "accession": "0001628280-26-010047", "document": "ko-20251231.htm", "split": "development"},
+  {"company": "JPMorgan Chase", "cik": 19617, "accession": "0001628280-26-008131", "document": "jpm-20251231.htm", "split": "development"},
+  {"company": "Microsoft", "cik": 789019, "accession": "0001193125-26-323660", "document": "msft-20260630.htm", "split": "held-out"},
+  {"company": "Goldman Sachs", "cik": 886982, "accession": "0000886982-26-000091", "document": "gs-20251231.htm", "split": "held-out"},
+  {"company": "Visa", "cik": 1403161, "accession": "0001403161-25-000089", "document": "v-20250930.htm", "split": "held-out"}
+]

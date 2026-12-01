@@ -1,0 +1,439 @@
+company,field,year,status,value,table,row_label,cell,scale,row_text,note
+Apple,revenue,2026,found,478834000000.0,14,Total net sales,478834.0,1000000.0,"Total net sales | 478,834 | 416,161 | 391,035",
+Apple,revenue,2025,found,416161000000.0,14,Total net sales,416161.0,1000000.0,"Total net sales | 478,834 | 416,161 | 391,035",
+Apple,revenue,2024,found,391035000000.0,14,Total net sales,391035.0,1000000.0,"Total net sales | 478,834 | 416,161 | 391,035",
+Apple,operating_income,2026,found,158063000000.0,14,Operating income,158063.0,1000000.0,"Operating income | 158,063 | 133,050 | 123,216",
+Apple,operating_income,2025,found,133050000000.0,14,Operating income,133050.0,1000000.0,"Operating income | 158,063 | 133,050 | 123,216",
+Apple,operating_income,2024,found,123216000000.0,14,Operating income,123216.0,1000000.0,"Operating income | 158,063 | 133,050 | 123,216",
+Apple,net_income,2026,found,132175000000.0,14,Net income,132175.0,1000000.0,"Net income | $ | 132,175 | $ | 112,010 | $ | 93,736",
+Apple,net_income,2025,found,112010000000.0,14,Net income,112010.0,1000000.0,"Net income | $ | 132,175 | $ | 112,010 | $ | 93,736",
+Apple,net_income,2024,found,93736000000.0,14,Net income,93736.0,1000000.0,"Net income | $ | 132,175 | $ | 112,010 | $ | 93,736",
+Apple,eps_diluted,2026,found,8.98,14,Diluted,8.98,1.0,Diluted | $ | 8.98 | $ | 7.46 | $ | 6.08,
+Apple,eps_diluted,2025,found,7.46,14,Diluted,7.46,1.0,Diluted | $ | 8.98 | $ | 7.46 | $ | 6.08,
+Apple,eps_diluted,2024,found,6.08,14,Diluted,6.08,1.0,Diluted | $ | 8.98 | $ | 7.46 | $ | 6.08,
+Apple,cost_of_revenue,2026,found,245232000000.0,14,Total cost of sales,245232.0,1000000.0,"Total cost of sales | 245,232 | 220,960 | 210,352",
+Apple,cost_of_revenue,2025,found,220960000000.0,14,Total cost of sales,220960.0,1000000.0,"Total cost of sales | 245,232 | 220,960 | 210,352",
+Apple,cost_of_revenue,2024,found,210352000000.0,14,Total cost of sales,210352.0,1000000.0,"Total cost of sales | 245,232 | 220,960 | 210,352",
+Apple,gross_profit,2026,found,233602000000.0,14,Gross margin,233602.0,1000000.0,"Gross margin | 233,602 | 195,201 | 180,683",
+Apple,gross_profit,2025,found,195201000000.0,14,Gross margin,195201.0,1000000.0,"Gross margin | 233,602 | 195,201 | 180,683",
+Apple,gross_profit,2024,found,180683000000.0,14,Gross margin,180683.0,1000000.0,"Gross margin | 233,602 | 195,201 | 180,683",
+Apple,research_and_development,2026,found,45765000000.0,14,Research and development,45765.0,1000000.0,"Research and development | 45,765 | 34,550 | 31,370",
+Apple,research_and_development,2025,found,34550000000.0,14,Research and development,34550.0,1000000.0,"Research and development | 45,765 | 34,550 | 31,370",
+Apple,research_and_development,2024,found,31370000000.0,14,Research and development,31370.0,1000000.0,"Research and development | 45,765 | 34,550 | 31,370",
+Apple,sga,2026,found,29774000000.0,14,"Selling, general and administrative",29774.0,1000000.0,"Selling, general and administrative | 29,774 | 27,601 | 26,097",
+Apple,sga,2025,found,27601000000.0,14,"Selling, general and administrative",27601.0,1000000.0,"Selling, general and administrative | 29,774 | 27,601 | 26,097",
+Apple,sga,2024,found,26097000000.0,14,"Selling, general and administrative",26097.0,1000000.0,"Selling, general and administrative | 29,774 | 27,601 | 26,097",
+Apple,pretax_income,2026,found,159237000000.0,14,Income before provision for income taxes,159237.0,1000000.0,"Income before provision for income taxes | 159,237 | 132,729 | 123,485",
+Apple,pretax_income,2025,found,132729000000.0,14,Income before provision for income taxes,132729.0,1000000.0,"Income before provision for income taxes | 159,237 | 132,729 | 123,485",
+Apple,pretax_income,2024,found,123485000000.0,14,Income before provision for income taxes,123485.0,1000000.0,"Income before provision for income taxes | 159,237 | 132,729 | 123,485",
+Apple,income_tax,2026,found,27062000000.0,14,Provision for income taxes,27062.0,1000000.0,"Provision for income taxes | 27,062 | 20,719 | 29,749",
+Apple,income_tax,2025,found,20719000000.0,14,Provision for income taxes,20719.0,1000000.0,"Provision for income taxes | 27,062 | 20,719 | 29,749",
+Apple,income_tax,2024,found,29749000000.0,14,Provision for income taxes,29749.0,1000000.0,"Provision for income taxes | 27,062 | 20,719 | 29,749",
+Apple,eps_basic,2026,found,9.01,14,Basic,9.01,1.0,Basic | $ | 9.01 | $ | 7.49 | $ | 6.11,
+Apple,eps_basic,2025,found,7.49,14,Basic,7.49,1.0,Basic | $ | 9.01 | $ | 7.49 | $ | 6.11,
+Apple,eps_basic,2024,found,6.11,14,Basic,6.11,1.0,Basic | $ | 9.01 | $ | 7.49 | $ | 6.11,
+Apple,diluted_shares,2026,found,14720306000.0,14,Diluted,14720306.0,1000.0,"Diluted | 14,720,306 | 15,004,697 | 15,408,095",
+Apple,diluted_shares,2025,found,15004697000.0,14,Diluted,15004697.0,1000.0,"Diluted | 14,720,306 | 15,004,697 | 15,408,095",
+Apple,diluted_shares,2024,found,15408095000.0,14,Diluted,15408095.0,1000.0,"Diluted | 14,720,306 | 15,004,697 | 15,408,095",
+Apple,total_assets,2026,found,404548000000.0,16,Total assets,404548.0,1000000.0,"Total assets | $ | 404,548 | $ | 359,241",
+Apple,total_assets,2025,found,359241000000.0,16,Total assets,359241.0,1000000.0,"Total assets | $ | 404,548 | $ | 359,241",
+Apple,total_liabilities,2026,found,292455000000.0,16,Total liabilities,292455.0,1000000.0,"Total liabilities | 292,455 | 285,508",
+Apple,total_liabilities,2025,found,285508000000.0,16,Total liabilities,285508.0,1000000.0,"Total liabilities | 292,455 | 285,508",
+Apple,equity,2026,found,112093000000.0,16,Total shareholders’ equity,112093.0,1000000.0,"Total shareholders’ equity | 112,093 | 73,733",
+Apple,equity,2025,found,73733000000.0,16,Total shareholders’ equity,73733.0,1000000.0,"Total shareholders’ equity | 112,093 | 73,733",
+Apple,cash,2026,found,36305000000.0,16,Cash and cash equivalents,36305.0,1000000.0,"Cash and cash equivalents | $ | 36,305 | $ | 35,934",
+Apple,cash,2025,found,35934000000.0,16,Cash and cash equivalents,35934.0,1000000.0,"Cash and cash equivalents | $ | 36,305 | $ | 35,934",
+Apple,current_assets,2026,found,173857000000.0,16,Total current assets,173857.0,1000000.0,"Total current assets | 173,857 | 147,957",
+Apple,current_assets,2025,found,147957000000.0,16,Total current assets,147957.0,1000000.0,"Total current assets | 173,857 | 147,957",
+Apple,current_liabilities,2026,found,169915000000.0,16,Total current liabilities,169915.0,1000000.0,"Total current liabilities | 169,915 | 165,631",
+Apple,current_liabilities,2025,found,165631000000.0,16,Total current liabilities,165631.0,1000000.0,"Total current liabilities | 169,915 | 165,631",
+Apple,retained_earnings,2026,found,13700000000.0,16,Retained earnings/(Accumulated deficit),13700.0,1000000.0,"Retained earnings/(Accumulated deficit) | 13,700 | (14,264)",
+Apple,retained_earnings,2025,found,-14264000000.0,16,Retained earnings/(Accumulated deficit),-14264.0,1000000.0,"Retained earnings/(Accumulated deficit) | 13,700 | (14,264)",
+Apple,liabilities_and_equity,2026,found,404548000000.0,16,Total liabilities and shareholders’ equity,404548.0,1000000.0,"Total liabilities and shareholders’ equity | $ | 404,548 | $ | 359,241",
+Apple,liabilities_and_equity,2025,found,359241000000.0,16,Total liabilities and shareholders’ equity,359241.0,1000000.0,"Total liabilities and shareholders’ equity | $ | 404,548 | $ | 359,241",
+Apple,operating_cash_flow,2026,found,145097000000.0,18,Cash generated by operating activities,145097.0,1000000.0,"Cash generated by operating activities | 145,097 | 111,482 | 118,254",
+Apple,operating_cash_flow,2025,found,111482000000.0,18,Cash generated by operating activities,111482.0,1000000.0,"Cash generated by operating activities | 145,097 | 111,482 | 118,254",
+Apple,operating_cash_flow,2024,found,118254000000.0,18,Cash generated by operating activities,118254.0,1000000.0,"Cash generated by operating activities | 145,097 | 111,482 | 118,254",
+Apple,depreciation_amortization,2026,found,13423000000.0,18,Depreciation and amortization,13423.0,1000000.0,"Depreciation and amortization | 13,423 | 11,698 | 11,445",
+Apple,depreciation_amortization,2025,found,11698000000.0,18,Depreciation and amortization,11698.0,1000000.0,"Depreciation and amortization | 13,423 | 11,698 | 11,445",
+Apple,depreciation_amortization,2024,found,11445000000.0,18,Depreciation and amortization,11445.0,1000000.0,"Depreciation and amortization | 13,423 | 11,698 | 11,445",
+Apple,capex,2026,found,9041000000.0,18,"Payments for acquisition of property, plant and equipment",-9041.0,1000000.0,"Payments for acquisition of property, plant and equipment | (9,041) | (12,715) | (9,447)",
+Apple,capex,2025,found,12715000000.0,18,"Payments for acquisition of property, plant and equipment",-12715.0,1000000.0,"Payments for acquisition of property, plant and equipment | (9,041) | (12,715) | (9,447)",
+Apple,capex,2024,found,9447000000.0,18,"Payments for acquisition of property, plant and equipment",-9447.0,1000000.0,"Payments for acquisition of property, plant and equipment | (9,041) | (12,715) | (9,447)",
+Apple,investing_cash_flow,2026,found,-17280000000.0,18,Cash generated by/(used in) investing activities,-17280.0,1000000.0,"Cash generated by/(used in) investing activities | (17,280) | 15,195 | 2,935",
+Apple,investing_cash_flow,2025,found,15195000000.0,18,Cash generated by/(used in) investing activities,15195.0,1000000.0,"Cash generated by/(used in) investing activities | (17,280) | 15,195 | 2,935",
+Apple,investing_cash_flow,2024,found,2935000000.0,18,Cash generated by/(used in) investing activities,2935.0,1000000.0,"Cash generated by/(used in) investing activities | (17,280) | 15,195 | 2,935",
+Apple,financing_cash_flow,2026,found,-127446000000.0,18,Cash used in financing activities,-127446.0,1000000.0,"Cash used in financing activities | (127,446) | (120,686) | (121,983)",
+Apple,financing_cash_flow,2025,found,-120686000000.0,18,Cash used in financing activities,-120686.0,1000000.0,"Cash used in financing activities | (127,446) | (120,686) | (121,983)",
+Apple,financing_cash_flow,2024,found,-121983000000.0,18,Cash used in financing activities,-121983.0,1000000.0,"Cash used in financing activities | (127,446) | (120,686) | (121,983)",
+Apple,dividends_paid,2026,found,15721000000.0,18,Payments for dividends and dividend equivalents,-15721.0,1000000.0,"Payments for dividends and dividend equivalents | (15,721) | (15,421) | (15,234)",
+Apple,dividends_paid,2025,found,15421000000.0,18,Payments for dividends and dividend equivalents,-15421.0,1000000.0,"Payments for dividends and dividend equivalents | (15,721) | (15,421) | (15,234)",
+Apple,dividends_paid,2024,found,15234000000.0,18,Payments for dividends and dividend equivalents,-15234.0,1000000.0,"Payments for dividends and dividend equivalents | (15,721) | (15,421) | (15,234)",
+Apple,share_repurchases,2026,found,86390000000.0,18,Repurchases of common stock,-86390.0,1000000.0,"Repurchases of common stock | (86,390) | (90,711) | (94,949)",
+Apple,share_repurchases,2025,found,90711000000.0,18,Repurchases of common stock,-90711.0,1000000.0,"Repurchases of common stock | (86,390) | (90,711) | (94,949)",
+Apple,share_repurchases,2024,found,94949000000.0,18,Repurchases of common stock,-94949.0,1000000.0,"Repurchases of common stock | (86,390) | (90,711) | (94,949)",
+Coca-Cola,revenue,2025,found,47941000000.0,23,Net Operating Revenues,47941.0,1000000.0,"Net Operating Revenues | $ | 47,941 | $ | 47,061 | $ | 45,754",
+Coca-Cola,revenue,2024,found,47061000000.0,23,Net Operating Revenues,47061.0,1000000.0,"Net Operating Revenues | $ | 47,941 | $ | 47,061 | $ | 45,754",
+Coca-Cola,revenue,2023,found,45754000000.0,23,Net Operating Revenues,45754.0,1000000.0,"Net Operating Revenues | $ | 47,941 | $ | 47,061 | $ | 45,754",
+Coca-Cola,operating_income,2025,found,13762000000.0,23,Operating Income,13762.0,1000000.0,"Operating Income | 13,762 | 9,992 | 11,311",
+Coca-Cola,operating_income,2024,found,9992000000.0,23,Operating Income,9992.0,1000000.0,"Operating Income | 13,762 | 9,992 | 11,311",
+Coca-Cola,operating_income,2023,found,11311000000.0,23,Operating Income,11311.0,1000000.0,"Operating Income | 13,762 | 9,992 | 11,311",
+Coca-Cola,net_income,2025,found,13107000000.0,23,Net Income Attributable to Shareowners of The Coca-Cola Company,13107.0,1000000.0,"Net Income Attributable to Shareowners of The Coca-Cola Company | $ | 13,107 | $ | 10,631 | $ | 10,714",
+Coca-Cola,net_income,2024,found,10631000000.0,23,Net Income Attributable to Shareowners of The Coca-Cola Company,10631.0,1000000.0,"Net Income Attributable to Shareowners of The Coca-Cola Company | $ | 13,107 | $ | 10,631 | $ | 10,714",
+Coca-Cola,net_income,2023,found,10714000000.0,23,Net Income Attributable to Shareowners of The Coca-Cola Company,10714.0,1000000.0,"Net Income Attributable to Shareowners of The Coca-Cola Company | $ | 13,107 | $ | 10,631 | $ | 10,714",
+Coca-Cola,eps_diluted,2025,found,3.04,23,Diluted Net Income Per Share1,3.04,1.0,Diluted Net Income Per Share1 | $ | 3.04 | $ | 2.46 | $ | 2.47,
+Coca-Cola,eps_diluted,2024,found,2.46,23,Diluted Net Income Per Share1,2.46,1.0,Diluted Net Income Per Share1 | $ | 3.04 | $ | 2.46 | $ | 2.47,
+Coca-Cola,eps_diluted,2023,found,2.47,23,Diluted Net Income Per Share1,2.47,1.0,Diluted Net Income Per Share1 | $ | 3.04 | $ | 2.46 | $ | 2.47,
+Coca-Cola,cost_of_revenue,2025,found,18397000000.0,23,Cost of goods sold,18397.0,1000000.0,"Cost of goods sold | 18,397 | 18,324 | 18,520",
+Coca-Cola,cost_of_revenue,2024,found,18324000000.0,23,Cost of goods sold,18324.0,1000000.0,"Cost of goods sold | 18,397 | 18,324 | 18,520",
+Coca-Cola,cost_of_revenue,2023,found,18520000000.0,23,Cost of goods sold,18520.0,1000000.0,"Cost of goods sold | 18,397 | 18,324 | 18,520",
+Coca-Cola,gross_profit,2025,found,29544000000.0,23,Gross Profit,29544.0,1000000.0,"Gross Profit | 29,544 | 28,737 | 27,234",
+Coca-Cola,gross_profit,2024,found,28737000000.0,23,Gross Profit,28737.0,1000000.0,"Gross Profit | 29,544 | 28,737 | 27,234",
+Coca-Cola,gross_profit,2023,found,27234000000.0,23,Gross Profit,27234.0,1000000.0,"Gross Profit | 29,544 | 28,737 | 27,234",
+Coca-Cola,research_and_development,2025,abstain,,23,,,,,label not found
+Coca-Cola,research_and_development,2024,abstain,,23,,,,,label not found
+Coca-Cola,research_and_development,2023,abstain,,23,,,,,label not found
+Coca-Cola,sga,2025,found,14521000000.0,23,"Selling, general and administrative expenses",14521.0,1000000.0,"Selling, general and administrative expenses | 14,521 | 14,582 | 13,972",
+Coca-Cola,sga,2024,found,14582000000.0,23,"Selling, general and administrative expenses",14582.0,1000000.0,"Selling, general and administrative expenses | 14,521 | 14,582 | 13,972",
+Coca-Cola,sga,2023,found,13972000000.0,23,"Selling, general and administrative expenses",13972.0,1000000.0,"Selling, general and administrative expenses | 14,521 | 14,582 | 13,972",
+Coca-Cola,pretax_income,2025,found,15998000000.0,23,Income Before Income Taxes,15998.0,1000000.0,"Income Before Income Taxes | 15,998 | 13,086 | 12,952",
+Coca-Cola,pretax_income,2024,found,13086000000.0,23,Income Before Income Taxes,13086.0,1000000.0,"Income Before Income Taxes | 15,998 | 13,086 | 12,952",
+Coca-Cola,pretax_income,2023,found,12952000000.0,23,Income Before Income Taxes,12952.0,1000000.0,"Income Before Income Taxes | 15,998 | 13,086 | 12,952",
+Coca-Cola,income_tax,2025,found,2861000000.0,23,Income taxes,2861.0,1000000.0,"Income taxes | 2,861 | 2,437 | 2,249",
+Coca-Cola,income_tax,2024,found,2437000000.0,23,Income taxes,2437.0,1000000.0,"Income taxes | 2,861 | 2,437 | 2,249",
+Coca-Cola,income_tax,2023,found,2249000000.0,23,Income taxes,2249.0,1000000.0,"Income taxes | 2,861 | 2,437 | 2,249",
+Coca-Cola,eps_basic,2025,found,3.05,23,Basic Net Income Per Share1,3.05,1.0,Basic Net Income Per Share1 | $ | 3.05 | $ | 2.47 | $ | 2.48,
+Coca-Cola,eps_basic,2024,found,2.47,23,Basic Net Income Per Share1,2.47,1.0,Basic Net Income Per Share1 | $ | 3.05 | $ | 2.47 | $ | 2.48,
+Coca-Cola,eps_basic,2023,found,2.48,23,Basic Net Income Per Share1,2.48,1.0,Basic Net Income Per Share1 | $ | 3.05 | $ | 2.47 | $ | 2.48,
+Coca-Cola,diluted_shares,2025,found,4313000000.0,23,Average Shares Outstanding — Diluted,4313.0,1000000.0,"Average Shares Outstanding — Diluted | 4,313 | 4,320 | 4,339",
+Coca-Cola,diluted_shares,2024,found,4320000000.0,23,Average Shares Outstanding — Diluted,4320.0,1000000.0,"Average Shares Outstanding — Diluted | 4,313 | 4,320 | 4,339",
+Coca-Cola,diluted_shares,2023,found,4339000000.0,23,Average Shares Outstanding — Diluted,4339.0,1000000.0,"Average Shares Outstanding — Diluted | 4,313 | 4,320 | 4,339",
+Coca-Cola,total_assets,2025,found,104816000000.0,25,Total Assets,104816.0,1000000.0,"Total Assets | $ | 104,816 | $ | 100,549",
+Coca-Cola,total_assets,2024,found,100549000000.0,25,Total Assets,100549.0,1000000.0,"Total Assets | $ | 104,816 | $ | 100,549",
+Coca-Cola,total_liabilities,2025,abstain,,25,,,,,label not found
+Coca-Cola,total_liabilities,2024,abstain,,25,,,,,label not found
+Coca-Cola,equity,2025,found,32169000000.0,25,Equity Attributable to Shareowners of The Coca-Cola Company,32169.0,1000000.0,"Equity Attributable to Shareowners of The Coca-Cola Company | 32,169 | 24,856",
+Coca-Cola,equity,2024,found,24856000000.0,25,Equity Attributable to Shareowners of The Coca-Cola Company,24856.0,1000000.0,"Equity Attributable to Shareowners of The Coca-Cola Company | 32,169 | 24,856",
+Coca-Cola,cash,2025,found,10270000000.0,25,Cash and cash equivalents,10270.0,1000000.0,"Cash and cash equivalents | $ | 10,270 | $ | 10,828",
+Coca-Cola,cash,2024,found,10828000000.0,25,Cash and cash equivalents,10828.0,1000000.0,"Cash and cash equivalents | $ | 10,270 | $ | 10,828",
+Coca-Cola,current_assets,2025,found,31044000000.0,25,Total Current Assets,31044.0,1000000.0,"Total Current Assets | 31,044 | 25,997",
+Coca-Cola,current_assets,2024,found,25997000000.0,25,Total Current Assets,25997.0,1000000.0,"Total Current Assets | 31,044 | 25,997",
+Coca-Cola,current_liabilities,2025,found,21281000000.0,25,Total Current Liabilities,21281.0,1000000.0,"Total Current Liabilities | 21,281 | 25,249",
+Coca-Cola,current_liabilities,2024,found,25249000000.0,25,Total Current Liabilities,25249.0,1000000.0,"Total Current Liabilities | 21,281 | 25,249",
+Coca-Cola,retained_earnings,2025,found,80382000000.0,25,Reinvested earnings,80382.0,1000000.0,"Reinvested earnings | 80,382 | 76,054",
+Coca-Cola,retained_earnings,2024,found,76054000000.0,25,Reinvested earnings,76054.0,1000000.0,"Reinvested earnings | 80,382 | 76,054",
+Coca-Cola,liabilities_and_equity,2025,found,104816000000.0,25,Total Liabilities and Equity,104816.0,1000000.0,"Total Liabilities and Equity | $ | 104,816 | $ | 100,549",
+Coca-Cola,liabilities_and_equity,2024,found,100549000000.0,25,Total Liabilities and Equity,100549.0,1000000.0,"Total Liabilities and Equity | $ | 104,816 | $ | 100,549",
+Coca-Cola,operating_cash_flow,2025,found,7408000000.0,26,Net Cash Provided by Operating Activities,7408.0,1000000.0,"Net Cash Provided by Operating Activities | 7,408 | 6,805 | 11,599",
+Coca-Cola,operating_cash_flow,2024,found,6805000000.0,26,Net Cash Provided by Operating Activities,6805.0,1000000.0,"Net Cash Provided by Operating Activities | 7,408 | 6,805 | 11,599",
+Coca-Cola,operating_cash_flow,2023,found,11599000000.0,26,Net Cash Provided by Operating Activities,11599.0,1000000.0,"Net Cash Provided by Operating Activities | 7,408 | 6,805 | 11,599",
+Coca-Cola,depreciation_amortization,2025,found,1050000000.0,26,Depreciation and amortization,1050.0,1000000.0,"Depreciation and amortization | 1,050 | 1,075 | 1,128",
+Coca-Cola,depreciation_amortization,2024,found,1075000000.0,26,Depreciation and amortization,1075.0,1000000.0,"Depreciation and amortization | 1,050 | 1,075 | 1,128",
+Coca-Cola,depreciation_amortization,2023,found,1128000000.0,26,Depreciation and amortization,1128.0,1000000.0,"Depreciation and amortization | 1,050 | 1,075 | 1,128",
+Coca-Cola,capex,2025,found,2112000000.0,26,"Purchases of property, plant and equipment",-2112.0,1000000.0,"Purchases of property, plant and equipment | (2,112) | (2,064) | (1,852)",
+Coca-Cola,capex,2024,found,2064000000.0,26,"Purchases of property, plant and equipment",-2064.0,1000000.0,"Purchases of property, plant and equipment | (2,112) | (2,064) | (1,852)",
+Coca-Cola,capex,2023,found,1852000000.0,26,"Purchases of property, plant and equipment",-1852.0,1000000.0,"Purchases of property, plant and equipment | (2,112) | (2,064) | (1,852)",
+Coca-Cola,investing_cash_flow,2025,found,-67000000.0,26,Net Cash Provided by (Used in) Investing Activities,-67.0,1000000.0,"Net Cash Provided by (Used in) Investing Activities | (67) | 2,524 | (3,349)",
+Coca-Cola,investing_cash_flow,2024,found,2524000000.0,26,Net Cash Provided by (Used in) Investing Activities,2524.0,1000000.0,"Net Cash Provided by (Used in) Investing Activities | (67) | 2,524 | (3,349)",
+Coca-Cola,investing_cash_flow,2023,found,-3349000000.0,26,Net Cash Provided by (Used in) Investing Activities,-3349.0,1000000.0,"Net Cash Provided by (Used in) Investing Activities | (67) | 2,524 | (3,349)",
+Coca-Cola,financing_cash_flow,2025,found,-8140000000.0,26,Net Cash Provided by (Used in) Financing Activities,-8140.0,1000000.0,"Net Cash Provided by (Used in) Financing Activities | (8,140) | (6,910) | (8,310)",
+Coca-Cola,financing_cash_flow,2024,found,-6910000000.0,26,Net Cash Provided by (Used in) Financing Activities,-6910.0,1000000.0,"Net Cash Provided by (Used in) Financing Activities | (8,140) | (6,910) | (8,310)",
+Coca-Cola,financing_cash_flow,2023,found,-8310000000.0,26,Net Cash Provided by (Used in) Financing Activities,-8310.0,1000000.0,"Net Cash Provided by (Used in) Financing Activities | (8,140) | (6,910) | (8,310)",
+Coca-Cola,dividends_paid,2025,found,8779000000.0,26,Dividends,-8779.0,1000000.0,"Dividends | (8,779) | (8,359) | (7,952)",
+Coca-Cola,dividends_paid,2024,found,8359000000.0,26,Dividends,-8359.0,1000000.0,"Dividends | (8,779) | (8,359) | (7,952)",
+Coca-Cola,dividends_paid,2023,found,7952000000.0,26,Dividends,-7952.0,1000000.0,"Dividends | (8,779) | (8,359) | (7,952)",
+Coca-Cola,share_repurchases,2025,found,746000000.0,26,Purchases of stock for treasury,-746.0,1000000.0,"Purchases of stock for treasury | (746) | (1,795) | (2,289)",
+Coca-Cola,share_repurchases,2024,found,1795000000.0,26,Purchases of stock for treasury,-1795.0,1000000.0,"Purchases of stock for treasury | (746) | (1,795) | (2,289)",
+Coca-Cola,share_repurchases,2023,found,2289000000.0,26,Purchases of stock for treasury,-2289.0,1000000.0,"Purchases of stock for treasury | (746) | (1,795) | (2,289)",
+JPMorgan Chase,revenue,2025,found,182447000000.0,327,Total net revenue,182447.0,1000000.0,"Total net revenue | 182,447 | 177,556 | 158,104",
+JPMorgan Chase,revenue,2024,found,177556000000.0,327,Total net revenue,177556.0,1000000.0,"Total net revenue | 182,447 | 177,556 | 158,104",
+JPMorgan Chase,revenue,2023,found,158104000000.0,327,Total net revenue,158104.0,1000000.0,"Total net revenue | 182,447 | 177,556 | 158,104",
+JPMorgan Chase,operating_income,2025,abstain,,327,,,,,label not found
+JPMorgan Chase,operating_income,2024,abstain,,327,,,,,label not found
+JPMorgan Chase,operating_income,2023,abstain,,327,,,,,label not found
+JPMorgan Chase,net_income,2025,found,57048000000.0,327,Net income,57048.0,1000000.0,"Net income | $ | 57,048 | $ | 58,471 | $ | 49,552",
+JPMorgan Chase,net_income,2024,found,58471000000.0,327,Net income,58471.0,1000000.0,"Net income | $ | 57,048 | $ | 58,471 | $ | 49,552",
+JPMorgan Chase,net_income,2023,found,49552000000.0,327,Net income,49552.0,1000000.0,"Net income | $ | 57,048 | $ | 58,471 | $ | 49,552",
+JPMorgan Chase,eps_diluted,2025,found,20.02,327,Diluted earnings per share,20.02,1.0,Diluted earnings per share | 20.02 | 19.75 | 16.23,
+JPMorgan Chase,eps_diluted,2024,found,19.75,327,Diluted earnings per share,19.75,1.0,Diluted earnings per share | 20.02 | 19.75 | 16.23,
+JPMorgan Chase,eps_diluted,2023,found,16.23,327,Diluted earnings per share,16.23,1.0,Diluted earnings per share | 20.02 | 19.75 | 16.23,
+JPMorgan Chase,cost_of_revenue,2025,abstain,,327,,,,,label not found
+JPMorgan Chase,cost_of_revenue,2024,abstain,,327,,,,,label not found
+JPMorgan Chase,cost_of_revenue,2023,abstain,,327,,,,,label not found
+JPMorgan Chase,gross_profit,2025,abstain,,327,,,,,label not found
+JPMorgan Chase,gross_profit,2024,abstain,,327,,,,,label not found
+JPMorgan Chase,gross_profit,2023,abstain,,327,,,,,label not found
+JPMorgan Chase,research_and_development,2025,abstain,,327,,,,,label not found
+JPMorgan Chase,research_and_development,2024,abstain,,327,,,,,label not found
+JPMorgan Chase,research_and_development,2023,abstain,,327,,,,,label not found
+JPMorgan Chase,sga,2025,abstain,,327,,,,,label not found
+JPMorgan Chase,sga,2024,abstain,,327,,,,,label not found
+JPMorgan Chase,sga,2023,abstain,,327,,,,,label not found
+JPMorgan Chase,pretax_income,2025,found,72595000000.0,327,Income before income tax expense,72595.0,1000000.0,"Income before income tax expense | 72,595 | 75,081 | 61,612",
+JPMorgan Chase,pretax_income,2024,found,75081000000.0,327,Income before income tax expense,75081.0,1000000.0,"Income before income tax expense | 72,595 | 75,081 | 61,612",
+JPMorgan Chase,pretax_income,2023,found,61612000000.0,327,Income before income tax expense,61612.0,1000000.0,"Income before income tax expense | 72,595 | 75,081 | 61,612",
+JPMorgan Chase,income_tax,2025,found,15547000000.0,327,Income tax expense,15547.0,1000000.0,"Income tax expense | 15,547 | 16,610 | 12,060",
+JPMorgan Chase,income_tax,2024,found,16610000000.0,327,Income tax expense,16610.0,1000000.0,"Income tax expense | 15,547 | 16,610 | 12,060",
+JPMorgan Chase,income_tax,2023,found,12060000000.0,327,Income tax expense,12060.0,1000000.0,"Income tax expense | 15,547 | 16,610 | 12,060",
+JPMorgan Chase,eps_basic,2025,found,20.05,327,Basic earnings per share,20.05,1.0,Basic earnings per share | $ | 20.05 | $ | 19.79 | $ | 16.25,
+JPMorgan Chase,eps_basic,2024,found,19.79,327,Basic earnings per share,19.79,1.0,Basic earnings per share | $ | 20.05 | $ | 19.79 | $ | 16.25,
+JPMorgan Chase,eps_basic,2023,found,16.25,327,Basic earnings per share,16.25,1.0,Basic earnings per share | $ | 20.05 | $ | 19.79 | $ | 16.25,
+JPMorgan Chase,diluted_shares,2025,found,2781500000.0,327,Weighted-average diluted shares,2781.5,1000000.0,"Weighted-average diluted shares | 2,781.5 | 2,879.0 | 2,943.1",
+JPMorgan Chase,diluted_shares,2024,found,2879000000.0,327,Weighted-average diluted shares,2879.0,1000000.0,"Weighted-average diluted shares | 2,781.5 | 2,879.0 | 2,943.1",
+JPMorgan Chase,diluted_shares,2023,found,2943100000.0,327,Weighted-average diluted shares,2943.1,1000000.0,"Weighted-average diluted shares | 2,781.5 | 2,879.0 | 2,943.1",
+JPMorgan Chase,total_assets,2025,found,4424900000000.0,331,Total assets(a),4424900.0,1000000.0,"Total assets(a) | $ | 4,424,900 | $ | 4,002,814",
+JPMorgan Chase,total_assets,2024,found,4002814000000.0,331,Total assets(a),4002814.0,1000000.0,"Total assets(a) | $ | 4,424,900 | $ | 4,002,814",
+JPMorgan Chase,total_liabilities,2025,found,4062462000000.0,331,Total liabilities(a),4062462.0,1000000.0,"Total liabilities(a) | 4,062,462 | 3,658,056",
+JPMorgan Chase,total_liabilities,2024,found,3658056000000.0,331,Total liabilities(a),3658056.0,1000000.0,"Total liabilities(a) | 4,062,462 | 3,658,056",
+JPMorgan Chase,equity,2025,found,362438000000.0,331,Total stockholders’ equity,362438.0,1000000.0,"Total stockholders’ equity | 362,438 | 344,758",
+JPMorgan Chase,equity,2024,found,344758000000.0,331,Total stockholders’ equity,344758.0,1000000.0,"Total stockholders’ equity | 362,438 | 344,758",
+JPMorgan Chase,cash,2025,abstain,,331,,,,,label not found
+JPMorgan Chase,cash,2024,abstain,,331,,,,,label not found
+JPMorgan Chase,current_assets,2025,abstain,,331,,,,,label not found
+JPMorgan Chase,current_assets,2024,abstain,,331,,,,,label not found
+JPMorgan Chase,current_liabilities,2025,abstain,,331,,,,,label not found
+JPMorgan Chase,current_liabilities,2024,abstain,,331,,,,,label not found
+JPMorgan Chase,retained_earnings,2025,found,416055000000.0,331,Retained earnings,416055.0,1000000.0,"Retained earnings | 416,055 | 376,166",
+JPMorgan Chase,retained_earnings,2024,found,376166000000.0,331,Retained earnings,376166.0,1000000.0,"Retained earnings | 416,055 | 376,166",
+JPMorgan Chase,liabilities_and_equity,2025,found,4424900000000.0,331,Total liabilities and stockholders’ equity,4424900.0,1000000.0,"Total liabilities and stockholders’ equity | $ | 4,424,900 | $ | 4,002,814",
+JPMorgan Chase,liabilities_and_equity,2024,found,4002814000000.0,331,Total liabilities and stockholders’ equity,4002814.0,1000000.0,"Total liabilities and stockholders’ equity | $ | 4,424,900 | $ | 4,002,814",
+JPMorgan Chase,operating_cash_flow,2025,found,-147782000000.0,336,Net cash (used in)/provided by operating activities,-147782.0,1000000.0,"Net cash (used in)/provided by operating activities | (147,782) | (42,012) | 12,974",
+JPMorgan Chase,operating_cash_flow,2024,found,-42012000000.0,336,Net cash (used in)/provided by operating activities,-42012.0,1000000.0,"Net cash (used in)/provided by operating activities | (147,782) | (42,012) | 12,974",
+JPMorgan Chase,operating_cash_flow,2023,found,12974000000.0,336,Net cash (used in)/provided by operating activities,12974.0,1000000.0,"Net cash (used in)/provided by operating activities | (147,782) | (42,012) | 12,974",
+JPMorgan Chase,depreciation_amortization,2025,found,8821000000.0,336,Depreciation and amortization,8821.0,1000000.0,"Depreciation and amortization | 8,821 | 7,938 | 7,512",
+JPMorgan Chase,depreciation_amortization,2024,found,7938000000.0,336,Depreciation and amortization,7938.0,1000000.0,"Depreciation and amortization | 8,821 | 7,938 | 7,512",
+JPMorgan Chase,depreciation_amortization,2023,found,7512000000.0,336,Depreciation and amortization,7512.0,1000000.0,"Depreciation and amortization | 8,821 | 7,938 | 7,512",
+JPMorgan Chase,capex,2025,abstain,,336,,,,,label not found
+JPMorgan Chase,capex,2024,abstain,,336,,,,,label not found
+JPMorgan Chase,capex,2023,abstain,,336,,,,,label not found
+JPMorgan Chase,investing_cash_flow,2025,found,-265565000000.0,336,Net cash (used in)/provided by investing activities,-265565.0,1000000.0,"Net cash (used in)/provided by investing activities | (265,565) | (163,403) | 67,643",
+JPMorgan Chase,investing_cash_flow,2024,found,-163403000000.0,336,Net cash (used in)/provided by investing activities,-163403.0,1000000.0,"Net cash (used in)/provided by investing activities | (265,565) | (163,403) | 67,643",
+JPMorgan Chase,investing_cash_flow,2023,found,67643000000.0,336,Net cash (used in)/provided by investing activities,67643.0,1000000.0,"Net cash (used in)/provided by investing activities | (265,565) | (163,403) | 67,643",
+JPMorgan Chase,financing_cash_flow,2025,found,269533000000.0,336,Net cash provided by/(used in) financing activities,269533.0,1000000.0,"Net cash provided by/(used in) financing activities | 269,533 | 63,447 | (25,571)",
+JPMorgan Chase,financing_cash_flow,2024,found,63447000000.0,336,Net cash provided by/(used in) financing activities,63447.0,1000000.0,"Net cash provided by/(used in) financing activities | 269,533 | 63,447 | (25,571)",
+JPMorgan Chase,financing_cash_flow,2023,found,-25571000000.0,336,Net cash provided by/(used in) financing activities,-25571.0,1000000.0,"Net cash provided by/(used in) financing activities | 269,533 | 63,447 | (25,571)",
+JPMorgan Chase,dividends_paid,2025,found,16625000000.0,336,Dividends paid,-16625.0,1000000.0,"Dividends paid | (16,625) | (14,783) | (13,463)",
+JPMorgan Chase,dividends_paid,2024,found,14783000000.0,336,Dividends paid,-14783.0,1000000.0,"Dividends paid | (16,625) | (14,783) | (13,463)",
+JPMorgan Chase,dividends_paid,2023,found,13463000000.0,336,Dividends paid,-13463.0,1000000.0,"Dividends paid | (16,625) | (14,783) | (13,463)",
+JPMorgan Chase,share_repurchases,2025,found,31591000000.0,336,Treasury stock repurchased,-31591.0,1000000.0,"Treasury stock repurchased | (31,591) | (18,830) | (9,824)",
+JPMorgan Chase,share_repurchases,2024,found,18830000000.0,336,Treasury stock repurchased,-18830.0,1000000.0,"Treasury stock repurchased | (31,591) | (18,830) | (9,824)",
+JPMorgan Chase,share_repurchases,2023,found,9824000000.0,336,Treasury stock repurchased,-9824.0,1000000.0,"Treasury stock repurchased | (31,591) | (18,830) | (9,824)",
+Microsoft,revenue,2026,found,331839000000.0,24,Total revenue,331839.0,1000000.0,"Total revenue | 331,839 | 281,724 | 245,122",
+Microsoft,revenue,2025,found,281724000000.0,24,Total revenue,281724.0,1000000.0,"Total revenue | 331,839 | 281,724 | 245,122",
+Microsoft,revenue,2024,found,245122000000.0,24,Total revenue,245122.0,1000000.0,"Total revenue | 331,839 | 281,724 | 245,122",
+Microsoft,operating_income,2026,found,155237000000.0,24,Operating income,155237.0,1000000.0,"Operating income | 155,237 | 128,528 | 109,433",
+Microsoft,operating_income,2025,found,128528000000.0,24,Operating income,128528.0,1000000.0,"Operating income | 155,237 | 128,528 | 109,433",
+Microsoft,operating_income,2024,found,109433000000.0,24,Operating income,109433.0,1000000.0,"Operating income | 155,237 | 128,528 | 109,433",
+Microsoft,net_income,2026,found,133749000000.0,24,Net income,133749.0,1000000.0,"Net income | $ | 133,749 | $ | 101,832 | $ | 88,136",
+Microsoft,net_income,2025,found,101832000000.0,24,Net income,101832.0,1000000.0,"Net income | $ | 133,749 | $ | 101,832 | $ | 88,136",
+Microsoft,net_income,2024,found,88136000000.0,24,Net income,88136.0,1000000.0,"Net income | $ | 133,749 | $ | 101,832 | $ | 88,136",
+Microsoft,eps_diluted,2026,found,17.95,24,Diluted,17.95,1.0,Diluted | $ | 17.95 | $ | 13.64 | $ | 11.80,
+Microsoft,eps_diluted,2025,found,13.64,24,Diluted,13.64,1.0,Diluted | $ | 17.95 | $ | 13.64 | $ | 11.80,
+Microsoft,eps_diluted,2024,found,11.8,24,Diluted,11.8,1.0,Diluted | $ | 17.95 | $ | 13.64 | $ | 11.80,
+Microsoft,cost_of_revenue,2026,found,106374000000.0,24,Total cost of revenue,106374.0,1000000.0,"Total cost of revenue | 106,374 | 87,831 | 74,114",
+Microsoft,cost_of_revenue,2025,found,87831000000.0,24,Total cost of revenue,87831.0,1000000.0,"Total cost of revenue | 106,374 | 87,831 | 74,114",
+Microsoft,cost_of_revenue,2024,found,74114000000.0,24,Total cost of revenue,74114.0,1000000.0,"Total cost of revenue | 106,374 | 87,831 | 74,114",
+Microsoft,gross_profit,2026,found,225465000000.0,24,Gross margin,225465.0,1000000.0,"Gross margin | 225,465 | 193,893 | 171,008",
+Microsoft,gross_profit,2025,found,193893000000.0,24,Gross margin,193893.0,1000000.0,"Gross margin | 225,465 | 193,893 | 171,008",
+Microsoft,gross_profit,2024,found,171008000000.0,24,Gross margin,171008.0,1000000.0,"Gross margin | 225,465 | 193,893 | 171,008",
+Microsoft,research_and_development,2026,found,35562000000.0,24,Research and development,35562.0,1000000.0,"Research and development | 35,562 | 32,488 | 29,510",
+Microsoft,research_and_development,2025,found,32488000000.0,24,Research and development,32488.0,1000000.0,"Research and development | 35,562 | 32,488 | 29,510",
+Microsoft,research_and_development,2024,found,29510000000.0,24,Research and development,29510.0,1000000.0,"Research and development | 35,562 | 32,488 | 29,510",
+Microsoft,sga,2026,abstain,,24,,,,,label not found
+Microsoft,sga,2025,abstain,,24,,,,,label not found
+Microsoft,sga,2024,abstain,,24,,,,,label not found
+Microsoft,pretax_income,2026,found,165934000000.0,24,Income before income taxes,165934.0,1000000.0,"Income before income taxes | 165,934 | 123,627 | 107,787",
+Microsoft,pretax_income,2025,found,123627000000.0,24,Income before income taxes,123627.0,1000000.0,"Income before income taxes | 165,934 | 123,627 | 107,787",
+Microsoft,pretax_income,2024,found,107787000000.0,24,Income before income taxes,107787.0,1000000.0,"Income before income taxes | 165,934 | 123,627 | 107,787",
+Microsoft,income_tax,2026,found,32185000000.0,24,Provision for income taxes,32185.0,1000000.0,"Provision for income taxes | 32,185 | 21,795 | 19,651",
+Microsoft,income_tax,2025,found,21795000000.0,24,Provision for income taxes,21795.0,1000000.0,"Provision for income taxes | 32,185 | 21,795 | 19,651",
+Microsoft,income_tax,2024,found,19651000000.0,24,Provision for income taxes,19651.0,1000000.0,"Provision for income taxes | 32,185 | 21,795 | 19,651",
+Microsoft,eps_basic,2026,found,18.0,24,Basic,18.0,1.0,Basic | $ | 18.00 | $ | 13.70 | $ | 11.86,
+Microsoft,eps_basic,2025,found,13.7,24,Basic,13.7,1.0,Basic | $ | 18.00 | $ | 13.70 | $ | 11.86,
+Microsoft,eps_basic,2024,found,11.86,24,Basic,11.86,1.0,Basic | $ | 18.00 | $ | 13.70 | $ | 11.86,
+Microsoft,diluted_shares,2026,found,7453000000.0,24,Diluted,7453.0,1000000.0,"Diluted | 7,453 | 7,465 | 7,469",
+Microsoft,diluted_shares,2025,found,7465000000.0,24,Diluted,7465.0,1000000.0,"Diluted | 7,453 | 7,465 | 7,469",
+Microsoft,diluted_shares,2024,found,7469000000.0,24,Diluted,7469.0,1000000.0,"Diluted | 7,453 | 7,465 | 7,469",
+Microsoft,total_assets,2026,found,758376000000.0,26,Total assets,758376.0,1000000.0,"Total assets | $ | 758,376 | $ | 619,003",
+Microsoft,total_assets,2025,found,619003000000.0,26,Total assets,619003.0,1000000.0,"Total assets | $ | 758,376 | $ | 619,003",
+Microsoft,total_liabilities,2026,found,315989000000.0,26,Total liabilities,315989.0,1000000.0,"Total liabilities | 315,989 | 275,524",
+Microsoft,total_liabilities,2025,found,275524000000.0,26,Total liabilities,275524.0,1000000.0,"Total liabilities | 315,989 | 275,524",
+Microsoft,equity,2026,found,442387000000.0,26,Total stockholders’ equity,442387.0,1000000.0,"Total stockholders’ equity | 442,387 | 343,479",
+Microsoft,equity,2025,found,343479000000.0,26,Total stockholders’ equity,343479.0,1000000.0,"Total stockholders’ equity | 442,387 | 343,479",
+Microsoft,cash,2026,found,20935000000.0,26,Cash and cash equivalents,20935.0,1000000.0,"Cash and cash equivalents | $ | 20,935 | $ | 30,242",
+Microsoft,cash,2025,found,30242000000.0,26,Cash and cash equivalents,30242.0,1000000.0,"Cash and cash equivalents | $ | 20,935 | $ | 30,242",
+Microsoft,current_assets,2026,found,207710000000.0,26,Total current assets,207710.0,1000000.0,"Total current assets | 207,710 | 191,131",
+Microsoft,current_assets,2025,found,191131000000.0,26,Total current assets,191131.0,1000000.0,"Total current assets | 207,710 | 191,131",
+Microsoft,current_liabilities,2026,found,168825000000.0,26,Total current liabilities,168825.0,1000000.0,"Total current liabilities | 168,825 | 141,218",
+Microsoft,current_liabilities,2025,found,141218000000.0,26,Total current liabilities,141218.0,1000000.0,"Total current liabilities | 168,825 | 141,218",
+Microsoft,retained_earnings,2026,found,328265000000.0,26,Retained earnings,328265.0,1000000.0,"Retained earnings | 328,265 | 237,731",
+Microsoft,retained_earnings,2025,found,237731000000.0,26,Retained earnings,237731.0,1000000.0,"Retained earnings | 328,265 | 237,731",
+Microsoft,liabilities_and_equity,2026,found,758376000000.0,26,Total liabilities and stockholders’ equity,758376.0,1000000.0,"Total liabilities and stockholders’ equity | $ | 758,376 | $ | 619,003",
+Microsoft,liabilities_and_equity,2025,found,619003000000.0,26,Total liabilities and stockholders’ equity,619003.0,1000000.0,"Total liabilities and stockholders’ equity | $ | 758,376 | $ | 619,003",
+Microsoft,operating_cash_flow,2026,abstain,,27,,,,,label not found
+Microsoft,operating_cash_flow,2025,abstain,,27,,,,,label not found
+Microsoft,operating_cash_flow,2024,abstain,,27,,,,,label not found
+Microsoft,depreciation_amortization,2026,found,38534000000.0,27,"Depreciation, amortization, and other",38534.0,1000000.0,"Depreciation, amortization, and other | 38,534 | 29,433 | 20,958",
+Microsoft,depreciation_amortization,2025,found,29433000000.0,27,"Depreciation, amortization, and other",29433.0,1000000.0,"Depreciation, amortization, and other | 38,534 | 29,433 | 20,958",
+Microsoft,depreciation_amortization,2024,found,20958000000.0,27,"Depreciation, amortization, and other",20958.0,1000000.0,"Depreciation, amortization, and other | 38,534 | 29,433 | 20,958",
+Microsoft,capex,2026,found,115948000000.0,27,Additions to property and equipment,-115948.0,1000000.0,"Additions to property and equipment | (115,948 | ) | (64,551 | ) | (44,477 | )",
+Microsoft,capex,2025,found,64551000000.0,27,Additions to property and equipment,-64551.0,1000000.0,"Additions to property and equipment | (115,948 | ) | (64,551 | ) | (44,477 | )",
+Microsoft,capex,2024,found,44477000000.0,27,Additions to property and equipment,-44477.0,1000000.0,"Additions to property and equipment | (115,948 | ) | (64,551 | ) | (44,477 | )",
+Microsoft,investing_cash_flow,2026,abstain,,27,,,,,label not found
+Microsoft,investing_cash_flow,2025,abstain,,27,,,,,label not found
+Microsoft,investing_cash_flow,2024,abstain,,27,,,,,label not found
+Microsoft,financing_cash_flow,2026,abstain,,27,,,,,label not found
+Microsoft,financing_cash_flow,2025,abstain,,27,,,,,label not found
+Microsoft,financing_cash_flow,2024,abstain,,27,,,,,label not found
+Microsoft,dividends_paid,2026,abstain,,27,,,,,label not found
+Microsoft,dividends_paid,2025,abstain,,27,,,,,label not found
+Microsoft,dividends_paid,2024,abstain,,27,,,,,label not found
+Microsoft,share_repurchases,2026,found,22271000000.0,27,Common stock repurchased,-22271.0,1000000.0,"Common stock repurchased | (22,271 | ) | (18,420 | ) | (17,254 | )",
+Microsoft,share_repurchases,2025,found,18420000000.0,27,Common stock repurchased,-18420.0,1000000.0,"Common stock repurchased | (22,271 | ) | (18,420 | ) | (17,254 | )",
+Microsoft,share_repurchases,2024,found,17254000000.0,27,Common stock repurchased,-17254.0,1000000.0,"Common stock repurchased | (22,271 | ) | (18,420 | ) | (17,254 | )",
+Goldman Sachs,revenue,2025,found,58283000000.0,228,Total net revenues,58283.0,1000000.0,"Total net revenues | 58,283 | 53,512 | 46,254",
+Goldman Sachs,revenue,2024,found,53512000000.0,228,Total net revenues,53512.0,1000000.0,"Total net revenues | 58,283 | 53,512 | 46,254",
+Goldman Sachs,revenue,2023,found,46254000000.0,228,Total net revenues,46254.0,1000000.0,"Total net revenues | 58,283 | 53,512 | 46,254",
+Goldman Sachs,operating_income,2025,abstain,,228,,,,,label not found
+Goldman Sachs,operating_income,2024,abstain,,228,,,,,label not found
+Goldman Sachs,operating_income,2023,abstain,,228,,,,,label not found
+Goldman Sachs,net_income,2025,found,17176000000.0,228,Net earnings,17176.0,1000000.0,"Net earnings | 17,176 | 14,276 | 8,516",
+Goldman Sachs,net_income,2024,found,14276000000.0,228,Net earnings,14276.0,1000000.0,"Net earnings | 17,176 | 14,276 | 8,516",
+Goldman Sachs,net_income,2023,found,8516000000.0,228,Net earnings,8516.0,1000000.0,"Net earnings | 17,176 | 14,276 | 8,516",
+Goldman Sachs,eps_diluted,2025,found,51.32,228,Diluted,51.32,1.0,Diluted | $ | 51.32 | $ | 40.54 | $ | 22.87,
+Goldman Sachs,eps_diluted,2024,found,40.54,228,Diluted,40.54,1.0,Diluted | $ | 51.32 | $ | 40.54 | $ | 22.87,
+Goldman Sachs,eps_diluted,2023,found,22.87,228,Diluted,22.87,1.0,Diluted | $ | 51.32 | $ | 40.54 | $ | 22.87,
+Goldman Sachs,cost_of_revenue,2025,abstain,,228,,,,,label not found
+Goldman Sachs,cost_of_revenue,2024,abstain,,228,,,,,label not found
+Goldman Sachs,cost_of_revenue,2023,abstain,,228,,,,,label not found
+Goldman Sachs,gross_profit,2025,abstain,,228,,,,,label not found
+Goldman Sachs,gross_profit,2024,abstain,,228,,,,,label not found
+Goldman Sachs,gross_profit,2023,abstain,,228,,,,,label not found
+Goldman Sachs,research_and_development,2025,abstain,,228,,,,,label not found
+Goldman Sachs,research_and_development,2024,abstain,,228,,,,,label not found
+Goldman Sachs,research_and_development,2023,abstain,,228,,,,,label not found
+Goldman Sachs,sga,2025,abstain,,228,,,,,label not found
+Goldman Sachs,sga,2024,abstain,,228,,,,,label not found
+Goldman Sachs,sga,2023,abstain,,228,,,,,label not found
+Goldman Sachs,pretax_income,2025,abstain,,228,,,,,label not found
+Goldman Sachs,pretax_income,2024,abstain,,228,,,,,label not found
+Goldman Sachs,pretax_income,2023,abstain,,228,,,,,label not found
+Goldman Sachs,income_tax,2025,abstain,,228,,,,,label not found
+Goldman Sachs,income_tax,2024,abstain,,228,,,,,label not found
+Goldman Sachs,income_tax,2023,abstain,,228,,,,,label not found
+Goldman Sachs,eps_basic,2025,found,51.95,228,Basic,51.95,1.0,Basic | $ | 51.95 | $ | 41.07 | $ | 23.05,
+Goldman Sachs,eps_basic,2024,found,41.07,228,Basic,41.07,1.0,Basic | $ | 51.95 | $ | 41.07 | $ | 23.05,
+Goldman Sachs,eps_basic,2023,found,23.05,228,Basic,23.05,1.0,Basic | $ | 51.95 | $ | 41.07 | $ | 23.05,
+Goldman Sachs,diluted_shares,2025,abstain,,228,,,,,label not found
+Goldman Sachs,diluted_shares,2024,abstain,,228,,,,,label not found
+Goldman Sachs,diluted_shares,2023,abstain,,228,,,,,label not found
+Goldman Sachs,total_assets,2025,found,1809320000000.0,231,Total assets,1809320.0,1000000.0,"Total assets | $ | 1,809,320 | $ | 1,675,972",
+Goldman Sachs,total_assets,2024,found,1675972000000.0,231,Total assets,1675972.0,1000000.0,"Total assets | $ | 1,809,320 | $ | 1,675,972",
+Goldman Sachs,total_liabilities,2025,found,1684348000000.0,231,Total liabilities,1684348.0,1000000.0,"Total liabilities | 1,684,348 | 1,553,976",
+Goldman Sachs,total_liabilities,2024,found,1553976000000.0,231,Total liabilities,1553976.0,1000000.0,"Total liabilities | 1,684,348 | 1,553,976",
+Goldman Sachs,equity,2025,found,124972000000.0,231,Total shareholders’ equity,124972.0,1000000.0,"Total shareholders’ equity | 124,972 | 121,996",
+Goldman Sachs,equity,2024,found,121996000000.0,231,Total shareholders’ equity,121996.0,1000000.0,"Total shareholders’ equity | 124,972 | 121,996",
+Goldman Sachs,cash,2025,found,164259000000.0,231,Cash and cash equivalents,164259.0,1000000.0,"Cash and cash equivalents | $ | 164,259 | $ | 182,092",
+Goldman Sachs,cash,2024,found,182092000000.0,231,Cash and cash equivalents,182092.0,1000000.0,"Cash and cash equivalents | $ | 164,259 | $ | 182,092",
+Goldman Sachs,current_assets,2025,abstain,,231,,,,,label not found
+Goldman Sachs,current_assets,2024,abstain,,231,,,,,label not found
+Goldman Sachs,current_liabilities,2025,abstain,,231,,,,,label not found
+Goldman Sachs,current_liabilities,2024,abstain,,231,,,,,label not found
+Goldman Sachs,retained_earnings,2025,found,165288000000.0,231,Retained earnings,165288.0,1000000.0,"Retained earnings | 165,288 | 153,412",
+Goldman Sachs,retained_earnings,2024,found,153412000000.0,231,Retained earnings,153412.0,1000000.0,"Retained earnings | 165,288 | 153,412",
+Goldman Sachs,liabilities_and_equity,2025,found,1809320000000.0,231,Total liabilities and shareholders’ equity,1809320.0,1000000.0,"Total liabilities and shareholders’ equity | $ | 1,809,320 | $ | 1,675,972",
+Goldman Sachs,liabilities_and_equity,2024,found,1675972000000.0,231,Total liabilities and shareholders’ equity,1675972.0,1000000.0,"Total liabilities and shareholders’ equity | $ | 1,809,320 | $ | 1,675,972",
+Goldman Sachs,operating_cash_flow,2025,found,-45154000000.0,235,Net cash used for operating activities,-45154.0,1000000.0,"Net cash used for operating activities | (45,154) | (13,212) | (12,587)",
+Goldman Sachs,operating_cash_flow,2024,found,-13212000000.0,235,Net cash used for operating activities,-13212.0,1000000.0,"Net cash used for operating activities | (45,154) | (13,212) | (12,587)",
+Goldman Sachs,operating_cash_flow,2023,found,-12587000000.0,235,Net cash used for operating activities,-12587.0,1000000.0,"Net cash used for operating activities | (45,154) | (13,212) | (12,587)",
+Goldman Sachs,depreciation_amortization,2025,found,2182000000.0,235,Depreciation and amortization,2182.0,1000000.0,"Depreciation and amortization | 2,182 | 2,392 | 4,856",
+Goldman Sachs,depreciation_amortization,2024,found,2392000000.0,235,Depreciation and amortization,2392.0,1000000.0,"Depreciation and amortization | 2,182 | 2,392 | 4,856",
+Goldman Sachs,depreciation_amortization,2023,found,4856000000.0,235,Depreciation and amortization,4856.0,1000000.0,"Depreciation and amortization | 2,182 | 2,392 | 4,856",
+Goldman Sachs,capex,2025,abstain,,235,,,,,label not found
+Goldman Sachs,capex,2024,abstain,,235,,,,,label not found
+Goldman Sachs,capex,2023,abstain,,235,,,,,label not found
+Goldman Sachs,investing_cash_flow,2025,found,-44227000000.0,235,Net cash used for investing activities,-44227.0,1000000.0,"Net cash used for investing activities | (44,227) | (49,624) | (17,312)",
+Goldman Sachs,investing_cash_flow,2024,found,-49624000000.0,235,Net cash used for investing activities,-49624.0,1000000.0,"Net cash used for investing activities | (44,227) | (49,624) | (17,312)",
+Goldman Sachs,investing_cash_flow,2023,found,-17312000000.0,235,Net cash used for investing activities,-17312.0,1000000.0,"Net cash used for investing activities | (44,227) | (49,624) | (17,312)",
+Goldman Sachs,financing_cash_flow,2025,found,66100000000.0,235,Net cash provided by financing activities,66100.0,1000000.0,"Net cash provided by financing activities | 66,100 | 7,323 | 27,800",
+Goldman Sachs,financing_cash_flow,2024,found,7323000000.0,235,Net cash provided by financing activities,7323.0,1000000.0,"Net cash provided by financing activities | 66,100 | 7,323 | 27,800",
+Goldman Sachs,financing_cash_flow,2023,found,27800000000.0,235,Net cash provided by financing activities,27800.0,1000000.0,"Net cash provided by financing activities | 66,100 | 7,323 | 27,800",
+Goldman Sachs,dividends_paid,2025,abstain,,235,,,,,label not found
+Goldman Sachs,dividends_paid,2024,abstain,,235,,,,,label not found
+Goldman Sachs,dividends_paid,2023,abstain,,235,,,,,label not found
+Goldman Sachs,share_repurchases,2025,found,12360000000.0,235,Common stock repurchased,-12360.0,1000000.0,"Common stock repurchased | (12,360) | (8,000) | (5,796)",
+Goldman Sachs,share_repurchases,2024,found,8000000000.0,235,Common stock repurchased,-8000.0,1000000.0,"Common stock repurchased | (12,360) | (8,000) | (5,796)",
+Goldman Sachs,share_repurchases,2023,found,5796000000.0,235,Common stock repurchased,-5796.0,1000000.0,"Common stock repurchased | (12,360) | (8,000) | (5,796)",
+Visa,revenue,2025,found,40000000000.0,25,Net revenue,40000.0,1000000.0,"Net revenue | $ | 40,000 | $ | 35,926 | $ | 32,653",
+Visa,revenue,2024,found,35926000000.0,25,Net revenue,35926.0,1000000.0,"Net revenue | $ | 40,000 | $ | 35,926 | $ | 32,653",
+Visa,revenue,2023,found,32653000000.0,25,Net revenue,32653.0,1000000.0,"Net revenue | $ | 40,000 | $ | 35,926 | $ | 32,653",
+Visa,operating_income,2025,found,23994000000.0,25,Operating income,23994.0,1000000.0,"Operating income | 23,994 | 23,595 | 21,000",
+Visa,operating_income,2024,found,23595000000.0,25,Operating income,23595.0,1000000.0,"Operating income | 23,994 | 23,595 | 21,000",
+Visa,operating_income,2023,found,21000000000.0,25,Operating income,21000.0,1000000.0,"Operating income | 23,994 | 23,595 | 21,000",
+Visa,net_income,2025,found,20058000000.0,25,Net income,20058.0,1000000.0,"Net income | $ | 20,058 | $ | 19,743 | $ | 17,273",
+Visa,net_income,2024,found,19743000000.0,25,Net income,19743.0,1000000.0,"Net income | $ | 20,058 | $ | 19,743 | $ | 17,273",
+Visa,net_income,2023,found,17273000000.0,25,Net income,17273.0,1000000.0,"Net income | $ | 20,058 | $ | 19,743 | $ | 17,273",
+Visa,eps_diluted,2025,abstain,,25,,,,,label not found
+Visa,eps_diluted,2024,abstain,,25,,,,,label not found
+Visa,eps_diluted,2023,abstain,,25,,,,,label not found
+Visa,cost_of_revenue,2025,abstain,,25,,,,,label not found
+Visa,cost_of_revenue,2024,abstain,,25,,,,,label not found
+Visa,cost_of_revenue,2023,abstain,,25,,,,,label not found
+Visa,gross_profit,2025,abstain,,25,,,,,label not found
+Visa,gross_profit,2024,abstain,,25,,,,,label not found
+Visa,gross_profit,2023,abstain,,25,,,,,label not found
+Visa,research_and_development,2025,abstain,,25,,,,,label not found
+Visa,research_and_development,2024,abstain,,25,,,,,label not found
+Visa,research_and_development,2023,abstain,,25,,,,,label not found
+Visa,sga,2025,abstain,,25,,,,,label not found
+Visa,sga,2024,abstain,,25,,,,,label not found
+Visa,sga,2023,abstain,,25,,,,,label not found
+Visa,pretax_income,2025,found,24194000000.0,25,Income before income taxes,24194.0,1000000.0,"Income before income taxes | 24,194 | 23,916 | 21,037",
+Visa,pretax_income,2024,found,23916000000.0,25,Income before income taxes,23916.0,1000000.0,"Income before income taxes | 24,194 | 23,916 | 21,037",
+Visa,pretax_income,2023,found,21037000000.0,25,Income before income taxes,21037.0,1000000.0,"Income before income taxes | 24,194 | 23,916 | 21,037",
+Visa,income_tax,2025,abstain,,25,,,,,label not found
+Visa,income_tax,2024,abstain,,25,,,,,label not found
+Visa,income_tax,2023,abstain,,25,,,,,label not found
+Visa,eps_basic,2025,abstain,,25,,,,,label not found
+Visa,eps_basic,2024,abstain,,25,,,,,label not found
+Visa,eps_basic,2023,abstain,,25,,,,,label not found
+Visa,diluted_shares,2025,abstain,,25,,,,,label not found
+Visa,diluted_shares,2024,abstain,,25,,,,,label not found
+Visa,diluted_shares,2023,abstain,,25,,,,,label not found
+Visa,total_assets,2025,found,99627000000.0,24,Total assets,99627.0,1000000.0,"Total assets | $ | 99,627 | $ | 94,511",
+Visa,total_assets,2024,found,94511000000.0,24,Total assets,94511.0,1000000.0,"Total assets | $ | 99,627 | $ | 94,511",
+Visa,total_liabilities,2025,found,61718000000.0,24,Total liabilities,61718.0,1000000.0,"Total liabilities | 61,718 | 55,374",
+Visa,total_liabilities,2024,found,55374000000.0,24,Total liabilities,55374.0,1000000.0,"Total liabilities | 61,718 | 55,374",
+Visa,equity,2025,abstain,,24,,,,,label not found
+Visa,equity,2024,abstain,,24,,,,,label not found
+Visa,cash,2025,found,17164000000.0,24,Cash and cash equivalents,17164.0,1000000.0,"Cash and cash equivalents | $ | 17,164 | $ | 11,975",
+Visa,cash,2024,found,11975000000.0,24,Cash and cash equivalents,11975.0,1000000.0,"Cash and cash equivalents | $ | 17,164 | $ | 11,975",
+Visa,current_assets,2025,found,37766000000.0,24,Total current assets,37766.0,1000000.0,"Total current assets | 37,766 | 34,033",
+Visa,current_assets,2024,found,34033000000.0,24,Total current assets,34033.0,1000000.0,"Total current assets | 37,766 | 34,033",
+Visa,current_liabilities,2025,found,35048000000.0,24,Total current liabilities,35048.0,1000000.0,"Total current liabilities | 35,048 | 26,517",
+Visa,current_liabilities,2024,found,26517000000.0,24,Total current liabilities,26517.0,1000000.0,"Total current liabilities | 35,048 | 26,517",
+Visa,retained_earnings,2025,abstain,,24,,,,,label not found
+Visa,retained_earnings,2024,abstain,,24,,,,,label not found
+Visa,liabilities_and_equity,2025,found,99627000000.0,24,Total liabilities and equity,99627.0,1000000.0,"Total liabilities and equity | $ | 99,627 | $ | 94,511",
+Visa,liabilities_and_equity,2024,found,94511000000.0,24,Total liabilities and equity,94511.0,1000000.0,"Total liabilities and equity | $ | 99,627 | $ | 94,511",
+Visa,operating_cash_flow,2025,found,23059000000.0,30,Net cash provided by (used in) operating activities,23059.0,1000000.0,"Net cash provided by (used in) operating activities | 23,059 | 19,950 | 20,755",
+Visa,operating_cash_flow,2024,found,19950000000.0,30,Net cash provided by (used in) operating activities,19950.0,1000000.0,"Net cash provided by (used in) operating activities | 23,059 | 19,950 | 20,755",
+Visa,operating_cash_flow,2023,found,20755000000.0,30,Net cash provided by (used in) operating activities,20755.0,1000000.0,"Net cash provided by (used in) operating activities | 23,059 | 19,950 | 20,755",
+Visa,depreciation_amortization,2025,found,1220000000.0,30,Depreciation and amortization,1220.0,1000000.0,"Depreciation and amortization | 1,220 | 1,034 | 943",
+Visa,depreciation_amortization,2024,found,1034000000.0,30,Depreciation and amortization,1034.0,1000000.0,"Depreciation and amortization | 1,220 | 1,034 | 943",
+Visa,depreciation_amortization,2023,found,943000000.0,30,Depreciation and amortization,943.0,1000000.0,"Depreciation and amortization | 1,220 | 1,034 | 943",
+Visa,capex,2025,abstain,,30,,,,,label not found
+Visa,capex,2024,abstain,,30,,,,,label not found
+Visa,capex,2023,abstain,,30,,,,,label not found
+Visa,investing_cash_flow,2025,found,708000000.0,30,Net cash provided by (used in) investing activities,708.0,1000000.0,"Net cash provided by (used in) investing activities | 708 | (1,926) | (2,006)",
+Visa,investing_cash_flow,2024,found,-1926000000.0,30,Net cash provided by (used in) investing activities,-1926.0,1000000.0,"Net cash provided by (used in) investing activities | 708 | (1,926) | (2,006)",
+Visa,investing_cash_flow,2023,found,-2006000000.0,30,Net cash provided by (used in) investing activities,-2006.0,1000000.0,"Net cash provided by (used in) investing activities | 708 | (1,926) | (2,006)",
+Visa,financing_cash_flow,2025,found,-18963000000.0,30,Net cash provided by (used in) financing activities,-18963.0,1000000.0,"Net cash provided by (used in) financing activities | (18,963) | (20,633) | (17,772)",
+Visa,financing_cash_flow,2024,found,-20633000000.0,30,Net cash provided by (used in) financing activities,-20633.0,1000000.0,"Net cash provided by (used in) financing activities | (18,963) | (20,633) | (17,772)",
+Visa,financing_cash_flow,2023,found,-17772000000.0,30,Net cash provided by (used in) financing activities,-17772.0,1000000.0,"Net cash provided by (used in) financing activities | (18,963) | (20,633) | (17,772)",
+Visa,dividends_paid,2025,found,4634000000.0,30,Dividends paid,-4634.0,1000000.0,"Dividends paid | (4,634) | (4,217) | (3,751)",
+Visa,dividends_paid,2024,found,4217000000.0,30,Dividends paid,-4217.0,1000000.0,"Dividends paid | (4,634) | (4,217) | (3,751)",
+Visa,dividends_paid,2023,found,3751000000.0,30,Dividends paid,-3751.0,1000000.0,"Dividends paid | (4,634) | (4,217) | (3,751)",
+Visa,share_repurchases,2025,abstain,,30,,,,,label not found
+Visa,share_repurchases,2024,abstain,,30,,,,,label not found
+Visa,share_repurchases,2023,abstain,,30,,,,,label not found

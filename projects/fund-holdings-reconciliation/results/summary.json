@@ -1,0 +1,136 @@
+{
+  "filings": 8,
+  "funds": 4,
+  "holdings_raw": 411,
+  "holdings_staged": 411,
+  "rejects": {},
+  "pipeline_checks": {
+    "holdings_not_all_accounted": 0,
+    "mart_currency_total_differs_from_staging": 0,
+    "mart_rows_without_lineage": 0,
+    "funds_without_source_file": 0,
+    "holdings_exceed_net_assets_by_over_5pct": 0
+  },
+  "data_quality_findings": {
+    "country_differs_from_lei_legal_address": 8,
+    "fx_outside_band": 15,
+    "lei_name_mismatch": 3,
+    "lei_registration_not_issued": 12,
+    "no_lei": 16,
+    "no_reference_rate": 2
+  },
+  "lei": {
+    "holdings_with_lei": 395,
+    "distinct": 152,
+    "checksum_valid": 152,
+    "found_in_gleif": 152,
+    "lapsed_registrations": 6
+  },
+  "isin": {
+    "holdings_with_isin": 403,
+    "check_digit_valid": 403
+  },
+  "pct_of_net_assets_reproduced": 411,
+  "fx": {
+    "filing_currency_rates_compared": 75,
+    "outside_50bp": 15,
+    "median_abs_bp": {
+      "2026-03-31": 44.9,
+      "2026-06-30": 19.1
+    },
+    "max_abs_bp": {
+      "2026-03-31": 109.2,
+      "2026-06-30": 52.6
+    },
+    "same_rate_in_every_fund": true,
+    "currencies_without_ecb_rate": [
+      "CLP"
+    ]
+  },
+  "independent_check_max_abs_diff_usd": 1.9073486328125e-06,
+  "position_changes": {
+    "decreased": 86,
+    "exited": 13,
+    "increased": 58,
+    "new": 16,
+    "unchanged": 47
+  },
+  "fund_reconciliation": [
+    {
+      "series": "Oakmark Global Fund",
+      "period": "2026-03-31",
+      "holdings": 53,
+      "holdings_pct_filed": 99.668052024217,
+      "holdings_pct_recomputed": 99.66805202424487
+    },
+    {
+      "series": "Oakmark Global Fund",
+      "period": "2026-06-30",
+      "holdings": 54,
+      "holdings_pct_filed": 99.665623738709,
+      "holdings_pct_recomputed": 99.66562373873732
+    },
+    {
+      "series": "Oakmark Global Select Fund",
+      "period": "2026-03-31",
+      "holdings": 26,
+      "holdings_pct_filed": 99.811299636502,
+      "holdings_pct_recomputed": 99.81129963651478
+    },
+    {
+      "series": "Oakmark Global Select Fund",
+      "period": "2026-06-30",
+      "holdings": 26,
+      "holdings_pct_filed": 99.731843956745,
+      "holdings_pct_recomputed": 99.73184395675779
+    },
+    {
+      "series": "Oakmark International Fund",
+      "period": "2026-03-31",
+      "holdings": 63,
+      "holdings_pct_filed": 99.301693290609,
+      "holdings_pct_recomputed": 99.30169329063445
+    },
+    {
+      "series": "Oakmark International Fund",
+      "period": "2026-06-30",
+      "holdings": 62,
+      "holdings_pct_filed": 99.150485082285,
+      "holdings_pct_recomputed": 99.15048508231777
+    },
+    {
+      "series": "Oakmark International Small Cap Fund",
+      "period": "2026-03-31",
+      "holdings": 62,
+      "holdings_pct_filed": 99.22211456435,
+      "holdings_pct_recomputed": 99.22211456437914
+    },
+    {
+      "series": "Oakmark International Small Cap Fund",
+      "period": "2026-06-30",
+      "holdings": 65,
+      "holdings_pct_filed": 99.297521759011,
+      "holdings_pct_recomputed": 99.29752175904625
+    }
+  ],
+  "injected_faults": {
+    "expected": {
+      "issue:lei_checksum": 1,
+      "issue:isin_check_digit": 1,
+      "issue:pct_of_net_assets_mismatch": 1,
+      "reject:holdings:not_numeric": 1,
+      "reject:holdings:duplicate_holding": 1,
+      "fx:JPY": 1
+    },
+    "detected": {
+      "issue:lei_checksum": 1,
+      "issue:isin_check_digit": 1,
+      "issue:pct_of_net_assets_mismatch": 1,
+      "reject:holdings:not_numeric": 1,
+      "reject:holdings:duplicate_holding": 1,
+      "fx:JPY": 1
+    },
+    "all_detected": true
+  },
+  "note": "Real public data: SEC N-PORT-P filings of four Oakmark funds (31 Mar and 30 Jun 2026), GLEIF LEI records, ECB euro reference rates."
+}
