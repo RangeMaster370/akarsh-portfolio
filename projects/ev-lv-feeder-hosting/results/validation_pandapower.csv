@@ -1,0 +1,5 @@
+check,value
+max |dV| (pu),4.471849580189868e-06
+max |dI| on cables (A),0.001991865582652963
+lowest voltage MATLAB (pu),0.93566717
+lowest voltage pandapower (pu),0.9356716418495802

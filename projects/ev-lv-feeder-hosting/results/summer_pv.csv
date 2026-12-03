@@ -1,0 +1,7 @@
+strategy,ev_share_pct,v_max_pu,v_min_pu,trafo_max_pct,reverse_flow_kwh,pv_used_in_network_pct
+evening,0,1.0371,0.9839,70.9,1959.8,24.4
+pv_following,0,1.0371,0.9839,70.9,1959.8,24.4
+evening,50,1.0371,0.9551,70.9,1696.2,34.6
+pv_following,50,1.0262,0.9839,48.5,1282.6,50.5
+evening,100,1.0371,0.9247,104.1,1568.3,39.5
+pv_following,100,1.0262,0.9839,48.5,508.6,80.4
