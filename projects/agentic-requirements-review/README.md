@@ -1,8 +1,8 @@
 # Agentic requirements review
 
-A multi-agent system (LangGraph) that reviews software requirements the way a verification engineer would: it classifies each requirement, checks it for quality defects, links test cases to requirements and reports coverage gaps. Uncertain findings go to a human reviewer. The checks are also exposed as an MCP server.
+A multi-agent system in LangGraph that reviews software requirements. It sorts each requirement into a category, checks it for quality defects, links test cases to requirements and lists coverage gaps. Findings it is unsure about go to a person. The checks are also available as an MCP server.
 
-Built in November 2026 as a portfolio project. **Requirements are real** (public PROMISE_exp data set, 969 requirements from 49 projects). **Test cases are synthetic** (generated from the requirements, because the data set has none). **No LLM was called** for any reported number: the agents run in an offline mode (rules plus a trained classifier). A hosted-LLM checker is implemented and tested with a fake model only.
+I built it in November 2026 as a portfolio project. The requirements are real: 969 requirements from 49 projects in the public PROMISE_exp data set. The test cases are synthetic. I generated them from the requirements because the data set has none. No LLM was called for any number below; the agents ran offline with rules and a trained classifier. There is also a checker for a hosted LLM, but I have only tested it with a fake model.
 
 ## What it does
 
@@ -32,10 +32,10 @@ START ──► classify ──► quality ──┐
 | pgvector HNSW vs exact search | top-1 agreement 1.00 on 190 queries |
 | Whole graph | 2.35 ms per requirement (offline mode, one CPU) |
 
-What the numbers say:
-- **BM25 alone is already strong** here because the synthetic tests reuse the requirements' vocabulary. Dense vectors are weaker (the embeddings are local LSA, not a neural model). Hybrid fusion matches or slightly beats BM25; the reranker trained on project 8 adds nothing on the held-out projects. With real, differently worded tests I expect the dense and reranking steps to matter more; that is the next experiment.
-- **Missing values are the hardest defect**: the check depends on the classifier recognising a performance or availability requirement once its number is gone, and the classifier is weakest on small classes (F1 by class in `results/summary.json`).
-- **Low classifier confidence is a useful escalation signal**: accuracy drops sharply below 0.5, so those findings go to a person.
+Notes on the results:
+- BM25 alone does well here because the synthetic tests reuse the requirements' vocabulary. Dense vectors are weaker (the embeddings are local LSA, not a neural model). Hybrid fusion matches BM25 or beats it by a little; the reranker trained on project 8 adds nothing on the held-out projects. With real, differently worded tests I expect the dense and reranking steps to matter more; that is the next experiment.
+- Missing values are the hardest defect to find. The check depends on the classifier recognising a performance or availability requirement once its number is gone, and the classifier is weakest on small classes (F1 by class in `results/summary.json`).
+- Classifier confidence works as a signal for when to ask a person: accuracy falls from 0.94 to 0.63 below a confidence of 0.5, so those findings go to a person.
 
 ## Run it
 
@@ -49,11 +49,11 @@ python -m arr.mcp_server                 # MCP server over stdio (run from src/)
 
 PostgreSQL needs the `vector` extension (pgvector ≥ 0.5 for HNSW). The CI file (`.github/workflows/ci.yml`) runs the tests against the `pgvector/pgvector` image; it has been written but not yet run on GitHub.
 
-## Limits (read before quoting any number)
+## Limits
 
 - Test cases are synthetic rewordings of the requirements; trace recovery on real test suites will be harder.
 - Defect detection is measured on defects injected into real requirements, so the detection rates are recall on known defects. The flag rate on unmodified requirements is reported separately and is not a false-positive rate.
-- No neural embedding model and no hosted LLM were used in the reported runs (the build environment could not download models or call APIs). Both plug into the same interfaces.
+- No neural embedding model and no hosted LLM were used in the reported runs (the build environment could not download models or call APIs). Both can be plugged into the same interfaces.
 - This is a review assistant for engineers. It does not replace qualified review in a DO-178C or ISO 26262 process.
 
 ## Data licence

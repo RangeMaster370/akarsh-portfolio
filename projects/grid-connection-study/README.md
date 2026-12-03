@@ -1,6 +1,6 @@
 # PV + battery grid-connection study (20 kV)
 
-A reproducible steady-state grid-connection study for a **4 MW PV plant with a 2 MW / 4 MWh battery** connected to a rural 20 kV overhead-line bus of the public **CIGRE medium-voltage benchmark network**. Built with Python and [pandapower](https://www.pandapower.org/) (October 2026).
+A steady-state grid-connection study for a 4 MW PV plant with a 2 MW / 4 MWh battery, connected to a rural 20 kV overhead-line bus of the public CIGRE medium-voltage benchmark network. Built with Python and [pandapower](https://www.pandapower.org/) (October 2026).
 
 The study answers the questions a distribution-network operator asks before a connection:
 
@@ -40,11 +40,11 @@ docs/METHOD.md             step-by-step method and interpretation of results
 
 ## Key findings
 
-1. **Reactive-power mode decides connection feasibility.** At light load and full PV, unity power factor causes a 2.38 % voltage change. Absorbing reactive power at cos φ = 0.95 halves it to 1.20 %, because the overhead line has a meaningful X/R ratio.
-2. **Q(U) keeps voltage in band but does not guarantee the voltage-change criterion.** At peak load the PCC voltage stays inside the Q(U) dead band, so no reactive power is absorbed and the change remains 2.62 %. A fixed cos φ is the more robust choice for the 2 % assessment; Q(U) is useful for voltage-band support.
-3. **With cos φ = 0.95 the thermal limit binds before voltage.** Hosting capacity rises to 6.5 MW, where the overhead line reaches 100 % loading.
-4. **The grid is strong at this bus** (SCR ≈ 24), so weak-grid converter stability is not the first concern here.
-5. **A 4 MWh battery recovers about half the curtailed energy** under a 2.5 MW export cap, discharging it into the evening peak while staying within its power and energy limits.
+1. The reactive-power mode decides whether the plant can connect. At light load and full PV, unity power factor causes a 2.38 % voltage change. Absorbing reactive power at cos φ = 0.95 halves it to 1.20 %, because the overhead line's reactance is large compared with its resistance.
+2. Q(U) keeps the voltage in band but does not always meet the voltage-change criterion. At peak load the PCC voltage stays inside the Q(U) dead band, so no reactive power is absorbed and the change remains 2.62 %. A fixed cos φ is the more robust choice for the 2 % assessment; Q(U) is useful for voltage-band support.
+3. With cos φ = 0.95 the thermal limit is reached before the voltage limit. Hosting capacity rises to 6.5 MW, where the overhead line reaches 100 % loading.
+4. The grid is strong at this bus (SCR ≈ 24), so weak-grid converter stability is not the first concern here.
+5. A 4 MWh battery recovers about half the curtailed energy under a 2.5 MW export cap, discharging it into the evening peak while staying within its power and energy limits.
 
 ## Scope
 

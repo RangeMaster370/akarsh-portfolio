@@ -2,7 +2,7 @@
 
 A retrieval-augmented assistant that answers questions about the GDPR (Regulation 2016/679) and the EU AI Act (Regulation 2024/1689) from the official EUR-Lex texts, cites the article it relies on, and refuses questions the two laws do not answer. It runs locally with Ollama, so no data leaves the machine.
 
-The point of the project is the evaluation: 131 test questions, a development and a held-out split fixed before the first model call, a prompt frozen by hash before the held-out run, and every metric written to `results/`.
+Most of the work went into the evaluation: 131 test questions, a development and a held-out split fixed before the first model call, a prompt frozen by hash before the held-out run, and every metric written to `results/`.
 
 ## Results on the held-out set (77 questions, run 1 December 2026)
 
@@ -19,7 +19,7 @@ The point of the project is the evaluation: 131 test questions, a development an
 
 Chat model `qwen2.5:3b`, embedding model `nomic-embed-text`, five chunks of context, on an Apple-silicon Mac.
 
-**Where it fails:** the correct article was in the model's context for 63 of 64 answerable questions. Of the 19 questions without a correct citation, 14 were refusals: the 3-billion-parameter model is too cautious, not the search. A larger model is the next comparison (see `docs/METHOD.md`).
+Where it fails: the correct article was in the model's context for 63 of 64 answerable questions. Of the 19 questions without a correct citation, 14 were refusals, so the weak point is the cautious 3-billion-parameter model and not the search. A larger model is the next comparison (see `docs/METHOD.md`).
 
 ## Run it
 

@@ -1,8 +1,8 @@
 # Controls engineering portfolio reconstruction
 
-Four runnable, AI-assisted demonstrations prepared in October 2026 to rebuild a controls portfolio: sampled PID control, Gaussian-process surrogate modelling, automated fault studies, and a synthetic electric-machine torque/flux surrogate.
+Four small demos I wrote in October 2026, with help from AI coding tools, to show the methods from my earlier controls work: sampled PID control, a Gaussian-process surrogate, automated fault studies and a synthetic electric-machine torque/flux surrogate.
 
-These are new implementations, written in 2026 with explicitly simplified models and synthetic data, that show the methods behind earlier projects whose original files are not available. They are not recovered project files, company work or exported Simulink models.
+I no longer have the original files, so these are new implementations with simplified models and synthetic data. None of it is company work or exported from Simulink.
 
 ## Run everything
 
@@ -22,7 +22,7 @@ Open the SVG plots in `results/` in a browser. CSV files contain the underlying 
 
 `simulate()` models a normalized position output with a second-order plant, sample-by-sample PID control, a derivative filter and conditional-integration anti-windup. The reference steps from 0 to 1 at one second. The parameter sweep compares nine PI-gain combinations, retaining the derivative gain, under a load disturbance.
 
-The plant is a generic reduced-order actuator model: it does not model hydraulic pressure, valve flow, compressibility, friction, sensor dynamics or physical units. It is suitable for explaining control-loop concepts, not for making hydraulic hardware or wind-turbine performance claims.
+The plant is a generic reduced-order actuator model: it does not model hydraulic pressure, valve flow, compressibility, friction, sensor dynamics or physical units. It shows how the control loop behaves; it says nothing about real hydraulic hardware or wind turbines.
 
 ![PID response](results/pid_baseline.svg)
 
@@ -30,13 +30,13 @@ The plant is a generic reduced-order actuator model: it does not model hydraulic
 
 The reference is the monotone nonlinear equilibrium `y + 0.25*y^3 = command - load`, solved by bisection. A NumPy implementation of an exact Gaussian process uses a fixed RBF kernel. Training and test locations are sampled independently with a fixed seed; test targets are not used in fitting. The output includes held-out RMSE, maximum absolute error and a zero-load comparison slice.
 
-This reconstruction demonstrates a static surrogate, not dynamic system identification. It uses NumPy, not GPyTorch. Posterior standard deviation is model-dependent and has not been calibrated as an engineering confidence bound. There is no hyperparameter search or claim about extrapolation.
+The surrogate is static (no dynamic system identification) and written in NumPy. Posterior standard deviation is model-dependent and has not been calibrated as an engineering confidence bound. There is no hyperparameter search or claim about extrapolation.
 
 ![Surrogate comparison](results/gp_slice.svg)
 
 ## 3. Automated fault studies
 
-The workflow runs nominal operation, a load step, sensor bias and reduced actuator effectiveness, then exports identical result schemas and figures. Faults begin at nine seconds. Metrics deliberately use the true simulated output, exposing cases where a biased measurement appears to track the reference while the physical output does not.
+The workflow runs nominal operation, a load step, sensor bias and reduced actuator effectiveness, then exports identical result schemas and figures. Faults begin at nine seconds. The metrics use the true simulated output, so they show cases where a biased sensor seems to follow the reference while the real output does not.
 
 ![Sensor bias example](results/fault_sensor_bias.svg)
 
@@ -44,13 +44,13 @@ There is no fault detector, safety controller, real-time deployment or hardware-
 
 ## 4. Synthetic electric-machine surrogate
 
-`synthetic_motor_map()` generates normalized d/q-current, torque and flux values from disclosed analytic equations. Fixed-kernel NumPy Gaussian processes are fitted to 160 training points and checked on 180 independent held-out points. The output includes torque and flux RMSE, a mean-predictor baseline, CSV data and two slice plots. This is a newly generated modelling example related to the thesis method, not the original thesis dataset, GPyTorch model or FEM output.
+`synthetic_motor_map()` generates normalized d/q-current, torque and flux values from disclosed analytic equations. Fixed-kernel NumPy Gaussian processes are fitted to 160 training points and checked on 180 independent held-out points. The output includes torque and flux RMSE, a mean-predictor baseline, CSV data and two slice plots. It is a new example of the method from my thesis; the thesis data, GPyTorch model and FEM results are not included.
 
 ![Synthetic motor torque comparison](results/motor_torque_slice.svg)
 
 ## Scope
 
 - Read [model assumptions and metric definitions](docs/ASSUMPTIONS.md).
-- This is a recent reconstruction with simplified models and synthetic data. It is not the original MATLAB/Simulink, GPyTorch or FEM work, and none of the original results are reproduced here; use the current commit and run manifest to identify exactly what is being demonstrated.
+- The models are simplified and the data is synthetic. The original MATLAB/Simulink, GPyTorch and FEM work and its results are not part of this repository.
 
 This repository contains no employer code or data.

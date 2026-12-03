@@ -1,13 +1,13 @@
 # GP surrogate with active learning and uncertainty
 
-A small Gaussian-process (GP) surrogate for an expensive simulation, built in NumPy. It asks: how few simulator runs are enough, and can the model say how much to trust itself? Built October 2026 as a practice project. It is not employer work and not a past project.
+A small Gaussian-process (GP) surrogate for an expensive simulation, built in NumPy. I wanted to find out how few simulator runs are enough, and whether the model can tell how far to trust its own predictions. Built October 2026 as a practice project, not employer work.
 
 **Not done:** no neural networks, no PyTorch, no physics-informed networks (PINNs), no HPC or parallel runs, no real simulator data. The "simulator" is a synthetic transformer hot-spot calculation with 1.0 degC noise.
 
 ## What it does
 
 - GP regression with an ARD RBF kernel (one length-scale per input), fitted by maximum marginal likelihood.
-- Optional physics prior mean: a deliberately simplified formula that is wrong by tens of degrees at high load.
+- Optional physics prior mean: a simplified formula that I left wrong by tens of degrees at high load on purpose.
 - Variance-driven active learning: each new run goes where predictive standard deviation is largest.
 - Uncertainty check: share of noisy test values inside the 95 % and 68 % predictive intervals.
 - Level-set search: finds the number of EVs at which hot-spot temperature reaches 120 degC.

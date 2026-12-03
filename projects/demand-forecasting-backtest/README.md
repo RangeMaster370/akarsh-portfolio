@@ -1,6 +1,6 @@
 # Demand forecasting backtest
 
-A rolling-origin backtest of four forecasting approaches on **synthetic** weekly retail demand, with prediction intervals, estimation of promotion and price effects, and anomaly detection. Built October 2026 as a practice project. The data come from a generator with known drivers; they are not real client data.
+A rolling-origin backtest of four forecasting approaches on synthetic weekly retail demand, with prediction intervals, estimation of promotion and price effects, and anomaly detection. Built October 2026 as a practice project. The data come from a generator with known drivers; no client data is used.
 
 **Not done:** no neural forecasters (N-BEATS, N-HiTS, TFT), no time-series foundation models, no deployment to a cloud, no MLOps tooling, no real data.
 

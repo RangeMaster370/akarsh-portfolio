@@ -14,8 +14,8 @@ A small FastAPI service that serves a Gaussian-process surrogate with uncertaint
 - 4 of 4 invalid inputs rejected with 422.
 
 ## Not done
-- **Not deployed to any cloud.**
-- The Dockerfile and the CI workflow were written but **not built or run**: no Docker daemon was available where this was built, and the workflow has not run on GitHub.
+- Not deployed to any cloud.
+- The Dockerfile and the CI workflow were written but not built or run: no Docker daemon was available where this was built, and the workflow has not run on GitHub.
 - No authentication, rate limiting, monitoring, model registry or load test over a network.
 
 ## Run

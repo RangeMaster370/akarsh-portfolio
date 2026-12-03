@@ -38,4 +38,4 @@ tests/                 13 checks
 
 ## Scope
 
-Design and verification in KiCad only: the board has not been fabricated, assembled or bench-tested. Land patterns use nominal IPC-style dimensions for each package, and the autorouted layout favours completeness over hand-routed quality (see `docs/METHOD.md`). Companion projects: `sensor-frontend-spice-verification` (ngspice stage verification) and `avr-bringup-firmware-sim` (C bring-up firmware, simulated).
+Design and verification in KiCad only: the board has not been fabricated, assembled or bench-tested. Land patterns use nominal IPC-style dimensions for each package, and the layout is autorouted, so it is complete but not as tidy as hand routing (see `docs/METHOD.md`). Companion projects: `sensor-frontend-spice-verification` (ngspice stage verification) and `avr-bringup-firmware-sim` (C bring-up firmware, simulated).

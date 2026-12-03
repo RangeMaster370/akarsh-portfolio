@@ -1,6 +1,6 @@
 # Akarsh portfolio
 
-Engineering projects by Akarsh Hareendran Nair (M.Sc. Information and Communication Engineering, TU Darmstadt). Each folder under `projects/` is self-contained: code in `src/`, tests in `tests/`, generated results in `results/`, and a README with its method, limits and what was not done. Live portfolio: https://akarsh-nair-portfolio.akarshhari007.workers.dev/
+Engineering projects by Akarsh Hareendran Nair (M.Sc. Information and Communication Engineering, TU Darmstadt). Each folder under `projects/` has its own code (`src/`), tests (`tests/`), results (`results/`) and a README that explains the method, the limits and what I did not do. Live portfolio: https://akarsh-nair-portfolio.akarshhari007.workers.dev/
 
 | Project | Topic | Notes |
 |---|---|---|
@@ -16,6 +16,10 @@ Engineering projects by Akarsh Hareendran Nair (M.Sc. Information and Communicat
 | `sql-fund-data-pipeline` | SQLite pipeline: staging, rejects, window-function marts, data-quality checks | Synthetic data, no cloud warehouse (Oct 2026) |
 | `rag-retrieval-eval` | TF-IDF and BM25 retrieval evaluation with error analysis | Retrieval only, no LLM, synthetic documents (Oct 2026) |
 | `demand-forecasting-backtest` | Rolling-origin backtest of ETS, ARIMA and LightGBM with intervals, effects and anomalies | Synthetic data, no neural forecasters, no cloud (Oct 2026) |
+| `eu-ai-act-gdpr-rag` | Question answering on the GDPR and the EU AI Act with citations, evaluated on held-out questions | Runs locally with Ollama; small 3B model (Dec 2026) |
+| `annual-report-extraction` | 27 figures from US 10-K reports, scored against the companies' SEC XBRL data | Rule-based, six filings (Nov 2026) |
+| `fund-holdings-reconciliation` | SQL pipeline on real SEC N-PORT filings, checked against GLEIF and ECB data | Public data, one fund family, two dates (Nov 2026) |
+| `building-energy-powerbi` | Star schema and Power BI model for 1,578 buildings' hourly electricity readings | Public Building Data Genome 2 data |
 | `agentic-requirements-review` | LangGraph multi-agent requirements review: classification, quality checks, pgvector hybrid trace recovery, guardrails, human review, MCP server | 969 real PROMISE_exp requirements; synthetic test cases; no LLM in reported runs (Nov 2026) |
 
-Several projects are practice builds on synthetic data or public benchmarks and are labelled that way in their own READMEs. Run a project by changing into its folder and following its README.
+Some projects use synthetic data or public benchmarks, and each README says which. To run a project, go into its folder and follow its README.

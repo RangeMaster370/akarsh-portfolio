@@ -1,6 +1,6 @@
 # SQL fund data pipeline
 
-A small SQL data pipeline in SQLite and Python: raw CSV text, staging with typed rows and a reject table, marts built with SQL window functions, and automated data-quality checks. Built October 2026 as a practice project (reject rules for prices and strict number parsing added November 2026) on **synthetic** fund prices and trades (fixed seed). It uses no real fund, client or employer data.
+A small SQL data pipeline in SQLite and Python: raw CSV text, staging with typed rows and a reject table, marts built with SQL window functions, and automated data-quality checks. Built October 2026 as a practice project (reject rules for prices and strict number parsing added November 2026) on synthetic fund prices and trades (fixed seed). It uses no real fund, client or employer data.
 
 ## What it does
 - `sql/01_schema.sql` raw tables and dimensions, `sql/02_staging.sql` typing, rule-by-rule rejects and staged trades, `sql/03_marts.sql` end-of-day positions, fund value, time-weighted daily return, cumulative index and drawdown (window functions: `SUM OVER`, `LAG`, running `MAX`).
@@ -14,7 +14,7 @@ A small SQL data pipeline in SQLite and Python: raw CSV text, staging with typed
 - Faulty load: 15 faulty rows injected across 14 fault types (9 trade, 5 price); each is rejected with its own reason and nothing else is rejected.
 - A conflicting close leaves one security-day without a price; the missing-price check fails and the faulty build is marked not publishable.
 - The SQL marts match an independent NumPy calculation (max absolute difference 0 in fund value and daily return on this run; the test tolerance is 1e-6).
-- Three funds over 250 business days: total return -4.67%, -1.62%, 0.45%; these are properties of random synthetic prices, not findings.
+- Three funds over 250 business days: total return -4.67%, -1.62%, 0.45%; these come from random synthetic prices and mean nothing about real funds.
 
 ## Not done
 No cloud database, no Databricks or Azure, no scheduler, no incremental loads, no real market data, no cash or currency handling (holdings value only, one currency).

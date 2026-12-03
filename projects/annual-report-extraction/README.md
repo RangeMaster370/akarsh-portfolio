@@ -1,8 +1,8 @@
 # Annual-report figure extraction, checked against SEC XBRL
 
-Reads the three primary financial statements of a US 10-K annual report and extracts 27 headline figures (revenue, net income, diluted EPS, total assets, operating cash flow, capital expenditure and others), each with a citation to the table row it came from. Every figure is then scored against the company's own XBRL facts for the same filing, taken from SEC's companyfacts API. Built November 2026.
+The tool reads the three primary financial statements of a US 10-K annual report and extracts 27 headline figures (revenue, net income, diluted EPS, total assets, operating cash flow, capital expenditure and others), each with a citation to the table row it came from. I then scored every figure against the company's own XBRL facts for the same filing, taken from SEC's companyfacts API. Built November 2026.
 
-The extractor never sees the answers: inline-XBRL 10-Ks carry the tagged values inside the HTML, so the hidden XBRL header and all tag markup are removed first and the rules read only the visible tables a person would read. A test checks that no XBRL markup reaches the extractor for any filing.
+Inline-XBRL 10-Ks carry the tagged values inside the HTML, so the extractor could read the answers by mistake. To stop that, the code first removes the hidden XBRL header and all tag markup, and the rules read only the tables a person sees on the page. A test checks that no XBRL markup reaches the extractor for any filing.
 
 ## Data
 Six real 10-K filings from SEC EDGAR (public documents), split before any rule was written:
